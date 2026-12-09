@@ -1,0 +1,4 @@
+/* Keep the adult area discreet while retaining the PIN-protected behaviour. */
+.pin-screen h2{font-size:0}.pin-screen h2:after{content:"Settings";font-size:1.5rem}
+.settings .app-kicker>span:first-child{font-size:0}.settings .app-kicker>span:first-child svg{width:16px}.settings .app-kicker>span:first-child:after{content:"SETTINGS";font:500 .69rem 'DM Mono';letter-spacing:.16em}
+.start-menu hr~button:last-child{font-size:0}.start-menu hr~button:last-child:after{content:"Settings";font-size:.8rem}.start-menu hr~button:last-child svg:last-child{font-size:1rem}

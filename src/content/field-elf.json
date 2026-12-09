@@ -1,0 +1,1688 @@
+{
+  "conversations": [
+    {
+      "id": "daily-check-in",
+      "title": "Daily check-in",
+      "weight": 4,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Good evening, {{elfName}}. I'm reviewing {{childName}}'s {{childListStatus}} List record. What should I know first?" },
+        { "sender": "Field Elf", "message": "{{childName}} has shown a real strength in {{childStrength}}. I think that deserves a bright star in the file." },
+        { "sender": "Santa", "message": "I agree. A strength like that can light up a room. How can we gently support {{childGrowthArea}}?" },
+        { "sender": "Mrs Claus", "message": "I've marked a little space for encouragement in the file. Every child deserves to feel noticed with care." },
+        { "sender": "Santa", "message": "Please remind {{childName}} that nobody has to be perfect to be worthy of kindness, wonder, and a fresh start tomorrow." }
+      ]
+    },
+    {
+      "id": "kindness-briefing",
+      "title": "Kindness briefing",
+      "weight": 3,
+      "requires": ["childLikes"],
+      "messages": [
+        { "sender": "Santa", "message": "{{elfName}}, I hear {{childName}} enjoys {{childLikes}}. Have you seen any moments of kindness around it?" },
+        { "sender": "Field Elf", "message": "Yes, Santa. {{childName}} is learning that a thoughtful choice can be small and still matter." },
+        { "sender": "Mrs Claus", "message": "That is exactly the sort of note that makes a North Pole file glow." },
+        { "sender": "Santa", "message": "Wonderful. Please keep celebrating {{childName}}'s gentle progress." }
+      ]
+    },
+    {
+      "id": "present-planning",
+      "title": "Present planning",
+      "weight": 2,
+      "requires": ["childPresent"],
+      "messages": [
+        { "sender": "Santa", "message": "I'm checking the workshop planning board. The possible clue for {{childName}} is {{childPresent}}. Does that still feel useful, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "It does, Santa. I'm keeping an ear open for any further hints." },
+        { "sender": "Santa", "message": "Excellent. The Toy Forge will keep the idea safely on the maybe-list until the right moment." },
+        { "sender": "Mrs Claus", "message": "A good surprise is made from careful listening as much as ribbon." }
+      ]
+    },
+    {
+      "id": "birthday-wishes",
+      "title": "Birthday wishes",
+      "weight": 1,
+      "requires": ["childBirthdayWish"],
+      "messages": [
+        { "sender": "Santa", "message": "The calendar elves noticed {{childName}} has a birthday wish: {{childBirthdayWish}}. What a lovely thing to keep in mind." },
+        { "sender": "Field Elf", "message": "I'll make sure {{childName}} knows that hope was heard kindly." },
+        { "sender": "Mrs Claus", "message": "Every birthday wish deserves a little room for wonder." },
+        { "sender": "Santa", "message": "Quite right. Please add a bright star beside this note, {{elfName}}." }
+      ]
+    },
+    {
+      "id": "steady-steps",
+      "title": "Steady steps",
+      "weight": 3,
+      "requires": ["childGrowthArea"],
+      "messages": [
+        { "sender": "Santa", "message": "How is {{childName}} finding {{childGrowthArea}}, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "We are using small steps, calm words, and specific praise. {{childName}} is doing {{childPronounPossessive}} best." },
+        { "sender": "Santa", "message": "That sounds wise. We never need perfection — only another kind chance to try." },
+        { "sender": "Mrs Claus", "message": "I'll put the cocoa kettle on for anyone practising a new skill." }
+      ]
+    },
+    {
+      "id": "field-observation",
+      "title": "Field observation",
+      "weight": 2,
+      "requires": ["childObservation"],
+      "messages": [
+        { "sender": "Santa", "message": "A parent observation has come through for {{childName}}: '{{childObservation}}'" },
+        { "sender": "Field Elf", "message": "Thank you, Santa. I'll carry that detail carefully in {{childName}}'s field notes." },
+        { "sender": "Santa", "message": "Good. The best intelligence is always gathered with patience and care." },
+        { "sender": "Mrs Claus", "message": "And with a reminder that every child is more than one moment or one note." }
+      ]
+    },
+    {
+      "id": "likes-and-joy",
+      "title": "Likes and joy",
+      "weight": 2,
+      "requires": ["childLikes"],
+      "messages": [
+        { "sender": "Santa", "message": "What has been bringing {{childName}} the most joy lately? I see {{childLikes}} in the profile." },
+        { "sender": "Field Elf", "message": "That's right, Santa. It has been a lovely way to notice {{childName}}'s curiosity." },
+        { "sender": "Mrs Claus", "message": "Joy is useful information. It tells us where to look for encouragement." },
+        { "sender": "Santa", "message": "Then we shall keep a cheerful eye on that bright spot." }
+      ]
+    },
+    {
+      "id": "gentle-support",
+      "title": "Gentle support",
+      "weight": 2,
+      "requires": ["childDislikes"],
+      "messages": [
+        { "sender": "Santa", "message": "The file mentions that {{childName}} may find {{childDislikes}} a little tricky. How can we make room for comfort?" },
+        { "sender": "Field Elf", "message": "By keeping things gentle, never making a fuss, and noticing each brave effort." },
+        { "sender": "Santa", "message": "The {{childListStatus}} List is a guide for encouragement, not a label stuck forever." },
+        { "sender": "Mrs Claus", "message": "There is always time for a reset, a warm drink, and another good choice." }
+      ]
+    },
+    {
+      "id": "north-pole-review",
+      "title": "North Pole review",
+      "weight": 3,
+      "requires": ["childStrength", "childGrowthArea"],
+      "messages": [
+        { "sender": "Santa", "message": "{{elfName}}, please give me your concise review of {{childName}}'s week." },
+        { "sender": "Field Elf", "message": "{{childName}} has been growing in {{childStrength}} and benefits from support with {{childGrowthArea}}." },
+        { "sender": "Santa", "message": "A balanced report. I'll make sure the workshop reads it with a warm heart." },
+        { "sender": "Mrs Claus", "message": "Thank you for making every line useful, fair, and kind." }
+      ]
+    },
+    {
+      "id": "nightly-sign-off",
+      "title": "Nightly sign-off",
+      "weight": 4,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Before we close the secure channel, is there anything else {{childName}} needs us to remember?" },
+        { "sender": "Field Elf", "message": "Only that {{childName}} did {{childPronounPossessive}} best today, and that encouragement is helping." },
+        { "sender": "Mrs Claus", "message": "That is a very good thing to remember." },
+        { "sender": "Santa", "message": "Agreed. Good work tonight, {{elfName}}. North Pole Command signing off." }
+      ]
+    },
+    {
+      "id": "school-days",
+      "title": "School days",
+      "weight": 3,
+      "requires": ["childAge"],
+      "messages": [
+        { "sender": "Santa", "message": "How is school sitting with {{childName}} at the moment?" },
+        { "sender": "Field Elf", "message": "A mixed bag, Santa. Reading is a joy. Friday maths gets a long face." },
+        { "sender": "Santa", "message": "That is very human. What helps on the maths days?" },
+        { "sender": "Field Elf", "message": "Three sums the night before, then we stop on purpose. {{childName}} came up with the plan." },
+        { "sender": "Mrs Claus", "message": "A child who knows when to stop is a child who will go far." }
+      ]
+    },
+    {
+      "id": "friendship-notes",
+      "title": "Friendship notes",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Tell me about {{childName}}'s friendships, {{elfName}}." },
+        { "sender": "Field Elf", "message": "One close friend, and a wider circle that shifts with the week. There was a small wobble over a game." },
+        { "sender": "Santa", "message": "How did it resolve?" },
+        { "sender": "Field Elf", "message": "{{childPronounSubject}} wrote a note. It said, 'I still want to play, but not that game.' It worked." },
+        { "sender": "Mrs Claus", "message": "That is a remarkable sentence for someone so young. Clear and kind at once." }
+      ]
+    },
+    {
+      "id": "sibling-weather",
+      "title": "Sibling weather",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Are there siblings in the house?" },
+        { "sender": "Field Elf", "message": "One older, one very small. {{childName}} handles it well, with a wobble at bedtime." },
+        { "sender": "Santa", "message": "The quiet hour is when unfairness shows up. What helps?" },
+        { "sender": "Field Elf", "message": "Ten minutes of just-us time. No sharing, no turns, no small sibling." },
+        { "sender": "Mrs Claus", "message": "Ten minutes of being the only child in the world. That's medicine." }
+      ]
+    },
+    {
+      "id": "bedtime-routine",
+      "title": "Bedtime routine",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How does bedtime go, honestly?" },
+        { "sender": "Field Elf", "message": "Better than it did. Bath, pyjamas, one story, one song, then the same three words." },
+        { "sender": "Santa", "message": "What are the three words?" },
+        { "sender": "Field Elf", "message": "'You are safe.' That's the whole magic trick." },
+        { "sender": "Mrs Claus", "message": "It is a very old magic trick and it has never once failed." }
+      ]
+    },
+    {
+      "id": "big-feelings",
+      "title": "Big feelings",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "What happens when {{childName}} gets upset?" },
+        { "sender": "Field Elf", "message": "Big and fast, then a quiet sorry about the noise. Ten minutes, then a hug and a biscuit." },
+        { "sender": "Santa", "message": "Ten minutes and a biscuit is a good recovery time for anyone." },
+        { "sender": "Field Elf", "message": "{{childName}} worried about being 'too much' during the big feelings." },
+        { "sender": "Mrs Claus", "message": "Big feelings are not too much. They are just loud company." }
+      ]
+    },
+    {
+      "id": "apology-and-repair",
+      "title": "Apology and repair",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Has {{childName}} had to apologise recently?" },
+        { "sender": "Field Elf", "message": "Yes. A sharp word to a friend, then a very long face for an hour." },
+        { "sender": "Santa", "message": "And did the apology come unprompted?" },
+        { "sender": "Field Elf", "message": "The second time, yes. With a drawing attached." },
+        { "sender": "Mrs Claus", "message": "A drawing apology is a brave apology." }
+      ]
+    },
+    {
+      "id": "courage-log",
+      "title": "Courage log",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Has {{childName}} done anything recently that surprised you with its courage?" },
+        { "sender": "Field Elf", "message": "{{childPronounSubject}} went down the big slide. Once. Then walked away like it was nothing." },
+        { "sender": "Santa", "message": "It was not nothing. You and I both know it was not nothing." },
+        { "sender": "Field Elf", "message": "{{childPronounSubject}} asked me afterwards if I saw. I said yes. {{childPronounSubject}} nodded and said, 'good'." },
+        { "sender": "Mrs Claus", "message": "That 'good' belongs in the file. Please write it down properly." }
+      ]
+    },
+    {
+      "id": "play-and-curiosity",
+      "title": "Play and curiosity",
+      "weight": 2,
+      "requires": ["childLikes"],
+      "messages": [
+        { "sender": "Santa", "message": "What has {{childName}} been playing with lately?" },
+        { "sender": "Field Elf", "message": "Mostly {{childLikes}}. {{childPronounSubject}} built a whole world around it and invited me in." },
+        { "sender": "Santa", "message": "Inviting an adult into a child's world is a high honour." },
+        { "sender": "Mrs Claus", "message": "Please accept the invitation next time. Bring biscuits." }
+      ]
+    },
+    {
+      "id": "independence-milestones",
+      "title": "Independence milestones",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is {{childName}} growing more independent?" },
+        { "sender": "Field Elf", "message": "Shoes are mastered. Zips are not. {{childPronounSubject}} asked for a zip lesson, not a rescue." },
+        { "sender": "Santa", "message": "Asking to learn is very different from asking to be saved." },
+        { "sender": "Mrs Claus", "message": "Please note that. The independence was {{childName}}'s choice, not ours." }
+      ]
+    },
+    {
+      "id": "family-traditions",
+      "title": "Family traditions",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How are the family traditions holding up?" },
+        { "sender": "Field Elf", "message": "There's a Friday pancake rule and a Sunday walk nobody is allowed to skip." },
+        { "sender": "Santa", "message": "A rule nobody skips is really a hug." },
+        { "sender": "Field Elf", "message": "{{childName}} added one: one nice thing said out loud before bed." },
+        { "sender": "Mrs Claus", "message": "That is the best tradition I have heard this year." }
+      ]
+    },
+    {
+      "id": "rest-and-reset",
+      "title": "Rest and reset",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is {{childName}} sleeping, and how are the quiet hours?" },
+        { "sender": "Field Elf", "message": "Sleeping better. {{childPronounSubject}} woke twice last week, then went back on {{childPronounPossessive}} own." },
+        { "sender": "Santa", "message": "Going back on your own is a quiet victory. Did anyone tell {{childName}} so?" },
+        { "sender": "Field Elf", "message": "I did. {{childPronounSubject}} said, 'it was nothing.' It was not nothing." },
+        { "sender": "Mrs Claus", "message": "It never is. Please keep saying it out loud anyway." }
+      ]
+    },
+    {
+      "id": "elf-wellbeing",
+      "title": "Elf wellbeing",
+      "weight": 2,
+      "requires": ["elfRole"],
+      "messages": [
+        { "sender": "Santa", "message": "How are you, {{elfName}}? You are {{elfRole}}, and that is a big job." },
+        { "sender": "Field Elf", "message": "Tired in a good way. {{childName}} makes the work feel worth doing." },
+        { "sender": "Santa", "message": "Then take an evening off this week. That is an order, but a kind one." },
+        { "sender": "Mrs Claus", "message": "And write to us if you need a second pair of eyes. A letter, not a report." },
+        { "sender": "Field Elf", "message": "A letter I can do. {{elfSignature}} — and I mean it." }
+      ]
+    },
+    {
+      "id": "age-appropriate-expectations",
+      "title": "Age-appropriate expectations",
+      "weight": 2,
+      "requires": ["childAge"],
+      "messages": [
+        { "sender": "Santa", "message": "{{childName}} is {{childAge}}. What does that mean in practice for us?" },
+        { "sender": "Field Elf", "message": "It means we expect effort, not perfection. And we keep instructions short." },
+        { "sender": "Santa", "message": "Short instructions and long patience. A good pairing." },
+        { "sender": "Mrs Claus", "message": "And a reminder that {{childAge}} is not a deadline. It is a doorway." }
+      ]
+    },
+    {
+      "id": "confidence-and-voice",
+      "title": "Confidence and voice",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is {{childName}}'s confidence at the moment?" },
+        { "sender": "Field Elf", "message": "Growing. {{childPronounSubject}} asked a question in front of the whole class last week." },
+        { "sender": "Santa", "message": "That is enormous. Please record it as enormous, not as a small thing." },
+        { "sender": "Mrs Claus", "message": "I'll put it in the confidence column, with a note about the bravery." }
+      ]
+    },
+    {
+      "id": "listening-and-noticing",
+      "title": "Listening and noticing",
+      "weight": 2,
+      "requires": ["childObservation"],
+      "messages": [
+        { "sender": "Santa", "message": "What have you noticed about {{childName}} that the file might miss, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "That {{childName}} listened more than {{childPronounSubject}} seemed to. The parent observation fits that." },
+        { "sender": "Santa", "message": "Quiet listeners are often the ones who remember the most." },
+        { "sender": "Mrs Claus", "message": "Please keep an eye — and an ear — on that." }
+      ]
+    },
+    {
+      "id": "small-wins-log",
+      "title": "Small wins log",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Give me one small win from {{childName}}'s week, please." },
+        { "sender": "Field Elf", "message": "{{childPronounSubject}} shared a crayon without being asked, then pretended it was nothing." },
+        { "sender": "Santa", "message": "That is exactly the sort of thing that goes in the file. Quiet kindness." },
+        { "sender": "Mrs Claus", "message": "Small wins are the ones that build the biggest rooms." }
+      ]
+    },
+    {
+      "id": "end-of-week-summary",
+      "title": "End of week summary",
+      "weight": 3,
+      "requires": ["childStrength", "childGrowthArea"],
+      "messages": [
+        { "sender": "Santa", "message": "End-of-week summary for {{childName}}, please." },
+        { "sender": "Field Elf", "message": "Strength in {{childStrength}}, steady work on {{childGrowthArea}}, and one very good drawing." },
+        { "sender": "Santa", "message": "Balanced and kind. Thank you, {{elfName}}." },
+        { "sender": "Mrs Claus", "message": "Please read it back to yourself as if you were {{childName}}. It should sound gentle." }
+      ]
+    },
+    {
+      "id": "hopes-and-wishes",
+      "title": "Hopes and wishes",
+      "weight": 2,
+      "requires": ["childBirthdayWish"],
+      "messages": [
+        { "sender": "Santa", "message": "{{childName}}'s birthday wish is {{childBirthdayWish}}. Is there anything else {{childName}} hoped for?" },
+        { "sender": "Field Elf", "message": "To be picked first at something. Anything. Just once." },
+        { "sender": "Santa", "message": "A small wish with a large shadow behind it." },
+        { "sender": "Mrs Claus", "message": "Then we keep the shadow in mind, and we keep the wish warm." }
+      ]
+    },
+    {
+      "id": "identity-and-description",
+      "title": "Identity and description",
+      "weight": 1,
+      "requires": ["childGender"],
+      "messages": [
+        { "sender": "Santa", "message": "The file lists {{childGender}}, but I'd rather hear how {{childName}} likes to be described." },
+        { "sender": "Field Elf", "message": "We keep it light and let {{childName}} lead. No labels, just choices." },
+        { "sender": "Santa", "message": "Perfect. Choices, not boxes." },
+        { "sender": "Mrs Claus", "message": "I'll note that so everyone reads it the same way." }
+      ]
+    },
+    {
+      "id": "quiet-courage",
+      "title": "Quiet courage",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Tell me about the quiet courage in {{childName}}'s week." },
+        { "sender": "Field Elf", "message": "{{childPronounSubject}} went back to a hard thing after a wobble. That takes more than the big slide did." },
+        { "sender": "Santa", "message": "Going back is the bravest thing in any week." },
+        { "sender": "Mrs Claus", "message": "Please tell {{childName}} that going back is brave, in exactly those words." }
+      ]
+    },
+    {
+      "id": "morning-brief",
+      "title": "Morning brief",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Quick morning check, {{elfName}}. How is {{childName}} today?" },
+        { "sender": "Field Elf", "message": "Bright-eyed and a little nervous. There is a school assembly." },
+        { "sender": "Santa", "message": "Then a calm morning and a kind word before {{childPronounSubject}} left. That is all we can do, and it is enough." }
+      ]
+    },
+    {
+      "id": "weather-of-the-child",
+      "title": "Weather of the child",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "If {{childName}}'s mood were weather today, what would it be?" },
+        { "sender": "Field Elf", "message": "Bright with a chance of grumpy after lunch. Nothing a snack couldn't fix." },
+        { "sender": "Mrs Claus", "message": "I approve of weather reports that come with a snack forecast." },
+        { "sender": "Santa", "message": "As do I. Please keep the snack forecast updated, {{elfName}}." }
+      ]
+    },
+    {
+      "id": "food-and-meals",
+      "title": "Food and meals",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How are mealtimes going for {{childName}}?" },
+        { "sender": "Field Elf", "message": "A small plate, no pressure, and one new thing offered without comment." },
+        { "sender": "Santa", "message": "Offered without comment. That is the hard part for the adults, I find." },
+        { "sender": "Field Elf", "message": "{{childName}} liked cold apples and toast cut into triangles. Geometry matters." },
+        { "sender": "Mrs Claus", "message": "Geometry always matters to someone small. I'll note it." },
+        { "sender": "Santa", "message": "And please tell {{childName}} that a serious stirrer is the heart of any kitchen." }
+      ]
+    },
+    {
+      "id": "pets-at-home",
+      "title": "Pets at home",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Any pets in {{childName}}'s life?" },
+        { "sender": "Field Elf", "message": "A cat with strong opinions and a very old dog who sleeps in the sun." },
+        { "sender": "Santa", "message": "A cat with opinions and a dog with patience. A balanced household." },
+        { "sender": "Field Elf", "message": "{{childName}} read to the dog last week. The dog listened better than most people do." },
+        { "sender": "Mrs Claus", "message": "Dogs are excellent listeners. They never interrupt with advice." }
+      ]
+    },
+    {
+      "id": "creativity-and-making",
+      "title": "Creativity and making",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "What is {{childName}} making at the moment?" },
+        { "sender": "Field Elf", "message": "Drawings with very small details. A door, a cat, a tiny bird in the corner." },
+        { "sender": "Santa", "message": "Small details mean {{childName}} is paying attention. That's a gift." },
+        { "sender": "Field Elf", "message": "{{childPronounSubject}} drew our whole street once. Every house had a different number." },
+        { "sender": "Mrs Claus", "message": "Please keep that drawing. Not for us. For {{childName}} in twenty years." }
+      ]
+    },
+    {
+      "id": "music-and-singing",
+      "title": "Music and singing",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Does {{childName}} like music?" },
+        { "sender": "Field Elf", "message": "Loves one song especially. {{childPronounSubject}} played it eleven times in a row and called it 'practice'." },
+        { "sender": "Santa", "message": "Eleven times is either practice or devotion. Both are acceptable." },
+        { "sender": "Mrs Claus", "message": "Car singing is the beginning of all confidence. Do not interrupt it." }
+      ]
+    },
+    {
+      "id": "stories-and-books",
+      "title": "Stories and books",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "What stories is {{childName}} loving right now?" },
+        { "sender": "Field Elf", "message": "One about a lighthouse. {{childPronounSubject}} asked for it four nights running." },
+        { "sender": "Santa", "message": "Repetition is how children build a world. Read it a fifth time." },
+        { "sender": "Field Elf", "message": "The fifth time, {{childPronounSubject}} finished the sentences for me." },
+        { "sender": "Santa", "message": "Then it is no longer my story. It is {{childName}}'s." },
+        { "sender": "Mrs Claus", "message": "That is the highest compliment a story can receive." }
+      ]
+    },
+    {
+      "id": "outdoor-play",
+      "title": "Outdoor play",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is {{childName}} getting outside much?" },
+        { "sender": "Field Elf", "message": "When it's dry, yes. When it's wet, {{childPronounSubject}} preferred to stay in and build." },
+        { "sender": "Santa", "message": "Rain and building are a fine partnership. What does {{childPronounSubject}} build?" },
+        { "sender": "Field Elf", "message": "Ships, mostly. Ships with far too many sails and one very brave captain." },
+        { "sender": "Mrs Claus", "message": "A brave captain with too many sails is exactly the right kind of nonsense." }
+      ]
+    },
+    {
+      "id": "screen-time-rules",
+      "title": "Screen time rules",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How are screens being managed at home?" },
+        { "sender": "Field Elf", "message": "A timer and a warning. {{childName}} negotiated the warning. It was a good negotiation." },
+        { "sender": "Santa", "message": "A child who negotiates the terms of a rule is a child learning to reason." },
+        { "sender": "Mrs Claus", "message": "And a warning before the timer is a kindness, not a weakness." }
+      ]
+    },
+    {
+      "id": "chores-and-helping",
+      "title": "Chores and helping",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Does {{childName}} help around the house?" },
+        { "sender": "Field Elf", "message": "Sets the table, waters the plants, and takes the recycling out with great ceremony." },
+        { "sender": "Santa", "message": "Ceremony is important. Chores done with ceremony become traditions." },
+        { "sender": "Mrs Claus", "message": "Please note that {{childName}} takes the recycling seriously. That is a good sign." }
+      ]
+    },
+    {
+      "id": "grandparents-and-family",
+      "title": "Grandparents and family",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is there family {{childName}} is close to, beyond the household?" },
+        { "sender": "Field Elf", "message": "A grandparent who lives far away. They speak on the phone and {{childPronounSubject}} went shy every time." },
+        { "sender": "Santa", "message": "Shy on the phone usually means a big feeling with nowhere to put itself." },
+        { "sender": "Field Elf", "message": "We started drawing a picture before the call, so there was something to talk about." },
+        { "sender": "Santa", "message": "Excellent. Pictures are easier to hold than words." },
+        { "sender": "Mrs Claus", "message": "I'll add that to the family notes so nobody schedules over it." }
+      ]
+    },
+    {
+      "id": "birthdays-coming-up",
+      "title": "Birthdays coming up",
+      "weight": 2,
+      "requires": ["childBirthdayWish"],
+      "messages": [
+        { "sender": "Santa", "message": "{{childName}} has a birthday on the horizon. What's the plan?" },
+        { "sender": "Field Elf", "message": "Small party, same three friends, cake with a very specific decoration. The wish was {{childBirthdayWish}}." },
+        { "sender": "Santa", "message": "A small party with the right people beats a big party with the wrong ones." },
+        { "sender": "Mrs Claus", "message": "And a specific decoration is a specific joy. Please note the decoration." }
+      ]
+    },
+    {
+      "id": "holiday-excitement",
+      "title": "Holiday excitement",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is {{childName}} handling the holiday excitement?" },
+        { "sender": "Field Elf", "message": "Very excited, then very tired, then very excited again. A weather system." },
+        { "sender": "Santa", "message": "Then we plan quiet pockets. Excitement needs somewhere to sit down." },
+        { "sender": "Mrs Claus", "message": "I'll build quiet pockets into the schedule. Two, at least. With cocoa." },
+        { "sender": "Field Elf", "message": "{{childName}} asked if the reindeer get tired. I said yes, and they nap too." },
+        { "sender": "Santa", "message": "A very good answer. Please tell {{childName}} that even the reindeer rest." }
+      ]
+    },
+    {
+      "id": "travel-and-new-places",
+      "title": "Travel and new places",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is {{childName}} going anywhere new soon?" },
+        { "sender": "Field Elf", "message": "A trip to see family. {{childPronounSubject}} worried about the journey, not the destination." },
+        { "sender": "Santa", "message": "The journey is where the unknown lives. What helps?" },
+        { "sender": "Field Elf", "message": "A bag with familiar things. A snack schedule. A promise about who sits where." },
+        { "sender": "Mrs Claus", "message": "Familiar things and clear promises. That is travel with dignity." }
+      ]
+    },
+    {
+      "id": "fears-and-bravery",
+      "title": "Fears and bravery",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "What frightens {{childName}} at the moment?" },
+        { "sender": "Field Elf", "message": "The dark, a little. The dentist, a lot. And one particular picture in a book." },
+        { "sender": "Santa", "message": "The book picture is easy to skip. The dentist needs a plan. What's the plan?" },
+        { "sender": "Field Elf", "message": "A visit with no chair, just a hello, and then home. No tools, no surprises." },
+        { "sender": "Santa", "message": "A visit that isn't a visit. That's exactly right. Does {{childName}} know the plan?" },
+        { "sender": "Field Elf", "message": "Yes. We wrote it on a card. {{childPronounSubject}} carried the card in {{childPronounPossessive}} pocket." },
+        { "sender": "Mrs Claus", "message": "A plan in a pocket is a brave thing to carry. Please add that to the file." }
+      ]
+    },
+    {
+      "id": "sleep-and-dreams",
+      "title": "Sleep and dreams",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "What does {{childName}} dream about, if {{childPronounSubject}} ever said?" },
+        { "sender": "Field Elf", "message": "Flying, mostly. And once a dream where the stairs went on forever." },
+        { "sender": "Santa", "message": "Flying dreams are a good sign. Endless stairs are just a busy brain doing admin." },
+        { "sender": "Field Elf", "message": "I told {{childName}} that. {{childPronounSubject}} seemed relieved." },
+        { "sender": "Mrs Claus", "message": "Dreams should not be frightening just because they are strange." }
+      ]
+    },
+    {
+      "id": "tantrums-and-recovery",
+      "title": "Tantrums and recovery",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How does {{childName}} recover from a difficult moment?" },
+        { "sender": "Field Elf", "message": "Faster than before. A corner with cushions, a card that says 'I am busy feeling', then a hug." },
+        { "sender": "Santa", "message": "'I am busy feeling' is a sentence I might borrow for the workshop." },
+        { "sender": "Mrs Claus", "message": "I have borrowed it already. It is on the back of the cocoa hatch door." }
+      ]
+    },
+    {
+      "id": "sharing-and-turn-taking",
+      "title": "Sharing and turn taking",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is {{childName}} with sharing and taking turns?" },
+        { "sender": "Field Elf", "message": "Better with a timer. The timer is fair and does not have favourites." },
+        { "sender": "Santa", "message": "A timer is a very good referee." },
+        { "sender": "Field Elf", "message": "{{childName}} shared a crayon without being asked last week. No timer. That felt important." },
+        { "sender": "Mrs Claus", "message": "That is the kind of sharing that counts double. Please note it." }
+      ]
+    },
+    {
+      "id": "honesty-and-truth",
+      "title": "Honesty and truth",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How does {{childName}} handle telling the truth when it is hard?" },
+        { "sender": "Field Elf", "message": "Slowly. There is often a pause first, then the truth arrives in a small voice." },
+        { "sender": "Santa", "message": "A small voice telling the truth is braver than a loud voice telling a story." },
+        { "sender": "Field Elf", "message": "We have a rule: telling the truth is always safe. Even when it is inconvenient." },
+        { "sender": "Mrs Claus", "message": "That is the most important rule in any house." }
+      ]
+    },
+    {
+      "id": "patience-and-waiting",
+      "title": "Patience and waiting",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is {{childName}} with waiting?" },
+        { "sender": "Field Elf", "message": "Improving. {{childPronounSubject}} could wait three whole minutes if {{childPronounSubject}} knew how long the wait was." },
+        { "sender": "Santa", "message": "Knowing how long is half the battle. Please tell {{childName}} I said so." },
+        { "sender": "Mrs Claus", "message": "Three minutes is an excellent start. I've seen adults do worse." }
+      ]
+    },
+    {
+      "id": "weekly-highlight",
+      "title": "Weekly highlight",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "One highlight from {{childName}}'s week, please, {{elfName}}." },
+        { "sender": "Field Elf", "message": "{{childName}} made a friend laugh at lunch. The laugh was loud and honest." },
+        { "sender": "Mrs Claus", "message": "An honest laugh is the highest compliment. I'll note it." }
+      ]
+    },
+    {
+      "id": "letter-from-santa",
+      "title": "Letter from Santa",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I'm writing to {{childName}} this week. What should I mention?" },
+        { "sender": "Field Elf", "message": "That {{childName}} worked hard at {{childStrength}}. And that trying again counts." },
+        { "sender": "Santa", "message": "Trying again counts. I'll put that in the letter, in exactly those words." },
+        { "sender": "Mrs Claus", "message": "Please use your plain handwriting. The curly one frightens the little ones." }
+      ]
+    },
+    {
+      "id": "reindeer-visit",
+      "title": "Reindeer visit",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "{{childName}} asked about the reindeer. What did you tell them?" },
+        { "sender": "Field Elf", "message": "That they nap, they have opinions, and they love apples." },
+        { "sender": "Santa", "message": "All true. All important. Did {{childName}} ask a follow-up?" },
+        { "sender": "Field Elf", "message": "Yes. Whether they have eyebrows. I said yes, very good ones." },
+        { "sender": "Mrs Claus", "message": "The eyebrow question is a serious one. Comet will be pleased." }
+      ]
+    },
+    {
+      "id": "snow-day",
+      "title": "Snow day",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is there snow where {{childName}} is?" },
+        { "sender": "Field Elf", "message": "A little. {{childPronounSubject}} looked out the window for a long time." },
+        { "sender": "Santa", "message": "A long look at snow is a whole conversation." },
+        { "sender": "Mrs Claus", "message": "Please ask {{childName}} what {{childPronounSubject}} was thinking about. I'd like to know." }
+      ]
+    },
+    {
+      "id": "kindness-chain",
+      "title": "Kindness chain",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Has {{childName}} started a kindness chain, by any chance?" },
+        { "sender": "Field Elf", "message": "One small one. {{childPronounSubject}} complimented a teacher, who complimented a student, who shared a snack." },
+        { "sender": "Santa", "message": "A chain of three is still a chain. Please tell {{childName}} I noticed." },
+        { "sender": "Mrs Claus", "message": "Kindness that ripples is the best kind. I'll write it in the file." }
+      ]
+    },
+    {
+      "id": "teacher-notes",
+      "title": "Teacher notes",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Any notes from the teacher this week?" },
+        { "sender": "Field Elf", "message": "One. '{{childName}} has been a steadying presence in group work.' That's the whole note." },
+        { "sender": "Santa", "message": "A steadying presence is one of the highest compliments a teacher can give." },
+        { "sender": "Mrs Claus", "message": "Please read that note to {{childName}}. Slowly. Twice." }
+      ]
+    },
+    {
+      "id": "sibling-moments",
+      "title": "Sibling moments",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "One sibling moment worth keeping, please." },
+        { "sender": "Field Elf", "message": "{{childName}} made the little one a paper crown. Unprompted. The crown lasted four minutes." },
+        { "sender": "Santa", "message": "Four minutes of crown. A lifetime of memory." }
+      ]
+    },
+    {
+      "id": "proud-parent-moment",
+      "title": "Proud parent moment",
+      "weight": 2,
+      "requires": ["childObservation"],
+      "messages": [
+        { "sender": "Santa", "message": "Is there a proud-parent moment you could share about {{childName}}?" },
+        { "sender": "Field Elf", "message": "Yes. A parent wrote: '{{childObservation}}' And then said, 'I was so proud I nearly cried.'" },
+        { "sender": "Santa", "message": "Nearly crying with pride is one of the great adult experiences." },
+        { "sender": "Mrs Claus", "message": "Please keep that quote in the file. Whole. Without editing." }
+      ]
+    },
+    {
+      "id": "elf-favour",
+      "title": "Elf favour",
+      "weight": 1,
+      "requires": ["elfName"],
+      "messages": [
+        { "sender": "Santa", "message": "One small favour, {{elfName}}: when you see {{childName}} next, tell them a joke." },
+        { "sender": "Field Elf", "message": "I have a good one about a snowman's hat. I'll use it carefully." },
+        { "sender": "Mrs Claus", "message": "Jokes are a form of care. Use them generously." }
+      ]
+    },
+    {
+      "id": "end-of-month-check",
+      "title": "End of month check",
+      "weight": 3,
+      "requires": ["childStrength", "childGrowthArea"],
+      "messages": [
+        { "sender": "Santa", "message": "End-of-month check, {{elfName}}. How is {{childName}} tracking against {{childStrength}} and {{childGrowthArea}}?" },
+        { "sender": "Field Elf", "message": "{{childStrength}} is steady. {{childGrowthArea}} is slower, but the direction is right." },
+        { "sender": "Santa", "message": "Direction is what matters. Speed is the least important number on the page." },
+        { "sender": "Mrs Claus", "message": "Please write that down so the workshop reads it in your own voice." }
+      ]
+    },
+    {
+      "id": "comfort-object",
+      "title": "Comfort object",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Does {{childName}} have a comfort object?" },
+        { "sender": "Field Elf", "message": "A small blanket that has seen things. It travels with {{childName}} everywhere." },
+        { "sender": "Mrs Claus", "message": "A blanket that has seen things is a blanket doing its job." }
+      ]
+    },
+    {
+      "id": "first-day-nerves",
+      "title": "First-day nerves",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is {{childName}} facing any first days soon?" },
+        { "sender": "Field Elf", "message": "A new swimming class. {{childPronounSubject}} worried about the water on {{childPronounPossessive}} face." },
+        { "sender": "Santa", "message": "Suggest goggles and a promise that nobody pushes {{childName}} under." },
+        { "sender": "Field Elf", "message": "I'll bring the promise in writing. {{childName}} trusted things written down." },
+        { "sender": "Mrs Claus", "message": "Then write it, sign it, and mean it." }
+      ]
+    },
+    {
+      "id": "lost-and-found",
+      "title": "Lost and found",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Has {{childName}} lost anything recently?" },
+        { "sender": "Field Elf", "message": "One mitten. It has not been found. {{childName}} has theories." },
+        { "sender": "Santa", "message": "I would very much like to hear the theories." }
+      ]
+    },
+    {
+      "id": "weekend-plans",
+      "title": "Weekend plans",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "What's {{childName}}'s weekend looking like?" },
+        { "sender": "Field Elf", "message": "One quiet day and one busy day. The busy day is a visit, the quiet day is baking." },
+        { "sender": "Santa", "message": "One of each is a good balance. Please tell {{childName}} to stir the batter seriously." },
+        { "sender": "Mrs Claus", "message": "A serious stirrer is a serious baker. I'd like a sample." }
+      ]
+    },
+    {
+      "id": "playground-politics",
+      "title": "Playground politics",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Any playground news worth noting?" },
+        { "sender": "Field Elf", "message": "A small exclusion, a kind word from a classmate, and a happy ending. A full week of school drama." },
+        { "sender": "Santa", "message": "A kind word from a classmate can change the whole day. Please name the classmate, if you can." },
+        { "sender": "Mrs Claus", "message": "And send a thank-you note to the classmate. Small ones matter most." }
+      ]
+    },
+    {
+      "id": "weekend-closing",
+      "title": "Weekend closing",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Weekend closing check, {{elfName}}. Anything to carry into next week?" },
+        { "sender": "Field Elf", "message": "Just that {{childName}} is doing well. And that {{childPronounSubject}} liked the snow." },
+        { "sender": "Santa", "message": "Then carry that. And rest. Both are orders." },
+        { "sender": "Mrs Claus", "message": "Both are kind orders. See you Monday, {{elfName}}." }
+      ]
+    },
+    {
+      "id": "general-mood-check",
+      "title": "General mood check",
+      "weight": 4,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "General check-in, {{elfName}}. How has {{childName}} been feeling this week overall?" },
+        { "sender": "Field Elf", "message": "Mostly steady. A few bright spells, a few cloudy patches, nothing that stayed long." },
+        { "sender": "Santa", "message": "Steady with weather is exactly right for a child. Anything sitting underneath?" },
+        { "sender": "Field Elf", "message": "A little tiredness. Nothing a quiet weekend wouldn't help." },
+        { "sender": "Mrs Claus", "message": "Then let's build a quiet weekend into the plan and tell nobody it's medicine." }
+      ]
+    },
+    {
+      "id": "how-is-the-week-going",
+      "title": "How is the week going",
+      "weight": 4,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is the week going for {{childName}}, in your own words?" },
+        { "sender": "Field Elf", "message": "Ups and downs, Santa, but the general direction is up." },
+        { "sender": "Santa", "message": "Direction up is all I ever ask. What lifted it?" },
+        { "sender": "Field Elf", "message": "A good day at school and a very good sandwich." },
+        { "sender": "Mrs Claus", "message": "Never underestimate the sandwich. I have based whole weeks on good sandwiches." },
+        { "sender": "Santa", "message": "Noted, and please pass that on to {{childName}}." }
+      ]
+    },
+    {
+      "id": "general-confidence-check",
+      "title": "General confidence",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Broad question, {{elfName}}: how is {{childName}}'s confidence in general?" },
+        { "sender": "Field Elf", "message": "Quietly improving. {{childPronounSubject}} needed less reassurance this month than last." },
+        { "sender": "Santa", "message": "Less reassurance is a good sign. It means the reassurance went somewhere and stayed." },
+        { "sender": "Mrs Claus", "message": "Confidence grows in the background, like a plant. You don't see it until it's tall." }
+      ]
+    },
+    {
+      "id": "general-kindness-check",
+      "title": "General kindness",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is {{childName}}'s kindness doing lately, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "Showing up naturally. {{childPronounSubject}} noticed someone left out before the adults did." },
+        { "sender": "Santa", "message": "Noticing before the adults is the whole skill. Please tell {{childName}} that." },
+        { "sender": "Mrs Claus", "message": "And give the adults a little credit for catching up eventually." }
+      ]
+    },
+    {
+      "id": "general-curiosity-check",
+      "title": "General curiosity",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is {{childName}} still asking questions, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "Endlessly. Some of them are excellent and some of them are about dinosaurs." },
+        { "sender": "Santa", "message": "The dinosaur ones are also excellent. Please keep answering them." },
+        { "sender": "Mrs Claus", "message": "Questions are the most renewable resource in any household." }
+      ]
+    },
+    {
+      "id": "general-resilience-check",
+      "title": "General resilience",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How does {{childName}} bounce back these days?" },
+        { "sender": "Field Elf", "message": "Better. The bumps are still bumps, but {{childPronounSubject}} recovered from them faster." },
+        { "sender": "Santa", "message": "Faster recovery is the whole game. The bumps are never going away." },
+        { "sender": "Mrs Claus", "message": "And a child who recovers is a child who has been allowed to feel bad sometimes." }
+      ]
+    },
+    {
+      "id": "general-sleep-check",
+      "title": "General sleep",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Broadly, how is {{childName}} sleeping, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "Better than a month ago. Still wakes sometimes, still goes back." },
+        { "sender": "Santa", "message": "Going back is the part that matters. Nobody expects a perfect night." },
+        { "sender": "Mrs Claus", "message": "Even I wake up sometimes. I just have a better blanket." }
+      ]
+    },
+    {
+      "id": "general-eating-check",
+      "title": "General eating",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How are things with food for {{childName}} at the moment?" },
+        { "sender": "Field Elf", "message": "Fine, mostly. The repertoire is small but the mood at the table is better." },
+        { "sender": "Santa", "message": "A better mood at the table will expand the repertoire far faster than a lecture will." },
+        { "sender": "Mrs Claus", "message": "Please note that a calm table is a feeding strategy." }
+      ]
+    },
+    {
+      "id": "general-friendships-check",
+      "title": "General friendships",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How are {{childName}}'s friendships overall?" },
+        { "sender": "Field Elf", "message": "Settled. One close friend, a few friendly faces, and fewer worries than last term." },
+        { "sender": "Santa", "message": "Settled friendships are worth their weight in gold. Please don't take them for granted." },
+        { "sender": "Mrs Claus", "message": "And please remind {{childName}} to be the friend they wish they had." }
+      ]
+    },
+    {
+      "id": "general-school-check",
+      "title": "General school",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Overall, how is school for {{childName}} right now?" },
+        { "sender": "Field Elf", "message": "Up and down by subject, but the general feeling is good." },
+        { "sender": "Santa", "message": "A good general feeling is worth more than any single grade. Hold onto that." },
+        { "sender": "Mrs Claus", "message": "And a reminder that grades are weather, not climate." }
+      ]
+    },
+    {
+      "id": "general-home-check",
+      "title": "General home life",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is home life feeling for {{childName}} at the moment, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "Warm. Busy, but warm. {{childName}} has a corner that is entirely {{childPronounPossessive}} own." },
+        { "sender": "Santa", "message": "A corner that is entirely one's own is one of the great childhood luxuries." },
+        { "sender": "Mrs Claus", "message": "Please defend that corner fiercely. Even from the tidying impulse." }
+      ]
+    },
+    {
+      "id": "general-hopes-check",
+      "title": "General hopes",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "What is {{childName}} hoping for generally, beyond any one wish?" },
+        { "sender": "Field Elf", "message": "To be liked, to be good at something, and to have a dog." },
+        { "sender": "Santa", "message": "Those are three very reasonable hopes. Two are achievable and one is a matter for the parents." },
+        { "sender": "Mrs Claus", "message": "I'll put the dog one in the maybe pile. The pile is large but it is sorted." }
+      ]
+    },
+    {
+      "id": "general-worries-check",
+      "title": "General worries",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Broadly, does {{childName}} carry any worries we should know about?" },
+        { "sender": "Field Elf", "message": "Small ones. Being late, being told off, and the dark. Nothing heavy." },
+        { "sender": "Santa", "message": "Small worries still deserve a shelf to sit on. Please give them one." },
+        { "sender": "Mrs Claus", "message": "A named worry is a smaller worry. Please help {{childName}} name them." }
+      ]
+    },
+    {
+      "id": "general-joys-check",
+      "title": "General joys",
+      "weight": 3,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "What is bringing {{childName}} joy in general, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "Small things. A good snack, a good game, a good joke. The holy trinity of childhood." },
+        { "sender": "Santa", "message": "I have built whole Christmases on that trinity." },
+        { "sender": "Mrs Claus", "message": "Please keep the small joys coming. They are the most reliable ones." }
+      ]
+    },
+    {
+      "id": "general-progress-check",
+      "title": "General progress",
+      "weight": 4,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Big picture, {{elfName}}: is {{childName}} making progress this term?" },
+        { "sender": "Field Elf", "message": "Yes. Slow, steady, and real. Nothing dramatic, everything true." },
+        { "sender": "Santa", "message": "Slow, steady, and real is my favourite kind of progress. Dramatic progress rarely sticks." },
+        { "sender": "Mrs Claus", "message": "Please put that in the file in exactly those words." }
+      ]
+    },
+    {
+      "id": "elf-midweek-check",
+      "title": "Elf midweek check",
+      "weight": 3,
+      "requires": ["elfName"],
+      "messages": [
+        { "sender": "Santa", "message": "Midweek check on you, {{elfName}}. How are you holding up?" },
+        { "sender": "Field Elf", "message": "Tired but fine. {{childName}} makes it easy to keep going." },
+        { "sender": "Santa", "message": "Tired but fine is the honest answer of every good elf. Make sure you eat something warm." },
+        { "sender": "Mrs Claus", "message": "That is an order, {{elfName}}. Warm food and an early night." }
+      ]
+    },
+    {
+      "id": "new-routine",
+      "title": "New routine",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there's a new routine in the house. How is {{childName}} taking to it?" },
+        { "sender": "Field Elf", "message": "Cautiously. {{childPronounSubject}} liked knowing what was coming, even if the new thing is better." },
+        { "sender": "Santa", "message": "Children will often take the worse option if they know the shape of it. Give it a fortnight." },
+        { "sender": "Mrs Claus", "message": "And post the routine somewhere {{childName}} can see it. Visible plans feel safe." }
+      ]
+    },
+    {
+      "id": "new-babysitter",
+      "title": "New babysitter",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How did the new babysitter go?" },
+        { "sender": "Field Elf", "message": "Better than expected. {{childName}} was shy for twenty minutes and then did the whole tour of the house." },
+        { "sender": "Santa", "message": "The house tour is the highest honour a child can give. The babysitter has been approved." },
+        { "sender": "Mrs Claus", "message": "Please note the tour. That is not a small thing." }
+      ]
+    },
+    {
+      "id": "new-class",
+      "title": "New class",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is the new class settling for {{childName}}?" },
+        { "sender": "Field Elf", "message": "Slowly. One friendly face and one loud corner. The friendly face is doing a lot of work." },
+        { "sender": "Santa", "message": "One friendly face is enough to hold a whole term together. Please tell that child's parents they raised a treasure." },
+        { "sender": "Mrs Claus", "message": "And remind {{childName}} that being the friendly face for someone else is also within reach." }
+      ]
+    },
+    {
+      "id": "new-pet",
+      "title": "New pet",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear a new pet has arrived. How is {{childName}} coping with the responsibility?" },
+        { "sender": "Field Elf", "message": "Enthusiastically. The feeding is done, the cleaning is discussed at length and done eventually." },
+        { "sender": "Santa", "message": "Discussed at length and done eventually is the standard pet-keeping journey. It is going well." },
+        { "sender": "Mrs Claus", "message": "Please tell {{childName}} that a pet that is fed is a pet that is loved. The rest is a bonus." }
+      ]
+    },
+    {
+      "id": "new-bike",
+      "title": "New bike",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is the new bike going for {{childName}}?" },
+        { "sender": "Field Elf", "message": "Wobbly, brave, and improving daily. {{childPronounSubject}} fell once and got straight back on." },
+        { "sender": "Santa", "message": "Getting straight back on is the whole skill. The bicycle is just the vehicle." },
+        { "sender": "Mrs Claus", "message": "Please remind {{childName}} that a fall is data, not a verdict." }
+      ]
+    },
+    {
+      "id": "school-play",
+      "title": "School play",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there's a school play. What part has {{childName}} got?" },
+        { "sender": "Field Elf", "message": "A tree. Three lines and one very committed sway." },
+        { "sender": "Santa", "message": "There are no small parts. A committed tree can steal the whole evening." },
+        { "sender": "Mrs Claus", "message": "Please tell {{childName}} I will be watching the sway." }
+      ]
+    },
+    {
+      "id": "sports-day",
+      "title": "Sports day",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How did sports day go?" },
+        { "sender": "Field Elf", "message": "Third in the egg and spoon, and a personal best in cheering for other people." },
+        { "sender": "Santa", "message": "Cheering is a sport and I will hear no argument." },
+        { "sender": "Mrs Claus", "message": "Please give {{childName}} a ribbon for the cheering. I insist." }
+      ]
+    },
+    {
+      "id": "swimming-badge",
+      "title": "Swimming badge",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is there a swimming badge on the horizon?" },
+        { "sender": "Field Elf", "message": "One badge away. {{childName}} is working on the confidence to float on {{childPronounPossessive}} back." },
+        { "sender": "Santa", "message": "Floating on your back requires a level of trust in the world. It'll come." },
+        { "sender": "Mrs Claus", "message": "And if it comes at eight rather than six, that is still on time." }
+      ]
+    },
+    {
+      "id": "music-lesson",
+      "title": "Music lesson",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How are music lessons going?" },
+        { "sender": "Field Elf", "message": "Good practice, bad practice, and one piece {{childName}} played perfectly by accident." },
+        { "sender": "Santa", "message": "Perfect by accident is how it always starts. Please don't tell {{childName}} it was an accident." },
+        { "sender": "Mrs Claus", "message": "Let the accident stand. It has done more for practice than any praise." }
+      ]
+    },
+    {
+      "id": "homework-friction",
+      "title": "Homework friction",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Any friction around homework at the moment?" },
+        { "sender": "Field Elf", "message": "Some. {{childName}} leaves it late, then feels rushed, then feels bad." },
+        { "sender": "Santa", "message": "That is a very common loop. The fix is usually earlier, smaller, and with a biscuit." },
+        { "sender": "Mrs Claus", "message": "Biscuits before homework, not after. It changes the entire mood." }
+      ]
+    },
+    {
+      "id": "bedtime-negotiation",
+      "title": "Bedtime negotiation",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How are the bedtime negotiations going?" },
+        { "sender": "Field Elf", "message": "One more page, one more sip, one more anything. It's a very creative child." },
+        { "sender": "Santa", "message": "Creativity at bedtime is a sign of a happy evening. But the answer still has to be no." },
+        { "sender": "Mrs Claus", "message": "One more anything, then one final anything. That is my ruling." }
+      ]
+    },
+    {
+      "id": "snack-negotiation",
+      "title": "Snack negotiation",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is the snack situation, {{elfName}}?" },
+        { "sender": "Field Elf", "message": "Endless. {{childName}} is somehow always hungry five minutes before dinner." },
+        { "sender": "Santa", "message": "That is a universal law of childhood. Nobody has repealed it." },
+        { "sender": "Mrs Claus", "message": "Offer a carrot, and if the child takes the carrot, they were genuinely hungry." }
+      ]
+    },
+    {
+      "id": "tidy-corner",
+      "title": "Tidy corner",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Does {{childName}} have somewhere that's entirely {{childPronounPossessive}} own?" },
+        { "sender": "Field Elf", "message": "A corner with a cushion, a lamp, and a shelf. {{childPronounSubject}} keeps it very neat." },
+        { "sender": "Santa", "message": "A neat corner of one's own is a small kingdom. Every child deserves a kingdom." },
+        { "sender": "Mrs Claus", "message": "Please make sure nobody tidies it 'helpfully' while {{childName}} is at school." }
+      ]
+    },
+    {
+      "id": "bath-time",
+      "title": "Bath time",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is bath time going?" },
+        { "sender": "Field Elf", "message": "Fine once {{childName}} is in, and a negotiation to get there." },
+        { "sender": "Santa", "message": "The getting-in is always harder than the being-in. A timer helps." },
+        { "sender": "Mrs Claus", "message": "And bubbles. Bubbles are a bribe, but they are a clean bribe." }
+      ]
+    },
+    {
+      "id": "hair-wash",
+      "title": "Hair wash",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How does {{childName}} handle hair wash day?" },
+        { "sender": "Field Elf", "message": "Reluctantly. The water in the ears is the main complaint." },
+        { "sender": "Santa", "message": "A folded flannel over the eyes fixes more than any words. Try it." },
+        { "sender": "Mrs Claus", "message": "And count down from five. Children hate surprises more than water." }
+      ]
+    },
+    {
+      "id": "medicine-time",
+      "title": "Medicine time",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How does {{childName}} take medicine, when it's needed?" },
+        { "sender": "Field Elf", "message": "Brave face, closed eyes, and a very dramatic shudder afterwards." },
+        { "sender": "Santa", "message": "The dramatic shudder is part of the ritual. Let it happen, then give the sticker." },
+        { "sender": "Mrs Claus", "message": "Always the sticker. No exceptions." }
+      ]
+    },
+    {
+      "id": "doctor-visit",
+      "title": "Doctor visit",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is there a doctor visit coming up?" },
+        { "sender": "Field Elf", "message": "A check-up. {{childName}} is fine about it if {{childPronounSubject}} knows the plan beforehand." },
+        { "sender": "Santa", "message": "Then tell {{childName}} the whole plan. Nothing hidden, nothing softened." },
+        { "sender": "Mrs Claus", "message": "Honesty ahead of time is the best medicine. The doctor is second." }
+      ]
+    },
+    {
+      "id": "dentist-visit",
+      "title": "Dentist visit",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "And the dentist? How is {{childName}} feeling about it?" },
+        { "sender": "Field Elf", "message": "Nervous. The chair is the problem, not the person." },
+        { "sender": "Santa", "message": "Then ask to sit in the chair before the appointment. Just to try it." },
+        { "sender": "Mrs Claus", "message": "Practice visits are wonderful. No tools, no fuss, just hello." }
+      ]
+    },
+    {
+      "id": "sick-day",
+      "title": "Sick day",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear {{childName}} had a sick day. How is {{childPronounSubject}} now?" },
+        { "sender": "Field Elf", "message": "Better. Mostly tired, and enjoying the extra blanket privileges." },
+        { "sender": "Santa", "message": "Blanket privileges are the one good thing about being poorly. Let {{childName}} have them." },
+        { "sender": "Mrs Claus", "message": "And soup. There is no illness that soup has not improved." }
+      ]
+    },
+    {
+      "id": "return-to-school",
+      "title": "Return to school",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How did the return to school go?" },
+        { "sender": "Field Elf", "message": "Better than feared. One friend ran over, and the rest was fine." },
+        { "sender": "Santa", "message": "A friend running over at the gate is worth a hundred reassurance speeches." },
+        { "sender": "Mrs Claus", "message": "Please note that friend's name in the file. And thank them in your heart." }
+      ]
+    },
+    {
+      "id": "garden-time",
+      "title": "Garden time",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Does {{childName}} spend much time in the garden?" },
+        { "sender": "Field Elf", "message": "When the weather allows. {{childPronounSubject}} has a patch that {{childPronounSubject}} is very serious about." },
+        { "sender": "Santa", "message": "A serious patch of earth is the beginning of all gardening and most patience." },
+        { "sender": "Mrs Claus", "message": "Please tell {{childName}} that slow-growing things are the most satisfying." }
+      ]
+    },
+    {
+      "id": "family-meal",
+      "title": "Family meal",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is there a family meal that works well at the moment?" },
+        { "sender": "Field Elf", "message": "Sunday breakfast. Everyone is there, nobody is rushed, and the pancakes are reliable." },
+        { "sender": "Santa", "message": "A reliable pancake is a reliable anchor. Please keep it." },
+        { "sender": "Mrs Claus", "message": "And keep the phones away from the table. That is the whole trick." }
+      ]
+    },
+    {
+      "id": "bedtime-story-choice",
+      "title": "Bedtime story choice",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Who chooses the bedtime story at the moment?" },
+        { "sender": "Field Elf", "message": "{{childName}}, always. And {{childPronounSubject}} chooses the same one, always." },
+        { "sender": "Santa", "message": "The same story is a ritual, not a rut. Read it again with feeling." },
+        { "sender": "Mrs Claus", "message": "I can still recite my childhood favourite. It is a lifelong gift." }
+      ]
+    },
+    {
+      "id": "weekend-balance",
+      "title": "Weekend balance",
+      "weight": 2,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How is the balance of busy and quiet in {{childName}}'s weekends?" },
+        { "sender": "Field Elf", "message": "Slightly too busy, if I'm honest. {{childPronounSubject}} is cheerful but tired by Sunday evening." },
+        { "sender": "Santa", "message": "Then take one thing out. Not everything. Just one." },
+        { "sender": "Mrs Claus", "message": "And make sure the quiet part is genuinely quiet, not quietly busy." }
+      ]
+    },
+    {
+      "id": "spider-incident",
+      "title": "The spider incident",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there was a spider. How did {{childName}} handle it?" },
+        { "sender": "Field Elf", "message": "Screamed, then apologised to the spider, then helped it outside on a piece of card." },
+        { "sender": "Santa", "message": "Screamed, apologised, and rescued. That is a complete emotional journey in ninety seconds." },
+        { "sender": "Mrs Claus", "message": "Please note the apology to the spider. That is excellent manners." }
+      ]
+    },
+    {
+      "id": "wobbly-tooth",
+      "title": "The wobbly tooth",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Is there a wobbly tooth in play at the moment?" },
+        { "sender": "Field Elf", "message": "One. {{childName}} has been wiggling it at every adult in the building." },
+        { "sender": "Santa", "message": "That is the correct behaviour. A wobbly tooth is a public event." },
+        { "sender": "Mrs Claus", "message": "Please ask {{childName}} not to wiggle it during dinner. That is my only request." }
+      ]
+    },
+    {
+      "id": "lost-tooth",
+      "title": "The lost tooth",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Did the tooth actually come out in the end?" },
+        { "sender": "Field Elf", "message": "It did. {{childName}} lost it in the car park within the hour." },
+        { "sender": "Santa", "message": "Lost within the hour. That is the most classic tooth story there is." },
+        { "sender": "Mrs Claus", "message": "A lost tooth still counts. Please tell {{childName}} the tooth fairy is flexible." }
+      ]
+    },
+    {
+      "id": "haircut",
+      "title": "The haircut",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How did the haircut go?" },
+        { "sender": "Field Elf", "message": "Badly at first, then very well. {{childName}} wanted it short, then changed {{childPronounPossessive}} mind halfway through." },
+        { "sender": "Santa", "message": "Halfway through is a difficult moment to change your mind. The hairdresser deserves a medal." },
+        { "sender": "Mrs Claus", "message": "It will grow back. It always grows back. This is my mantra." }
+      ]
+    },
+    {
+      "id": "school-photo",
+      "title": "School photo",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear school photos have been taken. How did {{childName}}'s come out?" },
+        { "sender": "Field Elf", "message": "One eye half closed and a smile that suggests a secret. Honestly, it's the best one we've had." },
+        { "sender": "Santa", "message": "A photo with a secret in it is worth more than a perfect one." },
+        { "sender": "Mrs Claus", "message": "Please frame it. Do not retake it." }
+      ]
+    },
+    {
+      "id": "melted-ice-cream",
+      "title": "The melted ice cream",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there was an ice cream incident. What happened?" },
+        { "sender": "Field Elf", "message": "It fell off the cone, entirely, onto the pavement. {{childName}} was inconsolable for six minutes." },
+        { "sender": "Santa", "message": "Six minutes is a proportionate grief for a whole ice cream. Did you replace it?" },
+        { "sender": "Mrs Claus", "message": "Of course you replaced it. Some losses require a replacement, not a lesson." }
+      ]
+    },
+    {
+      "id": "wrong-socks",
+      "title": "The wrong socks",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there was a sock situation this morning." },
+        { "sender": "Field Elf", "message": "The wrong socks. Not the wrong colour — the wrong texture. There were tears." },
+        { "sender": "Santa", "message": "Sock texture is a serious matter. I keep three pairs for this exact reason." },
+        { "sender": "Mrs Claus", "message": "Please buy three more of the correct socks. This is a preventable crisis." }
+      ]
+    },
+    {
+      "id": "party-invitation",
+      "title": "The party invitation",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Was there a party invitation this week?" },
+        { "sender": "Field Elf", "message": "Yes. {{childName}} carried it around all day and read it aloud four times." },
+        { "sender": "Santa", "message": "An invitation is a small piece of paper with enormous weight. Please RSVP promptly." },
+        { "sender": "Mrs Claus", "message": "And help {{childName}} choose a present that is actually for the other child." }
+      ]
+    },
+    {
+      "id": "broken-toy",
+      "title": "The broken toy",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear a favourite toy broke. How is {{childName}} taking it?" },
+        { "sender": "Field Elf", "message": "Quietly. {{childPronounSubject}} put it in a shoebox and said it was resting." },
+        { "sender": "Santa", "message": "Resting. That is the gentlest way to say goodbye to a toy I have ever heard." },
+        { "sender": "Mrs Claus", "message": "Please see if it can be mended. Quiet grief deserves a quiet repair." }
+      ]
+    },
+    {
+      "id": "puddle-jump",
+      "title": "The puddle jump",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How wet did {{childName}} get this week?" },
+        { "sender": "Field Elf", "message": "Fully wet. The puddle was much deeper than it looked. Worth it, apparently." },
+        { "sender": "Santa", "message": "Puddles are always deeper than they look. That is their whole personality." },
+        { "sender": "Mrs Claus", "message": "Please keep spare trousers at the door. This will happen again." }
+      ]
+    },
+    {
+      "id": "slug-rescue",
+      "title": "The slug rescue",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear {{childName}} rescued a slug." },
+        { "sender": "Field Elf", "message": "Moved it to the flowerbed with great ceremony and a leaf. Named it Gerald." },
+        { "sender": "Santa", "message": "Gerald the slug. I would like that in the file." },
+        { "sender": "Mrs Claus", "message": "Please tell {{childName}} that Gerald is very likely fine." }
+      ]
+    },
+    {
+      "id": "library-book",
+      "title": "The library book",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Did the library book get returned on time?" },
+        { "sender": "Field Elf", "message": "One day late, with a drawing of the book inside as an apology." },
+        { "sender": "Santa", "message": "A drawing of the book is a better apology than most letters." },
+        { "sender": "Mrs Claus", "message": "The librarian will have kept the drawing. Librarians always keep the drawings." }
+      ]
+    },
+    {
+      "id": "poorly-night",
+      "title": "The poorly night",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there was a poorly night. How is everyone?" },
+        { "sender": "Field Elf", "message": "Tired. {{childName}} was very brave about it and then fell asleep mid-sentence." },
+        { "sender": "Santa", "message": "Falling asleep mid-sentence is nature's way of saying enough. Let everyone rest." },
+        { "sender": "Mrs Claus", "message": "And wash everything. Twice. I am speaking from experience." }
+      ]
+    },
+    {
+      "id": "tower-built",
+      "title": "The tower",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear a very tall tower was built." },
+        { "sender": "Field Elf", "message": "Taller than {{childName}}. It stood for two minutes and then came down with a cheer." },
+        { "sender": "Santa", "message": "Cheering the collapse is the correct response. The building was the point." },
+        { "sender": "Mrs Claus", "message": "Please photograph the next one. Before the collapse." }
+      ]
+    },
+    {
+      "id": "drawing-on-wall",
+      "title": "The drawing on the wall",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there was a drawing on the wall. Not on paper." },
+        { "sender": "Field Elf", "message": "A very small mural. Behind the sofa. Discovered days later." },
+        { "sender": "Santa", "message": "Behind the sofa is where all great art begins. Ask {{childName}} what it was." },
+        { "sender": "Mrs Claus", "message": "Before you paint over it, take a photograph. You will want it later." }
+      ]
+    },
+    {
+      "id": "new-word-heard",
+      "title": "The new word",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear {{childName}} learned a new word. How did it go?" },
+        { "sender": "Field Elf", "message": "It was repeated at the supermarket, at volume, in the wrong context." },
+        { "sender": "Santa", "message": "That is exactly how new words travel. Say nothing dramatic and it will retire itself." },
+        { "sender": "Mrs Claus", "message": "The bigger the reaction, the longer the word stays. Be boring. Be extremely boring." }
+      ]
+    },
+    {
+      "id": "blue-cup-argument",
+      "title": "The blue cup",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there was an argument about a cup." },
+        { "sender": "Field Elf", "message": "The blue cup. It was in the dishwasher. This was a catastrophe." },
+        { "sender": "Santa", "message": "The blue cup. I have seen empires rise and fall over a blue cup." },
+        { "sender": "Mrs Claus", "message": "Buy a second blue cup. Quietly. Tell nobody." }
+      ]
+    },
+    {
+      "id": "muddy-shoes",
+      "title": "The muddy shoes",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How muddy were the shoes this week?" },
+        { "sender": "Field Elf", "message": "Beyond muddy. There was a small ecosystem in the tread." },
+        { "sender": "Santa", "message": "A small ecosystem is a sign of a good childhood. Wash them outside." },
+        { "sender": "Mrs Claus", "message": "And please do not shout about the mud. Mud washes. Memories don't." }
+      ]
+    },
+    {
+      "id": "sandwich-crusts",
+      "title": "The sandwich crusts",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear the sandwich crusts are still a matter of national debate." },
+        { "sender": "Field Elf", "message": "Yes. Crusts are apparently a different food entirely and cannot be eaten." },
+        { "sender": "Santa", "message": "They are the same food. But cut them off anyway. Choose your battles." },
+        { "sender": "Mrs Claus", "message": "And save them for the birds. The birds have no opinions." }
+      ]
+    },
+    {
+      "id": "bug-funeral",
+      "title": "The bug funeral",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear {{childName}} held a funeral for a bug." },
+        { "sender": "Field Elf", "message": "A full ceremony. A leaf shroud, a small stone, and a few words about the bug's life." },
+        { "sender": "Santa", "message": "A child who gives a bug a funeral is a child with a very good heart." },
+        { "sender": "Mrs Claus", "message": "Please tell {{childName}} that the bug is at peace." }
+      ]
+    },
+    {
+      "id": "imaginary-friend",
+      "title": "The imaginary friend",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there's an imaginary friend in the house now." },
+        { "sender": "Field Elf", "message": "There is. {{childName}} sets a place at the table and blames everything on them." },
+        { "sender": "Santa", "message": "An imaginary friend who takes the blame is a very useful friend. Please give them a name." },
+        { "sender": "Mrs Claus", "message": "And don't worry about it. They usually move out on their own." }
+      ]
+    },
+    {
+      "id": "secret-handshake",
+      "title": "The secret handshake",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear {{childName}} invented a secret handshake." },
+        { "sender": "Field Elf", "message": "Five steps, one of them a hop. It is very serious and mildly painful." },
+        { "sender": "Santa", "message": "A secret handshake is a passport to belonging. Please learn it properly." },
+        { "sender": "Mrs Claus", "message": "I would like to learn it too. I will not tell anyone." }
+      ]
+    },
+    {
+      "id": "made-up-song",
+      "title": "The made-up song",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear {{childName}} made up a song." },
+        { "sender": "Field Elf", "message": "A long one. About a cat. It goes on for some time and does not rhyme." },
+        { "sender": "Santa", "message": "Rhyming is optional. Commitment is not. Please sing along at least once." },
+        { "sender": "Mrs Claus", "message": "Please write the words down. You will want them in twenty years." }
+      ]
+    },
+    {
+      "id": "knock-knock-joke",
+      "title": "The knock-knock joke",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Has {{childName}} told you a knock-knock joke recently?" },
+        { "sender": "Field Elf", "message": "Four in a row. The punchline was 'the door'. I laughed honestly." },
+        { "sender": "Santa", "message": "The punchline was the door. That is the purest form of comedy." },
+        { "sender": "Mrs Claus", "message": "Please laugh every time. This is your duty as an elf." }
+      ]
+    },
+    {
+      "id": "lost-race",
+      "title": "The lost race",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear {{childName}} lost a race at school. How did {{childPronounSubject}} take it?" },
+        { "sender": "Field Elf", "message": "Gutted for about ten minutes, then genuinely pleased for the winner. I was impressed." },
+        { "sender": "Santa", "message": "Being pleased for the winner is the hardest thing in sport. Please note it." },
+        { "sender": "Mrs Claus", "message": "That's character. That's not a small thing." }
+      ]
+    },
+    {
+      "id": "won-race",
+      "title": "The won race",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "And I hear {{childName}} won something this week?" },
+        { "sender": "Field Elf", "message": "A race. Two lengths clear. {{childPronounSubject}} was insufferably pleased, briefly, and then remembered to say good race." },
+        { "sender": "Santa", "message": "Winning with grace is harder than losing with grace. {{childName}} managed both this week." },
+        { "sender": "Mrs Claus", "message": "Please note that. Winning and losing both handled well." }
+      ]
+    },
+    {
+      "id": "pancake-flop",
+      "title": "The pancake flop",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How did the pancake attempt go?" },
+        { "sender": "Field Elf", "message": "The first one stuck. The second one flew. The third one was perfect and was eaten immediately." },
+        { "sender": "Santa", "message": "The first pancake is always the sacrifice. This is universal law." },
+        { "sender": "Mrs Claus", "message": "Please tell {{childName}} that a flying pancake is a good pancake with ambition." }
+      ]
+    },
+    {
+      "id": "first-cinema-trip",
+      "title": "The first cinema trip",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear there was a first cinema trip. How did it go?" },
+        { "sender": "Field Elf", "message": "The film was fine. The seat that folded back up was the real event." },
+        { "sender": "Santa", "message": "The fold-up seat is the true first cinema experience. Nobody escapes it." },
+        { "sender": "Mrs Claus", "message": "Please tell {{childName}} that every single one of us has been trapped by that seat." }
+      ]
+    },
+    {
+      "id": "toothbrush-argument",
+      "title": "The toothbrush argument",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "Any issues with teeth brushing at the moment?" },
+        { "sender": "Field Elf", "message": "A disagreement about angle. {{childName}} believes two seconds is enough." },
+        { "sender": "Santa", "message": "Two seconds is an optimistic position. The dentist will have opinions." },
+        { "sender": "Mrs Claus", "message": "Buy a sand timer. Let the sand be the villain instead of you." }
+      ]
+    },
+    {
+      "id": "sock-with-hole",
+      "title": "The sock with a hole",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear a beloved sock has developed a hole." },
+        { "sender": "Field Elf", "message": "Refused replacement. The hole is now considered a feature." },
+        { "sender": "Santa", "message": "A hole in a beloved sock is a window. Let it be." },
+        { "sender": "Mrs Claus", "message": "Please mend it quietly. The sock will last another winter." }
+      ]
+    },
+    {
+      "id": "family-drawing",
+      "title": "The family drawing",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "I hear {{childName}} drew the whole family. Who made it in?" },
+        { "sender": "Field Elf", "message": "Everyone, including the cat, and an extra figure nobody recognised." },
+        { "sender": "Santa", "message": "An extra figure is always the most interesting one. Please ask who it is." },
+        { "sender": "Mrs Claus", "message": "And if it's nobody, keep it anyway. It means something." }
+      ]
+    },
+    {
+      "id": "sleepover-first",
+      "title": "The first sleepover",
+      "weight": 1,
+      "requires": [],
+      "messages": [
+        { "sender": "Santa", "message": "How did the first sleepover go?" },
+        { "sender": "Field Elf", "message": "Brave face at bedtime, homesick at midnight, asleep by one, delighted by morning." },
+        { "sender": "Santa", "message": "That is the complete first-sleepover arc. {{childName}} did it properly." },
+        { "sender": "Mrs Claus", "message": "Please note that {{childPronounSubject}} stayed. Staying is the whole achievement." }
+      ]
+    }
+  ]
+}

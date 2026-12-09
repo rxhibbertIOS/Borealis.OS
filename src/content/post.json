@@ -1,0 +1,378 @@
+{
+  "tickets": [
+    {
+      "id": "np-20481",
+      "kind": "External",
+      "title": "Field elf application for the Rowan family",
+      "from": "Parent correspondence",
+      "team": "Field Elf Desk",
+      "priority": "Normal",
+      "status": "New",
+      "detail": "A parent would love a friendly Elf on the Shelf-style helper this December and has asked how the North Pole matches an elf to a household.",
+      "time": "just now"
+    },
+    {
+      "id": "inc-8492",
+      "kind": "Internal",
+      "title": "Conveyor seven ribbon sensor is blinking",
+      "from": "Wrapping Bay 4",
+      "team": "Workshop Systems",
+      "priority": "High",
+      "status": "In progress",
+      "detail": "The ribbon sensor is reporting a playful false-positive every third parcel. Manual wrapping is active while the maintenance elves investigate.",
+      "time": "4m ago"
+    },
+    {
+      "id": "req-1774",
+      "kind": "External",
+      "title": "Note to Santa: question about reindeer music",
+      "from": "Nico, age 7",
+      "team": "North Mail",
+      "priority": "Low",
+      "status": "New",
+      "detail": "Do reindeer have favourite music? Nico would like to know before making a playlist for Dasher.",
+      "time": "9m ago"
+    },
+    {
+      "id": "prc-9003",
+      "kind": "Internal",
+      "title": "Cinnamon cloud cocoa restock approval",
+      "from": "Procurement",
+      "team": "Cocoa Desk",
+      "priority": "Normal",
+      "status": "Assigned",
+      "detail": "Procurement requests approval for 2,400 jars of cinnamon cloud cocoa ahead of the twilight shift.",
+      "time": "12m ago"
+    },
+    {
+      "id": "feo-4110",
+      "kind": "External",
+      "title": "Field observation received",
+      "from": "Parent secure form",
+      "team": "Field Elf Office",
+      "priority": "Normal",
+      "status": "Assigned",
+      "detail": "A new private observation has arrived for a child profile and is ready for the assigned field elf to review with Santa.",
+      "time": "18m ago"
+    },
+    {
+      "id": "inc-8514",
+      "kind": "Internal",
+      "title": "Peppermint boiler pressure valve squeaking in C-wing",
+      "from": "Boiler Room 2",
+      "team": "Facilities",
+      "priority": "High",
+      "status": "In progress",
+      "detail": "The main heating valve hits a high C every time steam pressure climbs above normal. Engineers are checking the gasket while keeping radiator output steady.",
+      "time": "24m ago"
+    },
+    {
+      "id": "req-1792",
+      "kind": "External",
+      "title": "Request to leave extra oat biscuits for Blitzen",
+      "from": "Maeve, age 9",
+      "team": "North Mail",
+      "priority": "Low",
+      "status": "New",
+      "detail": "Maeve wants to check whether Blitzen prefers baked oat biscuits or fresh grated carrots next to the hearth.",
+      "time": "31m ago"
+    },
+    {
+      "id": "prc-9018",
+      "kind": "Internal",
+      "title": "Emergency velvet bow spool requisition",
+      "from": "Gift Packaging",
+      "team": "Procurement",
+      "priority": "High",
+      "status": "Assigned",
+      "detail": "Red velvet bow spools are running low in East Wrapping after an unexpected surge of oversized plush parcels.",
+      "time": "38m ago"
+    },
+    {
+      "id": "feo-4129",
+      "kind": "External",
+      "title": "First morning perch check-in for the Patel household",
+      "from": "Parent secure form",
+      "team": "Field Elf Office",
+      "priority": "Normal",
+      "status": "In progress",
+      "detail": "Parents shared a cheerful update that the assigned field elf was spotted on the bookshelf without disturbing the morning routine.",
+      "time": "45m ago"
+    },
+    {
+      "id": "inc-8530",
+      "kind": "Internal",
+      "title": "Sleigh telemetry beacon drifting two arcminutes",
+      "from": "Hangar Control",
+      "team": "Flight Systems",
+      "priority": "High",
+      "status": "Assigned",
+      "detail": "The primary starlight compass on Sleigh Two shows a minor drift during aurora spikes. Calibration elves are running a bench test.",
+      "time": "52m ago"
+    },
+    {
+      "id": "req-1805",
+      "kind": "External",
+      "title": "Question on whether snowmen can receive post",
+      "from": "Callum, age 6",
+      "team": "North Mail",
+      "priority": "Low",
+      "status": "New",
+      "detail": "Callum built a front-yard snowman named Barnaby and asked if a postcard addressed to the garden will be delivered.",
+      "time": "1h ago"
+    },
+    {
+      "id": "np-20504",
+      "kind": "External",
+      "title": "Field elf placement inquiry from the Lindqvist family",
+      "from": "Parent correspondence",
+      "team": "Field Elf Desk",
+      "priority": "Normal",
+      "status": "Assigned",
+      "detail": "Parents asked how evening hide-and-seek rules are explained so younger siblings know the field elf stays gentle and friendly.",
+      "time": "1h ago"
+    }
+  ],
+  "incoming": [
+    {
+      "kind": "Internal",
+      "title": "Loading dock snow-sweep request",
+      "from": "Sleigh Dock",
+      "team": "Facilities",
+      "priority": "High",
+      "detail": "A snow-sweep has been requested before the next cargo train arrives."
+    },
+    {
+      "kind": "External",
+      "title": "Parent asks about personalised elf letters",
+      "from": "Parent correspondence",
+      "team": "North Mail",
+      "priority": "Normal",
+      "detail": "A parent would like to understand how personalised letters and family profiles work."
+    },
+    {
+      "kind": "Internal",
+      "title": "Toy Forge inspection notes uploaded",
+      "from": "Toy Lab",
+      "team": "Quality Control",
+      "priority": "Low",
+      "detail": "A fresh inspection bundle is ready for the quality elves to review."
+    },
+    {
+      "kind": "External",
+      "title": "Note to Santa: asking if elves ever nap",
+      "from": "Toby, age 8",
+      "team": "North Mail",
+      "priority": "Low",
+      "detail": "Toby wonders whether working elves take afternoon naps in tiny hammocks between toy batches."
+    },
+    {
+      "kind": "Internal",
+      "title": "Barcode scanner jam at Parcel Sortation Lane 3",
+      "from": "Mailroom Ops",
+      "team": "Workshop Systems",
+      "priority": "High",
+      "detail": "Sparkle-dust on gift tags is causing occasional read retries on Lane 3; lens cleaning is underway."
+    },
+    {
+      "kind": "External",
+      "title": "Field elf placement inquiry for the Okafor family",
+      "from": "Parent correspondence",
+      "team": "Field Elf Desk",
+      "priority": "Normal",
+      "detail": "Parents would like to register for a gentle household helper and asked what details to include in their profile."
+    },
+    {
+      "kind": "Internal",
+      "title": "Peppermint oil tank level sensor stuck at 99%",
+      "from": "Confectionery Wing",
+      "team": "Workshop Systems",
+      "priority": "Normal",
+      "detail": "The float gauge in Vat 4 hasn't moved all morning despite heavy candy-cane extrusion."
+    },
+    {
+      "kind": "External",
+      "title": "Question about whether dogs can spot field elves",
+      "from": "Amara, age 6",
+      "team": "North Mail",
+      "priority": "Low",
+      "detail": "Amara has a very curious golden retriever and wants to know if the family dog will bark at a visiting elf."
+    },
+    {
+      "kind": "Internal",
+      "title": "Emergency requisition for 500 pairs of anti-static mittens",
+      "from": "Glitter & Tinsel Bay",
+      "team": "Procurement",
+      "priority": "High",
+      "detail": "Dry polar air is causing foil ribbons to cling to assemblers' sleeves during high-speed wrapping."
+    },
+    {
+      "kind": "External",
+      "title": "Updated bedtime schedule for the Chen household",
+      "from": "Parent secure form",
+      "team": "Field Elf Office",
+      "priority": "Normal",
+      "detail": "Parents submitted an updated lights-out note so evening perch visits happen well after storytime."
+    },
+    {
+      "kind": "Internal",
+      "title": "Reindeer runway de-icing salt restock",
+      "from": "Runway Control",
+      "team": "Facilities",
+      "priority": "High",
+      "detail": "North strip requires three pallets of hoof-safe mineral grit ahead of evening flight drills."
+    },
+    {
+      "kind": "External",
+      "title": "Note to Santa: drawing of a jet-powered rocking horse",
+      "from": "Leo, age 5",
+      "team": "North Mail",
+      "priority": "Low",
+      "detail": "Leo sent a crayon blueprint of a rocking horse with twin marshmallow boosters."
+    },
+    {
+      "kind": "Internal",
+      "title": "Marshmallow catapult calibration drift in Toy Lab B",
+      "from": "Toy Lab",
+      "team": "Quality Control",
+      "priority": "Normal",
+      "detail": "Test unit #14 is consistently overshooting the cocoa mug target by six inches."
+    },
+    {
+      "kind": "External",
+      "title": "Parent asks how siblings share one field elf",
+      "from": "Parent correspondence",
+      "team": "Field Elf Desk",
+      "priority": "Normal",
+      "detail": "A family with three children asked how notes and small surprises are balanced fairly across profiles."
+    },
+    {
+      "kind": "Internal",
+      "title": "Hot cocoa thermos return bin overflowing in Breakroom 1",
+      "from": "Canteen Ops",
+      "team": "Cocoa Desk",
+      "priority": "Low",
+      "detail": "Requesting a dish-washing sweep before the evening shift change."
+    },
+    {
+      "kind": "Internal",
+      "title": "Sleigh harness brass polish batch failed shine check",
+      "from": "Stable Stores",
+      "team": "Quality Control",
+      "priority": "Normal",
+      "detail": "Lot #408 leaves a dull haze on sleigh bells; requesting replacement tins from inventory."
+    },
+    {
+      "kind": "External",
+      "title": "Question on what kind of cheese reindeer dislike",
+      "from": "Freya, age 9",
+      "team": "North Mail",
+      "priority": "Low",
+      "detail": "Freya wants to make sure no pungent cheeses are left anywhere near the snack plate on Christmas Eve."
+    },
+    {
+      "kind": "Internal",
+      "title": "Icicle clearance needed above Mailroom East exit",
+      "from": "Mailroom Ops",
+      "team": "Facilities",
+      "priority": "High",
+      "detail": "Heavy eaves buildup is dripping onto outgoing parcel carts."
+    },
+    {
+      "kind": "External",
+      "title": "New child strength observation logged for the Brooks profile",
+      "from": "Parent secure form",
+      "team": "Field Elf Office",
+      "priority": "Normal",
+      "detail": "Parent noted their child helped a younger sibling learn to tie shoelaces all week."
+    },
+    {
+      "kind": "Internal",
+      "title": "Wood-shaving vacuum bag full in Carpentry Bay 2",
+      "from": "Wooden Toys",
+      "team": "Facilities",
+      "priority": "Normal",
+      "detail": "Dust extraction suction has dropped while turning batches of miniature train wheels."
+    },
+    {
+      "kind": "External",
+      "title": "Note to Santa: asking how sleigh navigation works in fog",
+      "from": "Tariq, age 10",
+      "team": "North Mail",
+      "priority": "Low",
+      "detail": "Tariq asked whether Rudolph's nose acts like a lighthouse beam or uses special polar wavelengths."
+    },
+    {
+      "kind": "Internal",
+      "title": "Label printer out of snowflake-watermark thermal rolls",
+      "from": "Dispatch Desk",
+      "team": "Procurement",
+      "priority": "High",
+      "detail": "Outbound priority tagging will pause in 45 minutes unless reserve rolls are delivered."
+    },
+    {
+      "kind": "Internal",
+      "title": "Aurora interference causing static on inter-bay intercoms",
+      "from": "Comms Shack",
+      "team": "Workshop Systems",
+      "priority": "Normal",
+      "detail": "High solar wind is adding faint sleigh-bell chimes to Channel 2 voice traffic."
+    },
+    {
+      "kind": "External",
+      "title": "Parent requests pause on field elf visits during family trip",
+      "from": "Parent secure form",
+      "team": "Field Elf Office",
+      "priority": "Normal",
+      "detail": "Family will be visiting grandparents for three nights and asked if their elf can take a brief workshop rest."
+    },
+    {
+      "kind": "Internal",
+      "title": "Gingerbread mortar batch setting too slowly in humid air",
+      "from": "North Bakery",
+      "team": "Quality Control",
+      "priority": "Normal",
+      "detail": "Royal icing consistency needs adjusting after steam vents raised kitchen humidity."
+    },
+    {
+      "kind": "External",
+      "title": "Question about whether polar bears ever help wrap presents",
+      "from": "Hannah, age 7",
+      "team": "North Mail",
+      "priority": "Low",
+      "detail": "Hannah wondered if polar bears have paws too big for sticky tape or if they handle heavy lifting."
+    },
+    {
+      "kind": "Internal",
+      "title": "Spare bell-tuning forks requested by Harness Guild",
+      "from": "Sleigh Maintenance",
+      "team": "Procurement",
+      "priority": "Low",
+      "detail": "Need six replacement C-major tuning forks to keep front-row harness bells in harmony."
+    },
+    {
+      "kind": "External",
+      "title": "Field elf welcome kit status check for the Sullivan family",
+      "from": "Parent correspondence",
+      "team": "Field Elf Desk",
+      "priority": "Normal",
+      "detail": "Parent submitted their household preferences two days ago and wants to confirm everything is ready."
+    },
+    {
+      "kind": "Internal",
+      "title": "Conveyor 3 belt alignment squeak near Gift Tagging",
+      "from": "Wrapping Bay 1",
+      "team": "Workshop Systems",
+      "priority": "Normal",
+      "detail": "Belt tracks slightly left under heavy board-game boxes; minor tension adjustment needed."
+    },
+    {
+      "kind": "External",
+      "title": "Note to Santa: thanking the elves for last year's telescope",
+      "from": "Maya, age 11",
+      "team": "North Mail",
+      "priority": "Low",
+      "detail": "Maya shared a sketch of Saturn's rings she drew using the telescope she received last December."
+    }
+  ]
+}

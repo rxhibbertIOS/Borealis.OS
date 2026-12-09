@@ -1,0 +1,878 @@
+{
+  "categories": [
+    {
+      "id": "workshop-craft",
+      "label": "Workshop craft",
+      "articles": [
+        {
+          "id": "ribbon-tension",
+          "title": "Ribbon tension and tidy corners",
+          "summary": "A practical guide for a gift that feels exciting before it is opened.",
+          "body": [
+            "Begin with a generous, measured length of ribbon. The aim is a secure, happy bow — not a parcel that looks as though it has been caught in a blizzard.",
+            "For delicate corners, fold in small stages and pause for the quality bell. If it rings softly, the parcel is ready for its journey.",
+            "Never pull a bow tighter than you would pull a handshake. A parcel should feel welcomed, not restrained."
+          ]
+        },
+        {
+          "id": "sparkle-materials",
+          "title": "Sparkle-safe wrapping materials",
+          "summary": "Choosing magic that stays where it belongs.",
+          "body": [
+            "Use workshop-approved starlight foil for any gift likely to travel through damp clouds. Loose glitter is for approved craft tables only.",
+            "Every material is checked for softness, durability and a little moment of delight.",
+            "If a material sheds, it is not a wrapping material. It is a mess with ambitions."
+          ]
+        },
+        {
+          "id": "label-protocol",
+          "title": "The great label protocol",
+          "summary": "How a tiny label finds the right doorstep.",
+          "body": [
+            "A label carries route, region, delivery window and a quiet bit of North Pole magic. Read it twice, then let the routing mesh do its clever work.",
+            "If a label is smudged, do not guess. Take it to the Label Desk, where a second pair of eyes and a biscuit are always available.",
+            "Labels are not decorations. A pretty label on the wrong parcel is a very well-dressed mistake."
+          ]
+        },
+        {
+          "id": "gift-box-geometry",
+          "title": "Gift box geometry for beginners",
+          "summary": "Why a square parcel travels better than a hopeful one.",
+          "body": [
+            "A well-measured box protects the gift, stacks neatly in the sleigh and survives a rooftop landing. A hopeful box does none of these things.",
+            "Measure twice, fold once, and never force a lid. If it needs force, it needs a bigger box.",
+            "Corners should be crisp but not sharp. A parcel should feel pleasant to hold, even through a glove."
+          ]
+        },
+        {
+          "id": "tape-dispenser-whispering",
+          "title": "Tape dispenser whispering",
+          "summary": "How to calm a dispenser that has become emotional.",
+          "body": [
+            "Tape dispensers are sensitive instruments. They respond poorly to being yanked, dropped or blamed in front of other dispensers.",
+            "Speak in a low, steady voice. Offer a fresh roll and a clean strip of paper to practise on. Most dispensers settle within a minute.",
+            "If a dispenser begins to sing, do not panic. Hum along quietly, then gently redirect it to the next parcel."
+          ]
+        },
+        {
+          "id": "paper-folding-quietly",
+          "title": "Folding paper without startling anyone",
+          "summary": "A quiet workshop is a clever workshop.",
+          "body": [
+            "Fold away from your body, with slow hands and steady breath. Sharp creases come from calm movements, not fast ones.",
+            "If the paper tears, do not sigh loudly. Sighing is contagious in a wrapping bay. Take a fresh sheet and begin again.",
+            "Fold with the grain, not against it. Paper has opinions, and it is easier to agree with them."
+          ]
+        },
+        {
+          "id": "quality-bell-calibration",
+          "title": "Quality bell calibration",
+          "summary": "How to know a parcel is truly ready.",
+          "body": [
+            "The quality bell rings when a parcel is secure, tidy and likely to delight. It does not ring for parcels that are merely finished.",
+            "Test the bell each morning with a known-good parcel. If it rings too eagerly, it needs tuning. If it does not ring at all, it needs rest.",
+            "Never argue with the bell. The bell has seen more parcels than you have."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cocoa-comfort",
+      "label": "Cocoa & comfort",
+      "articles": [
+        {
+          "id": "long-shift-cocoa",
+          "title": "Cocoa preparation for long shifts",
+          "summary": "Warm mugs, calm hands and excellent marshmallows.",
+          "body": [
+            "Good cocoa begins with a warm mug and ends with a checked allergy card. Keep the cinnamon gentle and the welcome generous.",
+            "A cocoa break is not a delay. It is preventative maintenance for brilliant ideas.",
+            "Pour slowly. A rushed pour scalds the cocoa and disappoints the marshmallows."
+          ]
+        },
+        {
+          "id": "cosy-corners",
+          "title": "Cosy corner standards",
+          "summary": "A good rest space keeps the workshop kind.",
+          "body": [
+            "Every cosy corner needs a blanket, a quiet lamp and room for someone to take three unhurried breaths.",
+            "Please return storybooks to the shelf facing out, so the next reader can spot a favourite.",
+            "Cosy corners are not for meetings. If someone is in a cosy corner, they are resting. Leave them be."
+          ]
+        },
+        {
+          "id": "marshmallow-arithmetic",
+          "title": "Marshmallow arithmetic",
+          "summary": "Counting, sharing and the fair distribution of fluff.",
+          "body": [
+            "The correct number of marshmallows is one more than you think, unless there is a shortage, in which case it is one fewer and shared generously.",
+            "Count marshmallows before the cocoa is poured, not after. Counting after is a negotiation, not an inventory.",
+            "If the count is disputed, the Cocoa Desk has the final word. The Cocoa Desk is calm and always has a spare bag."
+          ]
+        },
+        {
+          "id": "allergy-cards-and-care",
+          "title": "Allergy cards and care",
+          "summary": "Why a small card prevents a large problem.",
+          "body": [
+            "Every mug served must be checked against the allergy card on file. This is not a formality. It is the whole point.",
+            "If a card is missing, do not improvise. Ask. A minute of asking is worth an evening of worry.",
+            "Allergy cards are private. They are kept in a closed drawer, not discussed in corridors, and never mentioned in front of visitors."
+          ]
+        },
+        {
+          "id": "tea-for-the-not-cocoa-elves",
+          "title": "Tea for the not-cocoa elves",
+          "summary": "Some elves prefer tea, and that is entirely reasonable.",
+          "body": [
+            "The teapot is a valued member of the Cocoa Desk and should be treated with the same warmth as the cocoa urn.",
+            "Offer tea without judgement. An elf who drinks tea is not a lesser elf. They are simply a different sort of comfort.",
+            "Green tea for focus, black tea for warmth, herbal tea for the end of a long day. The kettle is on."
+          ]
+        },
+        {
+          "id": "break-room-humming",
+          "title": "The gentle art of break-room humming",
+          "summary": "Music without a performance.",
+          "body": [
+            "Humming in the break room is welcome as long as it is gentle, in tune, and not the same four bars for an hour.",
+            "If someone is reading, hum more quietly. If someone is sleeping, do not hum at all.",
+            "A workshop that hums together works together. A workshop that whistles together is showing off."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "routes-weather",
+      "label": "Routes & weather",
+      "articles": [
+        {
+          "id": "aurora-forecast",
+          "title": "Reading an aurora forecast",
+          "summary": "What the colours say about clear sky corridors.",
+          "body": [
+            "Turquoise ribbons usually mean a calm upper route. Violet flickers suggest the navigation team should run an extra check.",
+            "No forecast replaces a careful pilot, but a good forecast makes the cocoa taste even better.",
+            "Auroras are honest. If they look uncertain, they are uncertain. Trust the sky and check the mesh."
+          ]
+        },
+        {
+          "id": "rooftop-etiquette",
+          "title": "Rooftop arrival etiquette",
+          "summary": "Small considerations for very big nights.",
+          "body": [
+            "Arrive softly, respect sleeping households and leave every place just as peaceful as you found it. Reindeer snacks belong well away from chimneys.",
+            "If a cat is on the roof, do not disturb it. Cats have long memories and short tempers.",
+            "Check the chimney width before committing. A tight squeeze is a fire hazard and a bad start to the evening."
+          ]
+        },
+        {
+          "id": "cloud-handover",
+          "title": "Cloud lane handover",
+          "summary": "Keeping the route mesh graceful across time zones.",
+          "body": [
+            "Each handover includes weather, local customs and a glow check. Write clearly: somebody on the other side of the world is relying on your note.",
+            "Handovers should be brief, accurate and kind. Nobody needs to know about your difficult lunch.",
+            "If you cannot finish your note, say so in the note. Honesty is more useful than a neat lie."
+          ]
+        },
+        {
+          "id": "reading-fog-banks",
+          "title": "Reading fog banks",
+          "summary": "When to slow down and when to wait.",
+          "body": [
+            "Fog banks are not obstacles. They are reminders. Slow down, switch on the glow lamps, and trust the instruments more than your eyes.",
+            "If the fog is thick enough that you can taste it, land and wait. The schedule is flexible. The sleigh is not.",
+            "Fog usually clears within twenty minutes. Use the time for a cocoa and a stretch."
+          ]
+        },
+        {
+          "id": "sleigh-lane-courtesy",
+          "title": "Sleigh lane courtesy",
+          "summary": "How to share the sky without incident.",
+          "body": [
+            "Keep to the right in the upper lanes, signal before turning, and never overtake another sleigh in a narrow corridor.",
+            "If another pilot is struggling, slow down and check in. Courtesy in the sky is remembered for years.",
+            "A wave from a passing sleigh is not an invitation to race. It is a wave."
+          ]
+        },
+        {
+          "id": "snow-quality-grading",
+          "title": "Snow quality grading",
+          "summary": "From fluffy to treacherous, and everything between.",
+          "body": [
+            "Grade snow from one to five: one is slush, three is squeaky, five is the perfect snowball. Runway snow must be a three or better.",
+            "Wet snow is heavier than it looks and slows the runners. Dry snow is fast and loud. Both are useful to know before takeoff.",
+            "If the snow is actively sneezing — that is, falling in small unpredictable bursts — wait ten minutes."
+          ]
+        },
+        {
+          "id": "the-polite-wind",
+          "title": "The polite wind",
+          "summary": "Why a brisk breeze is better than a gust.",
+          "body": [
+            "A polite wind pushes gently at your back and asks nothing in return. A gust shoves, and shoving is not weather, it is rudeness.",
+            "Check the ridge before every flight. If the wind is apologising, that is a good sign. If it is shouting, land.",
+            "Never argue with the wind. You will lose, and you will lose loudly."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-kindness",
+      "label": "People & kindness",
+      "articles": [
+        {
+          "id": "noticing-strengths",
+          "title": "Noticing strengths",
+          "summary": "A field guide to encouraging every sort of wonderful.",
+          "body": [
+            "Be specific. 'You kept trying when the tower fell' lands more warmly than a vague cheer.",
+            "A strength can be quiet, noisy, practical, creative, gentle or brave. The workshop has room for all of them.",
+            "Write strengths down. A remembered compliment is worth three forgotten ones."
+          ]
+        },
+        {
+          "id": "gentle-reset",
+          "title": "Gentle reset moments",
+          "summary": "How to make space for a fresh start.",
+          "body": [
+            "Everyone has wobbly days. Offer a pause, name what went well, and look for the next kind choice together.",
+            "Records should always be compassionate, useful and private to the people trusted with them.",
+            "A reset is not a punishment. It is a doorway with a welcome mat."
+          ]
+        },
+        {
+          "id": "writing-kind-notes",
+          "title": "Writing kind notes",
+          "summary": "How to put warmth on paper without overshooting.",
+          "body": [
+            "Keep it short, keep it specific, keep it true. A single honest sentence is worth a paragraph of praise.",
+            "Write the note you would want to receive on a tired day. That is usually the right note.",
+            "If you cannot think of anything kind to say, you have not looked closely enough yet."
+          ]
+        },
+        {
+          "id": "listening-without-interrupting",
+          "title": "Listening without interrupting",
+          "summary": "The hardest and best skill in the workshop.",
+          "body": [
+            "Let the other person finish. That is the whole rule. The rest is technique.",
+            "Nod, keep your hands still, and resist the urge to solve. Most people need to be heard before they need to be helped.",
+            "If a child is talking, get down to their eye level. It changes the whole conversation."
+          ]
+        },
+        {
+          "id": "thanking-the-quiet-helpers",
+          "title": "Thanking the quiet helpers",
+          "summary": "Noticing the ones who never ask to be noticed.",
+          "body": [
+            "Some elves keep the workshop running without ever appearing on a notice board. Find them. Thank them. Say what specifically you are grateful for.",
+            "A quiet helper who is thanked will remain a quiet helper. A quiet helper who is never thanked will eventually become a tired one.",
+            "If you cannot think who the quiet helper is, it may be you. Take a break."
+          ]
+        },
+        {
+          "id": "privacy-and-trust",
+          "title": "Privacy and trust",
+          "summary": "What we keep, and why we keep it.",
+          "body": [
+            "Anything written in a child's file is held in trust. It is not small talk, it is not a story to tell, and it is not for corridor conversation.",
+            "If someone asks about a child's file, redirect them to the List Keeper. Kindly. Without elaborating.",
+            "Trust is built in years and lost in a sentence. Please be careful with your sentences."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reindeer-care",
+      "label": "Reindeer care",
+      "articles": [
+        {
+          "id": "daily-hoof-checks",
+          "title": "Daily hoof checks",
+          "summary": "The five-minute routine that keeps the herd flying.",
+          "body": [
+            "Check each hoof for warmth, splits and small stones. A warm hoof is a good hoof. A stone is a complaint.",
+            "Reindeer are stoic and will rarely mention discomfort. You must look, not ask.",
+            "If a hoof is tender, tell the Vet Desk before flight practice. A tender hoof is a grounded reindeer."
+          ]
+        },
+        {
+          "id": "apple-slicing-standards",
+          "title": "Apple slicing standards",
+          "summary": "The correct thickness, the correct generosity.",
+          "body": [
+            "Slices should be thick enough to satisfy, thin enough to share, and always cut fresh. Reindeer can taste a tired apple.",
+            "One apple per reindeer per check is the standard. Two is a kindness and should be logged.",
+            "Comet will attempt to negotiate a third. Comet is always negotiating. This is normal."
+          ]
+        },
+        {
+          "id": "blanket-fluffiness-grades",
+          "title": "Blanket fluffiness grades",
+          "summary": "From 'serviceable' to 'extremely fluffy'.",
+          "body": [
+            "Every blanket is graded at the start of the season. Grade three is standard. Grade five is extremely fluffy and is reserved for cold nights.",
+            "Blankets are assigned, not claimed. If a reindeer has claimed a blanket, gently remind them that blankets are shared.",
+            "A disputed blanket should be taken to the Stable One, who has seen every dispute and has a firm handshake."
+          ]
+        },
+        {
+          "id": "reading-reindeer-moods",
+          "title": "Reading reindeer moods",
+          "summary": "Ears, eyebrows and the occasional dramatic sigh.",
+          "body": [
+            "Ears forward: interested. Ears back: thinking. Ears flat: do not approach with a saddle.",
+            "Eyebrows are the real language. A raised eyebrow is a question. Two raised eyebrows is a negotiation.",
+            "A dramatic sigh is not a complaint. It is a reindeer being a reindeer."
+          ]
+        },
+        {
+          "id": "flight-practice-prep",
+          "title": "Flight practice preparation",
+          "summary": "How to get eight reindeer into the air on time.",
+          "body": [
+            "Hydrate first, check hooves second, then run the pre-flight stretch. A stiff reindeer climbs badly.",
+            "Runway snow must be graded before takeoff. Never fly on slush.",
+            "If one reindeer is reluctant, the whole team waits. A reluctant reindeer is a safety issue, not a mood."
+          ]
+        },
+        {
+          "id": "the-eyebrow-language",
+          "title": "The eyebrow language",
+          "summary": "A short dictionary of a very important dialect.",
+          "body": [
+            "One eyebrow raised: 'I have a question.' Two eyebrows raised: 'I have an opinion.' No eyebrows raised: 'I am asleep.'",
+            "Prancer uses eyebrows for emphasis. Dancer uses them for comedy. Comet uses them for negotiations.",
+            "If you cannot read the eyebrows, ask the Stable One. The Stable One is fluent."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toy-lab-and-invention",
+      "label": "Toy lab & invention",
+      "articles": [
+        {
+          "id": "prototype-testing-rules",
+          "title": "Prototype testing rules",
+          "summary": "How to try a new toy without breaking a new elf.",
+          "body": [
+            "Test one feature at a time. A toy with three new features and a failure will not tell you which one failed.",
+            "Log every test, even the boring ones. The boring tests are the ones that prove the toy is safe.",
+            "If a prototype frightens a test elf, it will frighten a child. Revisit the design before the next test."
+          ]
+        },
+        {
+          "id": "glitter-containment",
+          "title": "Glitter containment",
+          "summary": "The ongoing war between sparkle and gravity.",
+          "body": [
+            "All loose glitter must remain at approved craft tables, in approved trays, with an approved lid on standby.",
+            "If glitter escapes, do not chase it. Escaped glitter is now decorative. Sweep it towards the door and note the incident.",
+            "Sprout is not to be blamed for all glitter incidents. Only most of them."
+          ]
+        },
+        {
+          "id": "giggle-volume-calibration",
+          "title": "Giggle volume calibration",
+          "summary": "Setting one, two and three, and when to use each.",
+          "body": [
+            "Setting one is a whisper — for quiet shelves and bedtime. Setting two is a chuckle — for general use. Setting three is a party — for parties only.",
+            "Test each toy at all three settings before it leaves the lab. A toy that only works on setting three is a toy that will be hidden in a cupboard.",
+            "Volume dials must be physically tactile. Children should be able to feel the setting change."
+          ]
+        },
+        {
+          "id": "small-shelf-management",
+          "title": "Small shelf management",
+          "summary": "Where tiny things live, and why they matter.",
+          "body": [
+            "The small shelf holds the tiny toys, the tinier toys and the tinier still. Order is maintained alphabetically, then by size, then by mood.",
+            "If the small shelf is full, do not build a tinier shelf. Review what is on the current shelf and retire what no longer fits.",
+            "Everything on the small shelf must be safe for a child to put in a pocket."
+          ]
+        },
+        {
+          "id": "teddy-quality-control",
+          "title": "Teddy quality control",
+          "summary": "Seams, softness, and a decent hug.",
+          "body": [
+            "Every teddy is hugged before it leaves the lab. If the hug is unsatisfactory, the teddy is returned to stitching with a kind note.",
+            "Check the seams at the shoulders and the base of the tail. These are the stress points.",
+            "A teddy with a loose eye must never leave the lab. A missing eye is upsetting. A loose one is alarming."
+          ]
+        },
+        {
+          "id": "kindness-bell-design",
+          "title": "The kindness bell design",
+          "summary": "A tiny bell that rings for good behaviour only.",
+          "body": [
+            "The kindness bell rings when someone nearby is kind. It does not ring for rushed kindness, loud kindness, or kindness performed for applause.",
+            "Calibrate gently. A bell that rings too often becomes wallpaper. A bell that rings too rarely becomes a mystery.",
+            "If the bell rings in an empty room, note it. It may mean someone was kind yesterday and is being remembered."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sleigh-and-garage",
+      "label": "Sleigh & garage",
+      "articles": [
+        {
+          "id": "runner-polish-technique",
+          "title": "Runner polish technique",
+          "summary": "Shiny is a byproduct. Smooth is the goal.",
+          "body": [
+            "Polish with long, even strokes in one direction. Short scrubbing strokes leave the runner confused and slightly smug.",
+            "Buff the polish until it disappears. The shine should come from smoothness, not from leftover product.",
+            "Store the polish cloth folded. A crumpled cloth is a hazard on a smooth floor."
+          ]
+        },
+        {
+          "id": "brake-gentleness-standard",
+          "title": "The brake gentleness standard",
+          "summary": "How gentle is too gentle.",
+          "body": [
+            "Brakes should slow the sleigh in a smooth, predictable line. A brake that is too gentle will not stop in time. A brake that is too sharp will bruise the reindeer's trust.",
+            "Test brakes at walking pace before testing at speed. Then test at walking pace again, because brakes that have been tested at speed are different brakes.",
+            "If the brake feels 'polite' on the first test, it is probably correct."
+          ]
+        },
+        {
+          "id": "screw-jar-conventions",
+          "title": "Screw jar conventions",
+          "summary": "A small jar with a large social role.",
+          "body": [
+            "The screw jar holds retired screws, spare screws and screws with no obvious home. They are kept together so that none of them feel rejected.",
+            "Do not take a screw from the screw jar without adding one. This is the oldest rule in the garage.",
+            "If the screw jar is full, it is time for a screw audit. The screw audit is a calm and orderly event."
+          ]
+        },
+        {
+          "id": "tiny-lantern-fitting",
+          "title": "Fitting a tiny lantern",
+          "summary": "Because a sleigh looks better with a tiny hat.",
+          "body": [
+            "Attach the tiny lantern to the front-left corner, facing forward. It should illuminate the path, not the driver.",
+            "The lantern should be bright enough to see by and dim enough not to startle a reindeer. This balance is the whole craft.",
+            "If the lantern rattles, it is not fitted correctly. Rattles are for babies and sleigh bells, not lanterns."
+          ]
+        },
+        {
+          "id": "preflight-walkaround",
+          "title": "The pre-flight walkaround",
+          "summary": "Ten minutes that save an evening.",
+          "body": [
+            "Walk the full length of the sleigh, from runner tip to runner tip. Check the seat, the bells, the lantern, the runners, the brake and the rear storage.",
+            "Look up as well as down. A bird's nest in the rigging is rare but ruinous.",
+            "Sign the walkaround sheet. A signed sheet is a promise, and a promise is the first thing every sleigh deserves."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mail-and-letters",
+      "label": "Mail & letters",
+      "articles": [
+        {
+          "id": "reading-letters-kindly",
+          "title": "Reading letters kindly",
+          "summary": "Every letter was written by someone hopeful.",
+          "body": [
+            "Read each letter as though the child is watching you. Because in a way, they are — they are waiting for an answer.",
+            "If a letter is rude or angry, read it twice before responding. The second reading is usually more accurate.",
+            "Never laugh at a request. A request that seems silly to you may be the bravest thing a child has ever written."
+          ]
+        },
+        {
+          "id": "reply-letter-handwriting",
+          "title": "Reply letter handwriting",
+          "summary": "How to write so that small eyes can follow.",
+          "body": [
+            "Use clear, rounded letters. Avoid long flourishes and sharp angles. The curly handwriting frightens the little ones.",
+            "Keep each sentence short. A child should be able to read half a line and feel proud before the next half begins.",
+            "Sign clearly. A signature that cannot be read is a mystery, and mysteries are for stories, not letters."
+          ]
+        },
+        {
+          "id": "stamp-machine-whispering",
+          "title": "Stamp machine whispering",
+          "summary": "How to keep the machine calm and dignified.",
+          "body": [
+            "The stamp machine responds best to routine. Feed it envelopes at a steady pace, and it will stamp at a steady pace.",
+            "If the machine begins to wobble, stop. Do not feed it another envelope to see what happens. That is how incidents begin.",
+            "Compliment the machine occasionally. It is not required, but it is kind, and it improves the quality of the stamp."
+          ]
+        },
+        {
+          "id": "routing-the-impossible",
+          "title": "Routing the impossible",
+          "summary": "When an address does not technically exist.",
+          "body": [
+            "Some letters arrive with addresses that are drawings, riddles or stars. These are not mistakes. They are requests for help.",
+            "Take impossible letters to the List Keeper. The List Keeper has a small shelf of 'probably' and a larger shelf of 'we will find a way'.",
+            "Never return a letter as undeliverable until you have asked three people. The fourth person is usually the one who knows."
+          ]
+        },
+        {
+          "id": "keeping-letters-dry",
+          "title": "Keeping letters dry",
+          "summary": "Because a damp letter is a small tragedy.",
+          "body": [
+            "Letters should be stored in dry, flat trays. If a letter becomes damp, separate it from the others immediately and dry it slowly.",
+            "Do not use a hot press to dry a letter. It will cook the ink and upset everyone.",
+            "If a drawing is water-damaged, keep it anyway. The child will be more upset by a missing drawing than a slightly crinkled one."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storytelling-and-traditions",
+      "label": "Storytelling & traditions",
+      "articles": [
+        {
+          "id": "choosing-bedtime-stories",
+          "title": "Choosing bedtime stories",
+          "summary": "How to pick the right story for the right night.",
+          "body": [
+            "A bedtime story should end with a soft landing. If the story ends with a chase, the child will not sleep for an hour.",
+            "Choose a story with a small hero and a small problem solved kindly. Those are the stories that build the deepest confidence.",
+            "If the child has asked for the same story four times, that is not a failure of variety. It is a signal that this story is doing important work."
+          ]
+        },
+        {
+          "id": "the-three-happy-endings-rule",
+          "title": "The three happy endings rule",
+          "summary": "Because some stories need more than one.",
+          "body": [
+            "A good bedtime story can have one, two or three happy endings. Three is the maximum. Any more and the story begins to feel greedy.",
+            "Each happy ending should resolve a different part of the story. One for the main problem, one for the friendship, and one for the small cake.",
+            "The third happy ending is the one the child will remember. Make it gentle."
+          ]
+        },
+        {
+          "id": "reading-aloud-with-voices",
+          "title": "Reading aloud with voices",
+          "summary": "A short guide to doing all the characters.",
+          "body": [
+            "You do not need a hundred voices. You need three: the narrator, the hero, and the character who is having a difficult time.",
+            "The narrator should sound like someone who loves the story. The hero should sound like someone who is trying. The difficult character should sound like someone who is about to change.",
+            "Do not do a cat voice unless you can do it well. A bad cat voice ruins a story."
+          ]
+        },
+        {
+          "id": "keeping-traditions-warm",
+          "title": "Keeping traditions warm",
+          "summary": "Why the small rituals matter more than the big ones.",
+          "body": [
+            "The tradition a child remembers is rarely the biggest one. It is usually the small, repeated thing that happened every week without fail.",
+            "If a tradition has become a chore, change it. A tired tradition is a tradition that will be quietly abandoned.",
+            "Add one tradition this year. Not a large one. A pancake. A song. A walk. Something that can survive a busy week."
+          ]
+        },
+        {
+          "id": "writing-things-down",
+          "title": "Writing things down",
+          "summary": "The small habit that keeps a workshop kind.",
+          "body": [
+            "Write down the good things as well as the difficult ones. A file that only records difficulty is not a fair record of a childhood.",
+            "Date every entry. A memory without a date becomes a legend, and legends are rarely accurate.",
+            "Read your own writing back before you file it. If it sounds cold, warm it up. If it sounds vague, sharpen it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music-and-bells",
+      "label": "Music & bells",
+      "articles": [
+        {
+          "id": "bell-tuning-basics",
+          "title": "Bell tuning basics",
+          "summary": "How to bring a flat bell back to life.",
+          "body": [
+            "A flat bell is usually a sign of a cold tower or a nervous ringer. Warm the tower gently and ring once, slowly, before attempting a tune.",
+            "If a bell remains flat after warming, it may be the rope, not the bell. Check the rope before you adjust the bell.",
+            "A bell that is slightly sharp is fine. A bell that is slightly flat is fine. A bell that is dramatically either is a project."
+          ]
+        },
+        {
+          "id": "the-small-bell-humility",
+          "title": "The small bell's humility",
+          "summary": "A short note on a very confident bell.",
+          "body": [
+            "The small bell has a lovely tone and a tendency towards smugness. This is not a flaw. It is a characteristic that requires management.",
+            "Remind the small bell, gently and often, that a bell is only as good as the tune it rings. A solo bell is a doorbell.",
+            "If the small bell begins to show off, ring it once and put it down. Do not argue with a bell. It will only ring louder."
+          ]
+        },
+        {
+          "id": "boot-choir-arrangement",
+          "title": "Boot choir arrangement",
+          "summary": "How to get six squeaky boots into harmony.",
+          "body": [
+            "The boot choir is best arranged in a semicircle, with the squeakiest boot on the left. This is not superstition. It is acoustics.",
+            "Each boot should be polished before practice. A dusty boot makes a dull sound and a dull sound makes a dull choir.",
+            "If the boot choir begins to compete with the bell choir, the boot choir wins. Boots are louder and have more opinions."
+          ]
+        },
+        {
+          "id": "hum-in-the-right-key",
+          "title": "Humming in the right key",
+          "summary": "A workshop that hums together stays together.",
+          "body": [
+            "The workshop's natural hum is in the key of cocoa. It is warm, low and slightly sweet. New elves should listen before they join in.",
+            "If you cannot find the key, hum quietly and adjust. A quiet wrong note is forgivable. A loud one is not.",
+            "The kettle hums in the same key. This is not a coincidence. It is a very old agreement."
+          ]
+        },
+        {
+          "id": "silence-as-music",
+          "title": "Silence as music",
+          "summary": "The most important part of any tune.",
+          "body": [
+            "A tune without silence is not a tune. It is a noise. The rests are as important as the notes.",
+            "If you are unsure where the rests should be, listen to the room. The room will tell you when to stop.",
+            "Silence is not an absence. It is a kindness you offer to whoever comes next."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safety-and-warnings",
+      "label": "Safety & warnings",
+      "articles": [
+        {
+          "id": "chimney-width-checks",
+          "title": "Chimney width checks",
+          "summary": "Measure before you commit.",
+          "body": [
+            "Every chimney must be measured before entry. The minimum width is printed on the chimney chart in the sleigh and in every elf's pocket notebook.",
+            "If a chimney is too narrow, do not attempt it. Leave the gift with a neighbour, a note and a chocolate. It will be found.",
+            "A chimney that has been recently swept is a joy. A chimney that has not been recently swept is a hazard. Ask first."
+          ]
+        },
+        {
+          "id": "wet-sock-slipping-hazard",
+          "title": "Wet sock slipping hazard",
+          "summary": "The most common accident in the workshop.",
+          "body": [
+            "Wet socks on wooden floors are the leading cause of tumbles in the North Pole. Please change into dry socks when entering the building.",
+            "If a floor is wet, place the yellow sign immediately. The yellow sign has saved more ankles than any other object in the workshop.",
+            "If you see someone slipping, do not laugh. Steady them. Laughing is permitted only after they are safe and have also laughed."
+          ]
+        },
+        {
+          "id": "cat-on-the-hearth-protocol",
+          "title": "Cat on the hearth protocol",
+          "summary": "How to deliver a gift without waking a cat.",
+          "body": [
+            "If a cat is asleep on the hearth, do not approach. Deliver the gift to the nearest safe surface and retreat.",
+            "If a cat is awake on the hearth, do not approach. A cat awake on the hearth is a cat with plans.",
+            "If a cat is on the hearth and there is no other way to deliver, leave the gift outside and note the delivery as 'assisted by a cat'. This is an acceptable note."
+          ]
+        },
+        {
+          "id": "ice-on-the-steps",
+          "title": "Ice on the steps",
+          "summary": "A short reminder, every winter.",
+          "body": [
+            "Salt the steps before dawn and again before the morning rush. A morning rush on unsalted steps is a morning of incidents.",
+            "Do not use the salted steps to test the brake. That is not what they are for.",
+            "If you slip, tell the workshop nurse. Pride is not a substitute for an ice pack."
+          ]
+        },
+        {
+          "id": "emergency-cocoa-drill",
+          "title": "The emergency cocoa drill",
+          "summary": "Why every elf should know where the urn is.",
+          "body": [
+            "In an emergency, the Cocoa Desk is the rally point. It is warm, it is central, and it has a kettle.",
+            "The drill is simple: walk, do not run, to the nearest cocoa hatch. Check that everyone around you is calm. Wait for the Cocoa Desk to confirm all-clear.",
+            "The emergency cocoa is not a treat. It is a stabiliser. Drink it slowly and then help."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "field-elf-handbook",
+      "label": "Field Elf handbook",
+      "articles": [
+        {
+          "id": "first-week-with-a-child",
+          "title": "Your first week with a child",
+          "summary": "How to begin without overwhelming anyone.",
+          "body": [
+            "Spend the first week listening. Do not offer advice, do not write reports, do not try to be interesting. Just be present and steady.",
+            "Learn the rhythm of the household. Learn which chair is the child's chair. Learn where the biscuits live.",
+            "Write nothing in the first week except the child's name, the date, and one thing that made you smile. That is enough."
+          ]
+        },
+        {
+          "id": "writing-field-notes",
+          "title": "Writing field notes",
+          "summary": "Facts, kindness and one honest sentence.",
+          "body": [
+            "Field notes should be readable by the family without causing embarrassment. If you would not say it in the room, do not write it in the file.",
+            "Start each entry with something the child did, not something the child is. 'Shared a crayon' is a fact. 'Is generous' is a judgement.",
+            "Finish each entry with one sentence about how the child seemed. This is the sentence the family will read twice."
+          ]
+        },
+        {
+          "id": "what-to-do-when-a-child-cries",
+          "title": "What to do when a child cries",
+          "summary": "Nothing clever. Just be there.",
+          "body": [
+            "Sit down. Do not tower. Offer a tissue. Do not ask what is wrong until the crying has slowed.",
+            "Do not say 'don't cry'. That has never helped anyone. Say 'I'm here' instead.",
+            "Once the crying has stopped, ask one gentle question. One. Not three. Then listen to the whole answer."
+          ]
+        },
+        {
+          "id": "celebrating-small-wins",
+          "title": "Celebrating small wins",
+          "summary": "Why a sticker is worth a hundred lectures.",
+          "body": [
+            "Small wins are the ones that build a life. Notice them out loud, specifically and promptly.",
+            "A celebration should match the win. A huge celebration for a small win makes the child suspicious. A small celebration for a huge win makes the child feel unseen.",
+            "If the child brushes off the celebration, celebrate again tomorrow. Quietly. They will hear it."
+          ]
+        },
+        {
+          "id": "when-to-ask-santa",
+          "title": "When to ask Santa",
+          "summary": "The judgment call every field elf makes.",
+          "body": [
+            "Ask Santa when something is beyond your role, when a child's safety is involved, or when you simply do not know what to do. All three are good reasons.",
+            "Do not wait until the end of the week if something is heavy. Santa would rather hear it on a Tuesday than a Sunday.",
+            "Asking for help is not a weakness. It is a sign that you are paying attention."
+          ]
+        },
+        {
+          "id": "elf-self-care",
+          "title": "Elf self-care",
+          "summary": "You cannot pour cocoa from an empty urn.",
+          "body": [
+            "Take one evening off a week. A whole evening. Not a stolen hour, not a working dinner. An evening.",
+            "Sleep is not a luxury. It is the foundation of patience, and patience is the foundation of your work.",
+            "If you are struggling, write to Mrs Claus. Not a report. A letter. She reads every one."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night-shift-and-rest",
+      "label": "Night shift & rest",
+      "articles": [
+        {
+          "id": "quiet-hours-checklist",
+          "title": "Quiet hours checklist",
+          "summary": "The five things to check before lights out.",
+          "body": [
+            "Check the cocoa urn is covered. Check the lanterns are low. Check the doors are shut. Check the mitten is somewhere sensible. Check the sky is behaving.",
+            "If any of the five is wrong, fix it before you sit down. A five-minute fix now is a twenty-minute fix at midnight.",
+            "Sign the checklist. A signed checklist is a message to the morning shift that everything is well."
+          ]
+        },
+        {
+          "id": "sleeping-in-shifts",
+          "title": "Sleeping in shifts",
+          "summary": "How to rest properly when the workshop never stops.",
+          "body": [
+            "A night-shift nap should be short, dark and unapologetic. Do not attempt to 'just rest your eyes'. That is not sleep and everyone knows it.",
+            "Use the cosy corners. They are warm, quiet and designed for exactly this.",
+            "If you cannot sleep, do not force it. Sit quietly with a book and let the rest happen naturally."
+          ]
+        },
+        {
+          "id": "the-night-shift-flask",
+          "title": "The night shift flask",
+          "summary": "A well-kept secret.",
+          "body": [
+            "The Cocoa Desk leaves a flask in hatch two for the night shift. It is not announced. It is simply there.",
+            "Do not tell everyone. If everyone knows, the flask becomes empty, and then the night shift becomes sad.",
+            "Leave the flask clean and refilled for the next night. This is the whole contract."
+          ]
+        },
+        {
+          "id": "leaving-notes-for-morning",
+          "title": "Leaving notes for the morning",
+          "summary": "Because the morning shift deserves to know.",
+          "body": [
+            "Leave a short note for the morning shift. Three lines: what happened, what needs doing, and what made you smile.",
+            "Do not write a novel. The morning shift is busy. A clear note is a gift. A long note is homework.",
+            "If something went wrong, say so plainly. The morning shift would rather know than discover it."
+          ]
+        },
+        {
+          "id": "lanterns-and-low-light",
+          "title": "Lanterns and low light",
+          "summary": "The gentle art of lighting a quiet workshop.",
+          "body": [
+            "Night-shift lighting should be low, warm and indirect. Bright overhead lights disturb the cocoa and startle the mitten.",
+            "Set lanterns at hip height, facing the walls. The reflected glow is gentler than the direct light.",
+            "Dim the lights ten minutes before you sleep. This tells your body that the day is done."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-elf-induction",
+      "label": "New elf induction",
+      "articles": [
+        {
+          "id": "your-first-day",
+          "title": "Your first day",
+          "summary": "What to expect, and what not to worry about.",
+          "body": [
+            "Your first day will be overwhelming. This is normal. Everyone you meet had the same first day and remembers it clearly.",
+            "You will be given a badge, a notebook, a mug and a small map. Do not lose the map. The map is more useful than the badge.",
+            "You will not be expected to know anything. You will be expected to ask. Asking is the whole skill."
+          ]
+        },
+        {
+          "id": "finding-the-cocoa-hatch",
+          "title": "Finding the cocoa hatch",
+          "summary": "The most important piece of orientation.",
+          "body": [
+            "Every building in the North Pole has at least one cocoa hatch. Learn where yours is before you learn anything else.",
+            "Hatch two is the main hatch. Hatch one is the overflow hatch. Hatch three is the hatch for elves who need to be alone with a mug.",
+            "If you cannot find a hatch, follow the smell of cinnamon. It has never failed anyone."
+          ]
+        },
+        {
+          "id": "how-to-ask-questions",
+          "title": "How to ask questions",
+          "summary": "The new elf's most valuable skill.",
+          "body": [
+            "Ask one question at a time. Ask it clearly. Write down the answer. If you did not understand the answer, ask again.",
+            "Do not apologise for asking. A question is not an inconvenience. An unanswered question is an inconvenience waiting to happen.",
+            "If the person you ask does not know, ask them who might. Nobody expects you to know the whole building."
+          ]
+        },
+        {
+          "id": "the-mitten-policy",
+          "title": "The mitten policy",
+          "summary": "Why we do not question the mitten.",
+          "body": [
+            "There is a mitten that appears in various places around the workshop. It is affectionate, helpful and slightly mysterious.",
+            "The mitten is not a threat, a sign or a message. It is simply the mitten. Return it to the nearest surface and continue with your day.",
+            "Do not put the mitten in your pocket. It will find its way out and you will be blamed for losing it."
+          ]
+        },
+        {
+          "id": "what-to-do-when-lost",
+          "title": "What to do when lost",
+          "summary": "A short guide for a big building.",
+          "body": [
+            "Stand still. Look up. The North Star is visible through most workshop windows and it always points towards the main hall.",
+            "If you cannot see the North Star, listen. The main hall is the loudest room and the quietest room at the same time, depending on the hour.",
+            "If you are still lost, ask a passing elf. Every elf has been lost in this building and every elf will help."
+          ]
+        }
+      ]
+    }
+  ]
+}

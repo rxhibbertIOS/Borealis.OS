@@ -1,0 +1,454 @@
+{
+  "articles": [
+    {
+      "id": "naughty-list-leaks",
+      "publication": "The Permafrost Post",
+      "headline": "Snowden-level leak reveals Naughty List is mostly just people who don't return shopping carts",
+      "summary": "Whistleblower elf releases redacted scroll showing severe lack of actual villainy.",
+      "body": "Internal documents leaked from the Ministry of Checking Twice confirm that 84% of coal allocations are currently earmarked for cart-abandoners and people who watch videos on speaker in public. A spokesperson declined to comment, citing ongoing tinsel-security clearances.",
+      "readCount": 892410,
+      "reactions": 412
+    },
+    {
+      "id": "gingerbread-housing-crisis",
+      "publication": "The Arctic Economist",
+      "headline": "Gingerbread zoning board blocks high-density gumdrop apartments to protect neighborhood icing",
+      "summary": "NIMBY bakers argue new three-story chalets cast too much shade on local peppermint gardens.",
+      "body": "Tensions boiled over at Tuesday's town hall after the Frosting Council rejected a proposed 40-unit gingerbread complex. Opponents claimed the development would ruin the historic molasses character of the district, leaving younger elves priced out of the confectionary market.",
+      "readCount": 445120,
+      "reactions": 189
+    },
+    {
+      "id": "giant-sack-handling",
+      "publication": "Sleigh & Stable Weekly",
+      "headline": "Veteran elves praise Santa's stamina after handling massive bulging sack all night",
+      "summary": "Heavy-lifting logistics team marvels at how much load the big man can pack into tight spaces.",
+      "body": "Ground crew members stood in awe as Santa demonstrated his classic two-handed grip to hoist his swollen velvet sack onto the rear mount. 'It gets heavier every year, and it's packed to the absolute brim, yet he never drops his load early,' noted Chief Loader Barnaby.",
+      "readCount": 950312,
+      "reactions": 634
+    },
+    {
+      "id": "elf-union-candy-cane-break",
+      "publication": "Workshop Wire",
+      "headline": "Toymakers ratify new contract guaranteeing 15-minute peppermint breaks and ergonomic nutcrackers",
+      "summary": "Last-minute compromise averts strike ahead of peak wooden-duck assembly.",
+      "body": "Union leaders and Toyland management emerged from a 14-hour session smelling faintly of cinnamon and victory. The deal includes dental coverage for accidental candy-cane bites and stricter rules against supervisor glitter-bombing.",
+      "readCount": 318904,
+      "reactions": 142
+    },
+    {
+      "id": "rudolph-red-nose-scandal",
+      "publication": "The Daily Icicle",
+      "headline": "Opposition party demands inquiry into whether Rudolph's glowing nose constitutes an unfair fog subsidy",
+      "summary": "Blitzen allies call for transparent brightness audits across all lead-reindeer candidates.",
+      "body": "Critics in the Stable Parliament are questioning why taxpayer moss continues to fund a single bioluminescent frontrunner. Defenders argue the beacon is vital for airspace safety, while Comet simply called the whole debate 'a lot of hot air in cold weather.'",
+      "readCount": 612005,
+      "reactions": 298
+    },
+    {
+      "id": "chimney-lubrication-report",
+      "publication": "The Polar Dispatch",
+      "headline": "Flue specialists warn tight brick passages require extra soot-grease this season",
+      "summary": "Maintenance crews urge homeowners to keep their shafts clean for smooth midnight entry.",
+      "body": "Nothing ruins a holiday schedule faster than getting stuck halfway down a narrow, unmaintained chute. Engineers recommend a generous application of festive magic and ensuring the damper is wide open before bedtime.",
+      "readCount": 734890,
+      "reactions": 509
+    },
+    {
+      "id": "tinsel-tariff-war",
+      "publication": "Tundra Financial Times",
+      "headline": "North Pole slaps retaliatory 25% tariff on South Pole imported ice cubes",
+      "summary": "Trade dispute escalates after penguins accuse northern workshops of dumping cheap snowballs.",
+      "body": "Markets shivered today as the Minister of Frost announced sweeping duties on Antarctic frozen goods. 'We have plenty of perfectly good ice right here at home,' the Minister declared, standing firmly on a melting podium.",
+      "readCount": 521980,
+      "reactions": 215
+    },
+    {
+      "id": "Mrs-Claus-Cookie-Approval",
+      "publication": "North Pole Chronicle",
+      "headline": "Mrs. Claus approval rating hits 99% following executive order banning oatmeal raisin decoys",
+      "summary": "Bipartisan celebration erupts across all workshop sectors after swift culinary crackdown.",
+      "body": "In a rare moment of total polar unity, elves from every department applauded the decree classifying disguised raisin cookies as a 'crime against midnight snacking.' Violators face immediate reassignment to untangling fairy lights.",
+      "readCount": 884120,
+      "reactions": 712
+    },
+    {
+      "id": "polishing-the-north-pole",
+      "publication": "Glacier Gazette",
+      "headline": "Annual buffing crew works overtime to keep the North Pole erect, shiny, and gleaming",
+      "summary": "Dedicated team takes turns rubbing down the striped landmark ahead of tourist photos.",
+      "body": "Armed with warm cloths and peppermint wax, six junior elves spent all morning vigorously stroking the famous candy-striped shaft until it glistened in the aurora light. 'It takes a firm grip and steady rhythm to stop it from freezing up,' explained crew lead Tinsel.",
+      "readCount": 910445,
+      "reactions": 688
+    },
+    {
+      "id": "abominable-snowman-climate-committee",
+      "publication": "The Permafrost Post",
+      "headline": "Yeti appointed to lead Senate subcommittee despite repeatedly eating the microphone",
+      "summary": "Bipartisan panel praises his raw enthusiasm for snowpack preservation.",
+      "body": "Proceedings were briefly delayed when Chair-beast Bumble swallowed the gavel, though stenographers noted his low, rumbling growls were still more coherent than last week's filibuster on fruitcake subsidies.",
+      "readCount": 478320,
+      "reactions": 331
+    },
+    {
+      "id": "naughty-nurse-elves-first-aid",
+      "publication": "Workshop Wire",
+      "headline": "Infirmary elves issue warning after surge in 'accidental' paper cuts near the mistletoe station",
+      "summary": "Medical staff suspect suspiciously high rate of minor finger boo-boos among wrapping crew.",
+      "body": "Triage logs show a 400% spike in requests for gentle bandaging right beneath the doorway foliage. Head Nurse Holly reminded staff that kisses do not legally constitute antiseptic, though morale remains remarkably high.",
+      "readCount": 643210,
+      "reactions": 420
+    },
+    {
+      "id": "reindeer-airspace-privatization",
+      "publication": "The Arctic Economist",
+      "headline": "Tech billionaire elf proposes replacing magic sleigh dust with subscription-based rocket boosters",
+      "summary": "Skeptics point out prototype exploded into a cloud of mildly scented pine needles.",
+      "body": "During a chaotic keynote presentation, the self-proclaimed 'Disruptor of December' promised sub-orbital gift delivery for a small monthly fee. Traditionalists noted that reindeer still run entirely on carrots and require zero firmware updates.",
+      "readCount": 599870,
+      "reactions": 276
+    },
+    {
+      "id": "fruitcake-nuclear-deterrent",
+      "publication": "Aurora Defense Review",
+      "headline": "Strategic Fruitcake Stockpile deemed indestructible after surviving direct anvil drop",
+      "summary": "Defense analysts confirm 1974 holiday loaf remains completely edible and entirely lethal.",
+      "body": "Tested at the remote Glacier Proving Grounds, the dense rum-soaked brick deflected a heavy sledgehammer without losing a single candied cherry. Officials say the loaves will only be deployed in the event of a catastrophic pantry shortage.",
+      "readCount": 412650,
+      "reactions": 198
+    },
+    {
+      "id": "stuffing-stockings-technique",
+      "publication": "Toy Lab Review",
+      "headline": "Experts reveal the secret to stuffing tight stockings until they bulge without tearing the fabric",
+      "summary": "Careful stretching and gentle insertion prevent embarrassing elastic blowouts.",
+      "body": "According to textile researchers, rushing the job is the number one cause of ruined knitwear. 'Take your time, ease the larger items in first, and save the nuts for the very top,' advised Senior Haberdasher Pip.",
+      "readCount": 825400,
+      "reactions": 590
+    },
+    {
+      "id": "polar-bear-bouncer-scandal",
+      "publication": "The Daily Icicle",
+      "headline": "Club Igloo faces backlash after polar bear bouncers caught letting seals skip the velvet rope",
+      "summary": "VIP ice-floe lounge accused of blatant aquatic favoritism.",
+      "body": "Furious snowshoe hares waited three hours in sub-zero temperatures while harbor seals waltzed straight into the hot-cocoa bar. Management blamed 'poor visibility in the blizzard' and offered free ice-cube garnishes to affected patrons.",
+      "readCount": 367890,
+      "reactions": 164
+    },
+    {
+      "id": "santa-tax-haven-investigation",
+      "publication": "Tundra Financial Times",
+      "headline": "International auditors baffled by North Pole tax filing claiming 4 billion 'business dependents'",
+      "summary": "Accountants argue global gift distribution qualifies as an ultra-charitable religious expedition.",
+      "body": "Revenue investigators spent six weeks combing through candy-striped ledgers only to find deductions for 'magical chimney compression' and 'emergency carrot fuel.' The case was quietly dropped after auditors realized they were suddenly moved to the Naughty List.",
+      "readCount": 789120,
+      "reactions": 543
+    },
+    {
+      "id": "wood-polishing-carpentry-guild",
+      "publication": "Workshop Wire",
+      "headline": "Carpentry apprentices praised for hand-rubbing hard wood until smooth and warm to the touch",
+      "summary": "Traditional friction-finishing technique yields glistening rocking horses.",
+      "body": "Foreman Oakly emphasized that automated sanders simply cannot match the personal touch of an elf working a sturdy piece of maple with bare hands and beeswax. 'You know you're done when the grain really pops,' he told trainees.",
+      "readCount": 871230,
+      "reactions": 615
+    },
+    {
+      "id": "snowman-identity-politics",
+      "publication": "North Pole Chronicle",
+      "headline": "Coal-button lobby clashes with pebble-traditionalists over authentic snowman torso standards",
+      "summary": "Cultural debate heats up as carrot-nose purists boycott parsnip alternatives.",
+      "body": "A proposed Frosty Standardization Bill stalled in committee today after heated testimony from third-generation snow-sculptors. Meanwhile, the Corn-Cob Pipe Association warned that banning tobacco accessories would erase centuries of lawn-ornament heritage.",
+      "readCount": 430110,
+      "reactions": 204
+    },
+    {
+      "id": "elf-on-the-shelf-surveillance",
+      "publication": "The Permafrost Post",
+      "headline": "Civil liberties group challenges warrantless living-room surveillance by motionless shelf scouts",
+      "summary": "Critics argue unblinking felt agents violate basic household privacy.",
+      "body": "Legal scholars at Arctic University questioned whether a tiny toy sitting on a bookshelf can legally testify in Santa's court without a judicial warrant. Scout defenders countered that if kids aren't hiding cookies, they have nothing to fear.",
+      "readCount": 698450,
+      "reactions": 487
+    },
+    {
+      "id": "jingle-bell-noise-ordinance",
+      "publication": "Glacier Gazette",
+      "headline": "Sleep-deprived penguins petition for midnight jingle-bell muffler mandate",
+      "summary": "Southern visitors claim incessant sleigh-bell testing disrupts afternoon nap schedules.",
+      "body": "Residents near the main runway say the constant 'jingle-jangle' of brass harness bells exceeds municipal decibel limits. Reindeer spokes-stag Dasher countered that bells are essential collision-avoidance gear and suggested penguins 'try ear-muffs.'",
+      "readCount": 312540,
+      "reactions": 153
+    },
+    {
+      "id": "vixen-cupid-tmz-split",
+      "publication": "Hoof & Tinsel Tabloid",
+      "headline": "TROUBLE IN THE STABLES? Vixen spotted sharing a midnight salt lick with Blitzen just weeks after Cupid breakup",
+      "summary": "Exclusive paddock photos spark rumors of a messy love triangle on the front left harness.",
+      "body": "Sources close to the sleigh team say Cupid was 'blindsided' after paparazzi caught Vixen nuzzling Blitzen behind the oat silo. 'It's going to be super awkward during mid-air formation drills if those two have to share a trace,' whispered one anonymous barn owl.",
+      "readCount": 942180,
+      "reactions": 815
+    },
+    {
+      "id": "curling-stone-maple-syrup-doping",
+      "publication": "The Arctic ESPN",
+      "headline": "North Pole Curling Championship rocked by scandal after silver medalist caught waxing ice with Grade-A maple syrup",
+      "summary": "Olympic committee strips Team Frostbite of trophy following sticky third-end investigation.",
+      "body": "Sweepers grew suspicious when stones began halting dead in the button and smelling faintly of pancakes. Officials confiscated two contraband flasks of Vermont amber and suspended the skip for three snow-shoveling cycles.",
+      "readCount": 518420,
+      "reactions": 287
+    },
+    {
+      "id": "polar-vortex-heatwave-forecast",
+      "publication": "Blizzard Doppler News",
+      "headline": "Meteorologists warn of freak 'tropical' heatwave as temperatures threaten to soar to a blistering minus-10 degrees",
+      "summary": "Elves urged to apply SPF-50 cocoa butter and avoid walking directly into blinding sunbeams.",
+      "body": "A wobbling Polar Vortex lobe is pushing unseasonably balmy air straight over the workshop. Weather anchors advised residents to swap heavy parkas for light windbreakers, though health officials warned that sweating in sub-zero air remains a major embarrassment.",
+      "readCount": 634910,
+      "reactions": 342
+    },
+    {
+      "id": "dasher-antler-wax-endorsement",
+      "publication": "Sleigh & Stable Weekly",
+      "headline": "Dasher signs record 50,000-carrot endorsement deal to become face of 'Velvet Shine' antler polish",
+      "summary": "Veteran flyer insists commercial shoots won't distract him from December 24 cardio.",
+      "body": "Critics questioned whether Dasher's new luxury grooming line has made him 'too Hollywood' for grueling rooftop landings. 'I'm still the first one in the barn at 4 AM,' Dasher snorted at a press conference while three assistant elves buffed his rack.",
+      "readCount": 712045,
+      "reactions": 491
+    },
+    {
+      "id": "figure-skating-illegal-backflip-yeti",
+      "publication": "Glacier Gazette",
+      "headline": "Abominable Snowman disqualified from Pairs Ice Dancing after accidentally launching partner into low orbit",
+      "summary": "Judges deduct ten points for excessive enthusiasm and unapproved ceiling contact.",
+      "body": "Bumble's triple-toe-loop throw looked promising until his tiny elf partner disappeared into the arena rafters for four full seconds. She landed safely in a snowbank, though the panel ruled the move violated basic physics and arena insurance.",
+      "readCount": 829300,
+      "reactions": 612
+    },
+    {
+      "id": "forecast-partly-glittery-flurries",
+      "publication": "The Polar Dispatch",
+      "headline": "Weekend forecast calls for heavy peppermint sleet followed by a 90% chance of spontaneous caroling",
+      "summary": "Visibility expected to drop to three candy canes during peak afternoon squalls.",
+      "body": "A low-pressure system colliding with an overactive wrapping-paper vent will dump six inches of festive sparkle across downtown by suppertime. Snowplow crews remind drivers not to eat the yellow snow—or the suspiciously shiny red snow.",
+      "readCount": 476120,
+      "reactions": 239
+    },
+    {
+      "id": "prancer-diva-rider-leaked",
+      "publication": "Hoof & Tinsel Tabloid",
+      "headline": "LEAKED: Prancer's pre-flight dressing room rider demands 400 hand-peeled baby carrots and zero eye contact",
+      "summary": "Junior stable hands threaten walkout over star reindeer's 'unsustainable diva behavior.'",
+      "body": "According to the three-page document, Prancer refuses to fly unless his stall is misted with imported Norwegian pine essence and background sleigh bells are tuned exclusively to F-sharp. Rudolph reportedly rolled his eyes so hard his nose flickered.",
+      "readCount": 891540,
+      "reactions": 740
+    },
+    {
+      "id": "snowball-biathlon-performance-enhancing-cocoa",
+      "publication": "The Arctic ESPN",
+      "headline": "Biathlon gold medalist tests positive for trace amounts of double-fudge espresso marshmallows",
+      "summary": "Anti-doping agency rules triple-whipped cocoa gives unfair steadiness in snowball-target shooting.",
+      "body": "The athlete claimed he accidentally drank from Santa's private thermos before the 10-kilometer cross-country sprint. Regulators countered that jittery pupils and hyper-accurate snowball throwing are textbook signs of unauthorized confectionary enhancement.",
+      "readCount": 564890,
+      "reactions": 318
+    },
+    {
+      "id": "raining-lost-mittens-weather",
+      "publication": "Blizzard Doppler News",
+      "headline": "Barometric anomaly triggers localized shower of single left-handed mittens over Workshop District",
+      "summary": "Forecasters blame high-altitude vortex for sucking up misplaced winter gear from across the globe.",
+      "body": "Residents carried umbrellas as hundreds of mismatched wool mittens drifted down from a suspiciously purple cloud. Lost-and-found officials expect matching right-handed pairs to arrive sometime in mid-July.",
+      "readCount": 419230,
+      "reactions": 274
+    },
+    {
+      "id": "donner-secret-pastry-habit",
+      "publication": "North Pole Chronicle",
+      "headline": "Paparazzi catch fitness-guru Donner sneaking out of Mrs. Claus's bakery at 3 AM with four gingerbread men",
+      "summary": "Reindeer wellness influencer insists late-night sugar binge was 'strictly carb-loading research.'",
+      "body": "Just days after publishing his bestselling moss-smoothie diet guide, Donner was photographed with icing on his muzzle outside the royal kitchens. His publicist maintained the photos were taken out of context during an 'emergency quality-control inspection.'",
+      "readCount": 758320,
+      "reactions": 567
+    },
+    {
+      "id": "bobsled-aerodynamic-tinsel-scandal",
+      "publication": "The Arctic ESPN",
+      "headline": "Penguin Bobsled Federation files formal protest over Elf team's 'suspiciously slippery' belly-wax formula",
+      "summary": "Track officials suspect runners were coated in industrial-grade sleigh-runner magic.",
+      "body": "Tensions flared at the bottom of the Glacier Chute after the elves shattered the track record by twelve seconds while sitting completely upright. Penguins demanded a chemical swab of the sled, calling the run 'blatant aerodynamic sorcery.'",
+      "readCount": 493710,
+      "reactions": 225
+    },
+    {
+      "id": "aurora-static-hair-advisory",
+      "publication": "Blizzard Doppler News",
+      "headline": "Severe Solar Wind Advisory issued as intense Aurora Borealis causes 100% chance of vertical elf hair",
+      "summary": "Static electricity levels reach historic highs; metal doorknobs deemed hazardous.",
+      "body": "Forecasters warn that tonight's geomagnetic storm will turn every pointed felt hat into a miniature lightning rod. Citizens are advised to ground themselves on a grounded candy cane before attempting to pet any passing polar bears.",
+      "readCount": 542190,
+      "reactions": 309
+    },
+    {
+      "id": "comet-autobiography-tell-all",
+      "publication": "Hoof & Tinsel Tabloid",
+      "headline": "Comet's explosive new tell-all memoir claims 'half the team couldn't navigate out of a snowglobe without GPS'",
+      "summary": "Publishers brace for backlash as veteran flyer spills tea on decades of rooftop near-misses.",
+      "body": "In his ghostwritten book 'Hooves of Thunder,' Comet alleges that the 1998 Tokyo detour was caused by Dancer misreading a neon billboard for a landing strip. Sleigh command refused to comment, though book pre-orders have already topped 200,000 acorns.",
+      "readCount": 864110,
+      "reactions": 695
+    },
+    {
+      "id": "ice-hockey-frozen-puck-tampering",
+      "publication": "Glacier Gazette",
+      "headline": "Polar Bear Hockey League investigates claims home team swapped regulation puck for chocolate-covered hockey biscuit",
+      "summary": "Referee realized something was wrong when the goalie ate the game-tying shot in overtime.",
+      "body": "Play halted in the third period after a blistering slap shot shattered into delicious wafer crumbs against the crossbar. League commissioners reminded captains that only vulcanized rubber—not dark-chocolate ganache—is approved for postseason play.",
+      "readCount": 678450,
+      "reactions": 488
+    },
+    {
+      "id": "fog-so-thick-you-can-slice-it",
+      "publication": "The Daily Icicle",
+      "headline": "NWS issues 'Marshmallow Fog Warning' as dense whiteout blankets runway in sticky vanilla mist",
+      "summary": "Flights grounded until ground crews can toast and clear the main tarmac.",
+      "body": "An unprecedented collision of warm bakery exhaust and Arctic chill has created a fog bank thick enough to spread on graham crackers. Sleigh pilots are instructed to rely purely on nose-beacon instruments until visibility improves.",
+      "readCount": 589320,
+      "reactions": 376
+    },
+    {
+    "id": "jingle-ai-sleigh-pivot",
+    "publication": "Silicon Snowbank",
+    "headline": "Startup raises $40M to replace reindeer with 'SynergySleigh AI' that hallucinates chimneys",
+    "summary": "Seed-stage founders claim blockchain-verified jingle bells will disrupt seasonal logistics.",
+    "body": "Pitching from a glass-walled igloo, founders unveiled a sleigh model that confidently tried to land on a parked Kia Sorento and billed a family in Omaha for 800 rubber chickens. Investors hailed the pivot as 'pre-revenue festive disruption.'",
+    "readCount": 684210,
+    "reactions": 438
+    },
+  {
+    "id": "jack-in-the-box-springs-recall",
+    "publication": "Toy Safety Recall Bulletin",
+    "headline": "Voluntary recall issued for 120,000 Jack-in-the-Boxes with springs calibrated for low-Earth orbit",
+    "summary": "Consumers warned not to open lids near ceiling fans or low-flying pigeons.",
+    "body": "Quality assurance discovered a batch of over-tensioned coils capable of launching a cheerful clown head 18 feet into the air on release. Affected units can be returned to the workshop for a recalibrated spring and a complimentary apology note.",
+    "readCount": 532900,
+    "reactions": 312
+  },
+  {
+    "id": "cold-plunge-snowbank-wellness",
+    "publication": "The Arctic Economist",
+    "headline": "Elves ditching cocoa breaks for 6 AM 'raw frost immersion' and unpasteurized pine-needle shots",
+    "summary": "Wellness influencers claim shivering in a snowdrift unlocks peak toymaking focus.",
+    "body": "A growing trend across the North Sector sees junior carpenters dunking themselves in slush pits before hammering wooden blocks. Traditionalists point out that staying warm next to a furnace has worked for roughly four centuries without a single podcast.",
+    "readCount": 491820,
+    "reactions": 267
+  },
+  {
+    "id": "smart-naughty-nice-wearable",
+      "publication": "Silicon Snowbank",
+        "headline": "Smart-ring startup launches 'GoodnessBand' that buzzes whenever a kid considers hiding broccoli",
+        "summary": "Continuous behavior telemetry promises real-time Naughty List risk scores.",
+        "body": "The device tracks heart-rate spikes during vegetable negotiations and syncs directly to a cloud dashboard in the North Pole. Privacy advocates noted that blinking a red LED at the dinner table tends to backfire spectacularly.",
+        "readCount": 615430,
+        "reactions": 395
+    },
+    {
+        "id": "singing-fish-siren-recall",
+        "publication": "Toy Safety Recall Bulletin",
+        "headline": "Wall-mounted singing bass recalled after rogue firmware causes endless 'Take Me to the River' loops",
+        "summary": "Motion sensors reportedly triggered by passing housecats and mild drafts.",
+        "body": "Dozens of households reported sleepless nights as plastic fish flopped on command every time a shadow crossed the hallway. A patch is underway, though engineers advise removing batteries until further notice.",
+        "readCount": 748910,
+        "reactions": 554
+    },
+    {
+        "id": "minimalist-tinsel-capsule-wardrobe",
+        "publication": "Glacier Gazette",
+        "headline": "Capsule-wardrobe trend sweeps Workshop as elves pare down to seven identical green tunics",
+        "summary": "Style purists argue decision fatigue is the real enemy of on-time gift wrapping.",
+        "body": "Designers are touting 'intentional elf-core' featuring zero unnecessary pom-poms and neutral-toned curly shoes. Critics counter that dressing like a cheerful woodland spreadsheet takes all the fun out of December.",
+        "readCount": 387640,
+        "reactions": 184
+    },
+    {
+        "id": "autonomous-elf-robotics-demo",
+        "publication": "Silicon Snowbank",
+        "headline": "Humanoid wrapping bot 'WrapBot-9' successfully folds paper into a neat, impenetrable cube of tape",
+        "summary": "Demo ends early after robot traps its own gripper inside a triple-knotted bow.",
+        "body": "Engineers hailed the milestone as proof that automation can handle repetitive holiday tasks, even if opening the resulting package requires a circular saw. The bot has been assigned to 'free-form abstract gift art' pending software fixes.",
+        "readCount": 659120,
+        "reactions": 421
+    },
+    {
+        "id": "whoopee-cushion-acoustic-recall",
+        "publication": "Toy Safety Recall Bulletin",
+        "headline": "Joke-shop recall hits 'Mega-Basso' whoopee cushions after tones shatter holiday glassware",
+        "summary": "Acoustic engineers classify sub-bass frequencies as an unintended structural hazard.",
+        "body": "Pranksters across three continents reported crystal goblets vibrating off sideboards during routine seatings. The Toy Lab is re-tuning the valves to a polite, family-friendly squeak.",
+        "readCount": 812350,
+        "reactions": 673
+    },
+    {
+        "id": "sourdough-starter-pet-elves",
+        "publication": "North Pole Chronicle",
+        "headline": "Bakery-adjacent elves adopting 'fermented dough starters' as low-maintenance roommates",
+        "summary": "Bubble-monitoring circles rival the local snowball league in heated debate.",
+        "body": "Named starters like 'Yeasty Boys' and 'Gluten Morgens' now get weekly wellness check-ins in the breakroom. Mrs. Claus remains supportive, provided nobody tries to put a starter on the Naughty List for rising too fast.",
+        "readCount": 423190,
+        "reactions": 219
+    },
+    {
+        "id": "subscription-snowball-service",
+        "publication": "Silicon Snowbank",
+        "headline": "YC-backed 'SnowAsAService' delivers artisanal packed snowballs on a recurring monthly cadence",
+        "summary": "Founders promise 'zero melting anxiety' with proprietary cold-chain coolers.",
+        "body": "Subscribers can choose between 'firm packing for distance' and 'fluffy powder for dramatic impact' delivered straight to their doorstep. Skeptics noted that stepping outside during winter remains free in most latitudes.",
+        "readCount": 504880,
+        "reactions": 256
+    },
+    {
+        "id": "rc-helicopter-chandelier-recall",
+        "publication": "Toy Safety Recall Bulletin",
+        "headline": "Mini indoor helicopters recalled after auto-hover mode seeks out warm ceiling lamps",
+        "summary": "Tiny rotors found to have a strong romantic attraction to glowing bulbs.",
+        "body": "Several living-room flights ended with dramatic crash landings on warm lampshades and tangled curtain rods. Updated manuals instruct pilots to fly in windowless rooms or wear a hard hat.",
+        "readCount": 578210,
+        "reactions": 349
+    },
+    {
+        "id": "digital-detox-cabin-retreat",
+        "publication": "The Polar Dispatch",
+        "headline": "Off-grid 'Candlestick Retreats' book out as elves trade ledger screens for whittling and quiet",
+        "summary": "Participants surrender all bells and whistles for 48 hours of peaceful pine-scented silence.",
+        "body": "Attendees spend weekends carving spoons and staring into hearth fires without a single urgent memo about ribbon shortages. Organizers report participants return noticeably calmer—and much better at sharpening pencils.",
+        "readCount": 369540,
+        "reactions": 175
+    },
+    {
+        "id": "smart-sleigh-brake-recall",
+        "publication": "Toy Safety Recall Bulletin",
+        "headline": "Ride-on wooden sleighs recalled after brake lever doubles as an accidental horn honker",
+        "summary": "Young drivers startled by sudden brass blasts mid-living-room drift.",
+        "body": "No injuries were reported, though several startled pets achieved vertical leaps on hearing a loud 'HONK' at hallway speed. Replacement levers ship free with a sticker pack.",
+        "readCount": 452100,
+        "reactions": 231
+    },
+    {
+        "id": "elf-co-living-igloo-pods",
+        "publication": "The Arctic Economist",
+        "headline": "Co-living 'FrostPods' pack twelve elves into one geodesic dome with shared cocoa tap",
+        "summary": "Communal living pitched as affordable housing solution for entry-level toy painters.",
+        "body": "Residents split rent, chore charts, and a single communal thermos while debating thermostat etiquette around the clock. One tenant praised the vibe while noting that 'twelve pairs of wet socks is an acquired aroma.'",
+        "readCount": 539780,
+        "reactions": 294
+    },
+    {
+        "id": "talking-stuffed-walrus-recall",
+        "publication": "Toy Safety Recall Bulletin",
+        "headline": "Plush walrus toy recalled after low battery turns cheerful greetings into dramatic slow-motion sighs",
+        "summary": "Parents reported startling midnight monologues sounding like a tired noir detective.",
+        "body": "When voltage dipped below 10%, the cheerful 'Happy holidays!' message stretched into a moody, gravelly drawl that spooked half the nursery. A simple battery swap restores its upbeat tone.",
+        "readCount": 691040,
+        "reactions": 482
+    }
+  ]
+}

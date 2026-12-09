@@ -1,0 +1,2 @@
+.draggable-window{position:fixed;transform:translate(-50%,-50%);touch-action:none}
+.windowbar{cursor:grab;user-select:none}.windowbar:active{cursor:grabbing}.window-actions{cursor:default}

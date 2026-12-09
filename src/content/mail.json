@@ -1,0 +1,1151 @@
+{
+  "starter": [
+    {
+      "from": "Mrs Claus",
+      "subject": "Cocoa rota for tonight",
+      "preview": "The cocoa desk is expecting a busy evening. Could you make sure the marshmallow drawer is checked before the twilight shift?",
+      "time": "Yesterday 09:42"
+    },
+    {
+      "from": "Toy Quality",
+      "subject": "Pocket planetarium approved",
+      "preview": "Sparkle test complete. The latest pocket planetarium passed inspection with a 98.7% joy rating and one very impressed workshop cat.",
+      "time": "Yesterday 08:15"
+    },
+    {
+      "from": "Penguin Post",
+      "subject": "A tiny delivery from Antarctica",
+      "preview": "Five penguins and one determined little parcel have arrived safely. It contains a very important snowflake-shaped stamp.",
+      "time": "Mon 11:20"
+    },
+    {
+      "from": "IT Elves",
+      "subject": "Your password expires in 3 days",
+      "preview": "Please change it before Friday. Yes, it must contain a number, a capital letter and something you have not used before. No, 'Cocoa123' does not count.",
+      "time": "Yesterday 07:05"
+    },
+    {
+      "from": "All Elves",
+      "subject": "Borealis OS 4.2 \"Peppermint\" — mandatory maintenance window",
+      "preview": "All workshop terminals will be unavailable on Friday between 20:00 and 23:00. Please save your work, close your windows and do not power down mid-upgrade.",
+      "time": "Yesterday 16:30"
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Well done this week",
+      "preview": "I saw you helping without being asked. That is the sort of thing that keeps this workshop kind. Thank you.",
+      "time": "Fri 18:10"
+    },
+    {
+      "from": "Label Desk",
+      "subject": "A small label mystery",
+      "preview": "We have one parcel with a label that says 'somewhere warm, preferably near a cat'. Please advise at your convenience.",
+      "time": "Tue 09:10"
+    },
+    {
+      "from": "Frost",
+      "subject": "Aurora forecast — this week",
+      "preview": "Bright green with curly edges. Excellent for reading by. Please look up at seven o'clock.",
+      "time": "Wed 06:30"
+    },
+    {
+      "from": "Reindeer Care",
+      "subject": "Comet's blanket dispute",
+      "preview": "Comet has claimed the extremely fluffy blanket again. We are holding firm but he is very persuasive.",
+      "time": "Thu 08:02"
+    },
+    {
+      "from": "Toy Lab",
+      "subject": "The wobbly penguin's giggle",
+      "preview": "We have added a volume dial. Setting two is a chuckle. Please test it before Friday.",
+      "time": "Thu 08:40"
+    },
+    {
+      "from": "Cocoa Desk",
+      "subject": "Marshmallow count",
+      "preview": "Marshmallow count is stable. This is not a drill. Please do not be alarmed by the calm.",
+      "time": "Wed 09:00"
+    },
+    {
+      "from": "Sprocket",
+      "subject": "The garage radio",
+      "preview": "I have fixed the radio. It now hums quietly and respectfully. The dancing floor has stopped dancing.",
+      "time": "Tue 14:00"
+    },
+    {
+      "from": "Bramble",
+      "subject": "Gingerbread seedlings",
+      "preview": "The seedlings are up. They smell like a good idea. The candy cane trellis is flowering — please do not eat it.",
+      "time": "Wed 07:20"
+    },
+    {
+      "from": "North Mail",
+      "subject": "A letter without an address",
+      "preview": "Someone sent us a drawing of a star and nothing else. We have pinned it to the wall. It deserves a reply.",
+      "time": "Mon 08:50"
+    },
+    {
+      "from": "Tinsel",
+      "subject": "Ribbon question",
+      "preview": "Would it be too much to curl the ends of every ribbon into tiny question marks? Asking before I do it.",
+      "time": "Tue 09:15"
+    },
+    {
+      "from": "Widget",
+      "subject": "Sock museum request",
+      "preview": "Parcel 4,882,113 is for the sock museum. I checked twice. The museum is real. I have questions about the museum.",
+      "time": "Mon 16:45"
+    },
+    {
+      "from": "Holly",
+      "subject": "The mitten is back",
+      "preview": "It has been located in the wrapping bay. It was helping. It is now wearing a small bow. Please advise.",
+      "time": "Thu 08:25"
+    },
+    {
+      "from": "Sprout",
+      "subject": "Glitter incident number four",
+      "preview": "I am fine. The glitter is fine. The floor is glitter. I have moved to the greenhouse. It has a lid.",
+      "time": "Thu 09:03"
+    },
+    {
+      "from": "Pip",
+      "subject": "Mail count for the week",
+      "preview": "Forty-four thousand two hundred and one. All sorted. The stamp machine has been behaving. Mostly.",
+      "time": "Wed 07:45"
+    },
+    {
+      "from": "Story Keeper",
+      "subject": "Bedtime story — Wednesday",
+      "preview": "The Reindeer Who Learned to Whistle. Three happy endings and a small cake. Blankets welcome.",
+      "time": "Tue 19:00"
+    },
+    {
+      "from": "Nice List Office",
+      "subject": "A very good week",
+      "preview": "Nine hundred thousand acts of sharing logged. Mostly biscuits. Biscuit sharing counts.",
+      "time": "Fri 09:20"
+    },
+    {
+      "from": "Bell Tower",
+      "subject": "Bell tuning — Thursday noon",
+      "preview": "Please bring your ears. The small bell is being smug again. We are managing it.",
+      "time": "Thu 08:10"
+    },
+    {
+      "from": "Snow & Weather",
+      "subject": "Flurry scheduled",
+      "preview": "Three o'clock. Brief and pretty. The flurry has arrived early and is excited. Please do not encourage it.",
+      "time": "Wed 07:30"
+    },
+    {
+      "from": "Frost",
+      "subject": "Two scarves today",
+      "preview": "Temperature is holding steady at two scarves. Three scarves is showing off. You may show off if you wish.",
+      "time": "Thu 06:50"
+    },
+    {
+      "from": "Gizmo",
+      "subject": "Kindness bell field test",
+      "preview": "It rang four times this morning near the teddy queue. The bears are being very kind to each other.",
+      "time": "Thu 08:35"
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "An important reminder",
+      "preview": "Nobody has to be perfect to be worthy of kindness, wonder, and a fresh start tomorrow. That includes you.",
+      "time": "Mon 20:15"
+    },
+    {
+      "from": "Night Shift",
+      "subject": "Handover notes",
+      "preview": "All quiet. Aurora still on. Cocoa covered. The mitten is asleep on the mail pile. Over and out.",
+      "time": "Fri 05:15"
+    },
+    {
+      "from": "Sleigh Garage",
+      "subject": "Brakes tested",
+      "preview": "Blitzen took the practice sled out. The sled stopped. Blitzen remained on the sled. This is a success.",
+      "time": "Tue 08:05"
+    },
+    {
+      "from": "Cocoa Desk",
+      "subject": "Flask in hatch two",
+      "preview": "For the night shift. Please do not tell everyone or there will not be enough. This is a confidential flask.",
+      "time": "Mon 22:40"
+    },
+    {
+      "from": "Vet Desk",
+      "subject": "Candy cane reminder",
+      "preview": "No reindeer may eat a candy cane before flight practice. Cupid has been spoken to. Cupid is not sorry.",
+      "time": "Wed 09:25"
+    },
+    {
+      "from": "Pepper",
+      "subject": "Parcel train twelve",
+      "preview": "Parcel train twelve is rolling. It squeaks in B-flat. This is now tradition and cannot be undone.",
+      "time": "Wed 08:45"
+    },
+    {
+      "from": "Quill",
+      "subject": "Inkwell reminder",
+      "preview": "Please stop dipping biscuits in the inkwell. The letters smell like shortbread and the biscuits taste like letters.",
+      "time": "Thu 09:05"
+    },
+    {
+      "from": "Nutmeg",
+      "subject": "Kindness competition",
+      "preview": "I am winning the kindness competition. I am sharing the win with everyone. See? Kind.",
+      "time": "Mon 17:30"
+    },
+    {
+      "from": "Snowdrop",
+      "subject": "Snow angels at lunch",
+      "preview": "Seven counted. One is suspiciously perfect. That one was mine. I practised.",
+      "time": "Tue 12:40"
+    },
+    {
+      "from": "Bramble",
+      "subject": "Greenhouse accepts glitter",
+      "preview": "With conditions. The conditions are a lid. The lid is on. Sprout is reformed. Sprout is humming quietly.",
+      "time": "Thu 09:30"
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Take a proper break",
+      "preview": "Ten minutes. Sit down. Do not count marshmallows. Count biscuits if you must. I will be checking.",
+      "time": "Thu 09:35"
+    },
+    {
+      "from": "Tinker",
+      "subject": "Tiny lantern attached",
+      "preview": "The sleigh now looks like it is wearing a tiny hat. I have clicked the switch eleven times. It is very satisfying.",
+      "time": "Mon 15:10"
+    },
+    {
+      "from": "Lady Frostwing",
+      "subject": "A hello from the far mountains",
+      "preview": "A small parcel is on its way by goose. The goose is grumpy but reliable. Please have a biscuit ready.",
+      "time": "14 Nov"
+    },
+    {
+      "from": "Mr Pemberton",
+      "subject": "The lighthouse needs a new lamp",
+      "preview": "The lamp is dim and the ships are polite about it, but I am not. Could we arrange a replacement lamp please?",
+      "time": "11 Nov"
+    },
+    {
+      "from": "Pip",
+      "subject": "A very good envelope",
+      "preview": "One tiny envelope arrived with no address, just a drawing of a cat. We are keeping it. The cat looks like it means business.",
+      "time": "Tue 08:55"
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Thank you for last week",
+      "preview": "You noticed a small thing nobody else saw and you did something kind about it. That is the whole job, done beautifully.",
+      "time": "Mon 07:00"
+    },
+    {
+      "from": "IT Elves",
+      "subject": "Planned network maintenance — North Gateway",
+      "preview": "The north gateway will be briefly unavailable on Sunday between 02:00 and 04:00. Please do not attempt to route parcels through it during this window.",
+      "time": "12 Nov"
+    },
+    {
+      "from": "IT Elves",
+      "subject": "Please stop replying all to workshop-wide emails",
+      "preview": "Yesterday's reply-all incident generated 412 emails and one very tired server. If you wish to thank the sender, please do so directly.",
+      "time": "8 Nov"
+    },
+    {
+      "from": "All Elves",
+      "subject": "Annual toy output targets published",
+      "preview": "The 2025 targets are now available on the workshop intranet. Please note that 'quality and delight' remain the primary measures. Volume is third.",
+      "time": "6 Nov"
+    },
+    {
+      "from": "Facilities",
+      "subject": "Sled bay allocation 2025",
+      "preview": "Sled bay allocations have been reviewed. Bay 4 has been reassigned. If you believe this affects you, please raise it calmly with Facilities and not in the corridor.",
+      "time": "4 Nov"
+    },
+    {
+      "from": "People Team",
+      "subject": "Mandatory e-learning: Safe Sleigh Handling, Module 3",
+      "preview": "All elves must complete Module 3 by the end of the month. Module 3 covers braking distances and takes approximately 25 minutes. Module 2 was the quiz. This is not the quiz.",
+      "time": "3 Nov"
+    },
+    {
+      "from": "Facilities",
+      "subject": "Kitchen fridge cleanout — Friday",
+      "preview": "Anything unlabelled in the fridge will be removed on Friday morning. Please label your lunch. Please also label your milk. Somebody has been labelling nothing and this has gone on long enough.",
+      "time": "30 Oct"
+    },
+    {
+      "from": "IT Elves",
+      "subject": "Borealis OS 3.8 upgrade — completed",
+      "preview": "Thank you for your patience during Friday's maintenance window. All terminals are back online. If your screen still shows a spinning snowflake, please restart once before contacting us.",
+      "time": "28 Oct"
+    },
+    {
+      "from": "People Team",
+      "subject": "Badge photo retakes — this month",
+      "preview": "Badge photography will take place on the third floor on selected dates. The current badge photo does not need to show your best side, but it should ideally show one side.",
+      "time": "24 Oct"
+    },
+    {
+      "from": "All Elves",
+      "subject": "Change freeze begins 1 December",
+      "preview": "No non-essential system changes will be approved from 1 December until 26 December. Essential is defined as 'the sleigh cannot fly without it'. Please plan accordingly.",
+      "time": "20 Oct"
+    },
+    {
+      "from": "Lost Property",
+      "subject": "A collection of 41 mittens",
+      "preview": "The lost property basket now contains 41 mittens, 9 hats and one unexplained small wooden reindeer. Please claim your items by the end of the month.",
+      "time": "18 Oct"
+    },
+    {
+      "from": "Facilities",
+      "subject": "Meeting room booking now requires a booking",
+      "preview": "Rooms will no longer be considered booked by standing in them and saying 'we were here first'. The booking system is at the top of the intranet. It has been there the whole time.",
+      "time": "15 Oct"
+    },
+    {
+      "from": "IT Elves",
+      "subject": "VPN token rotation",
+      "preview": "If you work away from the workshop, your token will rotate on the 12th. If your token stops working, it is because it has rotated and not because it dislikes you.",
+      "time": "11 Oct"
+    },
+    {
+      "from": "People Team",
+      "subject": "Wellbeing webinar: Breathe Like a Reindeer",
+      "preview": "A 30-minute session on calm breathing techniques. Attendance is optional but encouraged. Reindeer attendance is not permitted, as last time it became a competition.",
+      "time": "2 Oct"
+    },
+    {
+      "from": "All Elves",
+      "subject": "Reply-all incident: an apology",
+      "preview": "A message was sent to the entire distribution list by mistake. It was intended for one elf. That elf has now received 214 copies. We are all very sorry.",
+      "time": "29 Sept"
+    },
+    {
+      "from": "Story Keeper",
+      "subject": "Autumn story festival schedule",
+      "preview": "The schedule is on the vault door. Sign-up sheets are inside. Please do not sign up for three slots again. We all want a turn.",
+      "time": "22 Sept"
+    },
+    {
+      "from": "Bramble",
+      "subject": "Greenhouse harvest totals",
+      "preview": "A good season. The sugar-snap peas were extremely snappy. We have recorded this as a positive.",
+      "time": "14 Sept"
+    },
+    {
+      "from": "North Mail",
+      "subject": "Summer mail volume summary",
+      "preview": "Volume was steady and the stamp machine behaved for eleven consecutive weeks, which is a workshop record.",
+      "time": "2 Sept"
+    },
+    {
+      "from": "People Team",
+      "subject": "Emergency contact details — please review",
+      "preview": "Please check that your emergency contact is still correct. If it still says your mother, and your mother has moved, this is the moment to update it.",
+      "time": "19 August"
+    },
+    {
+      "from": "IT Elves",
+      "subject": "The printer on the second floor is fixed",
+      "preview": "It was not the printer. It was the cable. It is always the cable. We have replaced the cable and we have replaced the sign that said 'printer broken'.",
+      "time": "12 August"
+    }
+  ],
+  "incoming": [
+    {
+      "from": "Mrs Claus",
+      "subject": "Cocoa rota is ready",
+      "preview": "You are on marshmallow duty! Please wear the warm apron. The apron is important."
+    },
+    {
+      "from": "Reindeer Care",
+      "subject": "Comet earned extra cuddles",
+      "preview": "His hoof-shine report is looking brilliant. He would like it noted that he did it himself."
+    },
+    {
+      "from": "Toy Lab",
+      "subject": "A new sparkle test passed",
+      "preview": "The pocket planetarium is ready. Nobody sneezed glitter. We are as surprised as you are."
+    },
+    {
+      "from": "Cocoa Desk",
+      "subject": "The kettle is on",
+      "preview": "It is genuinely on. This is a real message. Please come and drink something."
+    },
+    {
+      "from": "Jingle",
+      "subject": "Tiny bell ring for you",
+      "preview": "You did a good thing this morning. I noticed. Ding."
+    },
+    {
+      "from": "IT Elves",
+      "subject": "ACTION REQUIRED: Borealis OS 4.2 upgrade this Friday",
+      "preview": "All terminals will be offline from 20:00 to 23:00. Please save your work before you leave. Do not power down mid-upgrade. Do not unplug the terminal to 'help it'."
+    },
+    {
+      "from": "IT Elves",
+      "subject": "Borealis OS 4.2 — what to expect on the day",
+      "preview": "The upgrade screen will show a small snowflake turning slowly. This is normal. If the snowflake stops turning, wait ten minutes before contacting the Service Desk. Then contact the Service Desk."
+    },
+    {
+      "from": "All Elves",
+      "subject": "Reminder: change freeze begins Sunday",
+      "preview": "From Sunday, only essential changes will be approved. Essential means the sleigh cannot fly. Wanting a nicer colour on a spreadsheet is not essential."
+    },
+    {
+      "from": "Facilities",
+      "subject": "Sled bay 4 closed for resurfacing",
+      "preview": "Bay 4 will be closed until Thursday. Please use bay 5. Please do not use bay 6 — bay 6 is not a bay, it is a puddle we have been meaning to discuss."
+    },
+    {
+      "from": "Tinsel",
+      "subject": "Ribbon question mark update",
+      "preview": "I did it. All the ends are curled into question marks. The wrapping bay is now curious. Please approve."
+    },
+    {
+      "from": "Sprout",
+      "subject": "I did not sneeze on the paint",
+      "preview": "This is a formal statement of non-sneeze. Please record it in the file. There is a file, isn't there?"
+    },
+    {
+      "from": "Label Desk",
+      "subject": "Purring printer",
+      "preview": "The label printer is purring. This is either very good or the start of a small problem. Please advise."
+    },
+    {
+      "from": "Widget",
+      "subject": "Teddy queue",
+      "preview": "Four hundred teddies are waiting to be checked. They are extremely polite and keep saying 'no, after you'."
+    },
+    {
+      "from": "Pip",
+      "subject": "A letter for the workshop cat",
+      "preview": "We do not have a workshop cat. The mitten has volunteered to accept the letter. Please advise."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Have you eaten today?",
+      "preview": "I am asking sincerely. A biscuit does not count as a meal, even a very good biscuit."
+    },
+    {
+      "from": "Frost",
+      "subject": "Aurora is doing the wavy thing",
+      "preview": "Everyone look up for ten seconds. It is worth it. I do not say that often."
+    },
+    {
+      "from": "Reindeer Care",
+      "subject": "Prancer standing still",
+      "preview": "It has been eleven minutes. Please do not disturb. He is very proud and slightly smug."
+    },
+    {
+      "from": "Toy Lab",
+      "subject": "Wobbly penguin setting two",
+      "preview": "It chuckled. Four elves chuckled back. A small circle of joy has formed in the lab."
+    },
+    {
+      "from": "Bramble",
+      "subject": "The trellis is flowering",
+      "preview": "It is growing actual candy canes. This is fine. Please do not tell Sprout. Sprout already knows."
+    },
+    {
+      "from": "Pip",
+      "subject": "Stamp machine hat update",
+      "preview": "The hat has been delivered. The stamp machine is now a professional. It stamps with dignity."
+    },
+    {
+      "from": "People Team",
+      "subject": "Timesheets: please submit by Friday",
+      "preview": "If your timesheet is blank, we cannot tell whether you worked or whether you have simply been very quiet. Please submit it."
+    },
+    {
+      "from": "IT Elves",
+      "subject": "Please do not install the Snowball browser extension",
+      "preview": "The Snowball extension is not a North Pole extension. It is not official. It is not helpful. Please remove it and report how it got there."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "You are allowed to rest",
+      "preview": "That is not a suggestion. Sit down for five minutes. Take the cocoa with you."
+    },
+    {
+      "from": "Gizmo",
+      "subject": "Kindness bell just rang",
+      "preview": "Someone shared a biscuit. I will not say who. It was Nutmeg. Nutmeg is going to tell you anyway."
+    },
+    {
+      "from": "Sprocket",
+      "subject": "The screw jar says hello",
+      "preview": "It is honoured to be looking after the toolbox. It is a very responsible jar. It has told me so."
+    },
+    {
+      "from": "Facilities",
+      "subject": "Stairwell B is being waxed",
+      "preview": "Please use stairwell A until further notice. The wax is very good. The wax is also very slippery. These two facts are related."
+    },
+    {
+      "from": "Frost",
+      "subject": "The snow is squeaky",
+      "preview": "Excellent for snow angels. Excellent for hoofprints. Excellent for a short walk before lunch."
+    },
+    {
+      "from": "Holly",
+      "subject": "The sleigh mug is ready",
+      "preview": "It has been washed, dried and returned to the shelf. It is resting. It says hello. It is a hero mug."
+    },
+    {
+      "from": "IT Elves",
+      "subject": "Service Desk queue is longer than usual",
+      "preview": "We are currently working through 38 tickets. Most are password resets. Please check whether your password has actually expired before raising a ticket. Thank you."
+    },
+    {
+      "from": "Bramble",
+      "subject": "Warm, damp, full of nice smells",
+      "preview": "Best room in the workshop. Second best, anyway. Cocoa Desk is first. I do not make the rules."
+    },
+    {
+      "from": "Story Keeper",
+      "subject": "Tonight at eight",
+      "preview": "Lights low, voices softer than usual. Blankets welcome. Pillows permitted. Bring a cushion if you have one."
+    },
+    {
+      "from": "Bell Tower",
+      "subject": "Small bell apology",
+      "preview": "The small bell is humble now. It is being very quiet about it. Please do not mention the smugness."
+    },
+    {
+      "from": "Pip",
+      "subject": "Letter from a child in Brazil",
+      "preview": "She wants to know if the reindeer have hobbies. I have drafted a reply about standing still and eyebrows. Please approve."
+    },
+    {
+      "from": "Nutmeg",
+      "subject": "I am calm and slightly bouncy",
+      "preview": "Both are possible. I have switched to tea. The bounce is permanent now. I am at peace with it."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Thank you",
+      "preview": "For noticing a small thing and doing something kind about it. That is the whole job, done beautifully."
+    },
+    {
+      "from": "Tinsel",
+      "subject": "A bow so neat",
+      "preview": "It looks like it was born that way. The Ribbon Lead has warned me about smugness. I am being humble."
+    },
+    {
+      "from": "Widget",
+      "subject": "Night-sky paper",
+      "preview": "Glimmer painted stars on the whole roll. It took a while. She is proud. You should see it."
+    },
+    {
+      "from": "Sprocket",
+      "subject": "Wax is excited",
+      "preview": "The runner wax is on its way. It should be calm and slippery. It is also excited. Three things."
+    },
+    {
+      "from": "Vet Desk",
+      "subject": "Hoof check complete",
+      "preview": "All hooves excellent. One hoof is slightly dramatic. It belongs to Prancer. He says it is for emphasis."
+    },
+    {
+      "from": "Holly",
+      "subject": "A mug of good news",
+      "preview": "It is the cinnamon cocoa with the sprinkles arranged in a smile. Your mug is on the shelf."
+    },
+    {
+      "from": "Snowdrop",
+      "subject": "The aurora is smiling",
+      "preview": "It has curled edges. It looks like it is smiling. It is. Auroras smile. This is science."
+    },
+    {
+      "from": "Pip",
+      "subject": "A drawing of our chimneys",
+      "preview": "A child drew us with fourteen chimneys. It is on the wall. It is beautiful and wrong. We love it."
+    },
+    {
+      "from": "Reindeer Care",
+      "subject": "Rudolph's nose",
+      "preview": "It is doing the little glow-blink thing again. This is normal. It is called a happy flicker."
+    },
+    {
+      "from": "Facilities",
+      "subject": "Please do not put a pineapple in the staff room",
+      "preview": "A pineapple has appeared outside the staff room door. Nobody will say whose it is. It is not a decorative pineapple. Please collect it."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "The gentle reset",
+      "preview": "If today has been wobbly, take a pause. Name one thing that went well. The next kind choice is still ahead."
+    },
+    {
+      "from": "Label Desk",
+      "subject": "A sticker rebellion",
+      "preview": "Zero. I repeat, zero. The stickers are behaving. Enthusiasm levels remain very high."
+    },
+    {
+      "from": "Tinsel",
+      "subject": "The boot choir",
+      "preview": "We have a boot choir now. Of course we do. Practice is at four. Please bring your ears."
+    },
+    {
+      "from": "Bramble",
+      "subject": "Mystery tray update",
+      "preview": "It is mint. Almost certainly mint. There is a small chance it is a surprise. Sprout is investigating."
+    },
+    {
+      "from": "All Elves",
+      "subject": "The staff party calendar invite is genuine",
+      "preview": "Several elves have asked whether the invitation is a phishing attempt. It is not. It is a party. The theme is 'nothing to see here'. Please RSVP."
+    },
+    {
+      "from": "IT Elves",
+      "subject": "Password reset completed for 214 elves",
+      "preview": "If you did not request a password reset and have received one anyway, please contact the Service Desk. If you did request one, please stop requesting them. Once is enough."
+    },
+    {
+      "from": "Frost",
+      "subject": "A shooting star",
+      "preview": "Tonight. It has agreed to be modest. Please do not make a fuss. It is shy."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "One last thing",
+      "preview": "Whatever you are doing, you are doing it well. I mean that. Now go and sit down."
+    },
+    {
+      "from": "The Little Lighthouse Keeper",
+      "subject": "Can I ask a favour?",
+      "preview": "Could you send a very short story to my cousin? She is having a wobbly week and she loves lighthouses."
+    },
+    {
+      "from": "Mr Crumb",
+      "subject": "Biscuit delivery",
+      "preview": "A tin of biscuits has been left at the mail room door. It is addressed to 'whoever looks tired'. Please advise."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "A gentle reminder",
+      "preview": "You do not have to fix everything today. You only have to do the next kind thing."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "I am proud of you",
+      "preview": "I do not say it often enough. You have been steady, kind and clever. I am proud of you."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Cocoa rota is ready",
+      "preview": "You are on marshmallow duty! Please wear the warm apron. The apron is important."
+    },
+    {
+      "from": "Reindeer Care",
+      "subject": "Comet earned extra cuddles",
+      "preview": "His hoof-shine report is looking brilliant. He would like it noted that he did it himself."
+    },
+    {
+      "from": "Toy Lab",
+      "subject": "A new sparkle test passed",
+      "preview": "The pocket planetarium is ready. Nobody sneezed glitter. We are as surprised as you are."
+    },
+    {
+      "from": "Cocoa Desk",
+      "subject": "The kettle is on",
+      "preview": "It is genuinely on. This is a real message. Please come and drink something."
+    },
+    {
+      "from": "Jingle",
+      "subject": "Tiny bell ring for you",
+      "preview": "You did a good thing this morning. I noticed. Ding."
+    },
+    {
+      "from": "Tinsel",
+      "subject": "Ribbon question mark update",
+      "preview": "I did it. All the ends are curled into question marks. The wrapping bay is now curious. Please approve."
+    },
+    {
+      "from": "Sprout",
+      "subject": "I did not sneeze on the paint",
+      "preview": "This is a formal statement of non-sneeze. Please record it in the file. There is a file, isn't there?"
+    },
+    {
+      "from": "Label Desk",
+      "subject": "Purring printer",
+      "preview": "The label printer is purring. This is either very good or the start of a small problem. Please advise."
+    },
+    {
+      "from": "Widget",
+      "subject": "Teddy queue",
+      "preview": "Four hundred teddies are waiting to be checked. They are extremely polite and keep saying 'no, after you'."
+    },
+    {
+      "from": "Pip",
+      "subject": "A letter for the workshop cat",
+      "preview": "We do not have a workshop cat. The mitten has volunteered to accept the letter. Please advise."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Have you eaten today?",
+      "preview": "I am asking sincerely. A biscuit does not count as a meal, even a very good biscuit."
+    },
+    {
+      "from": "Frost",
+      "subject": "Aurora is doing the wavy thing",
+      "preview": "Everyone look up for ten seconds. It is worth it. I do not say that often."
+    },
+    {
+      "from": "Reindeer Care",
+      "subject": "Prancer standing still",
+      "preview": "It has been eleven minutes. Please do not disturb. He is very proud and slightly smug."
+    },
+    {
+      "from": "Toy Lab",
+      "subject": "Wobbly penguin setting two",
+      "preview": "It chuckled. Four elves chuckled back. A small circle of joy has formed in the lab."
+    },
+    {
+      "from": "Bramble",
+      "subject": "The trellis is flowering",
+      "preview": "It is growing actual candy canes. This is fine. Please do not tell Sprout. Sprout already knows."
+    },
+    {
+      "from": "Pip",
+      "subject": "Stamp machine hat update",
+      "preview": "The hat has been delivered. The stamp machine is now a professional. It stamps with dignity."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "You are allowed to rest",
+      "preview": "That is not a suggestion. Sit down for five minutes. Take the cocoa with you."
+    },
+    {
+      "from": "Gizmo",
+      "subject": "Kindness bell just rang",
+      "preview": "Someone shared a biscuit. I will not say who. It was Nutmeg. Nutmeg is going to tell you anyway."
+    },
+    {
+      "from": "Sprocket",
+      "subject": "The screw jar says hello",
+      "preview": "It is honoured to be looking after the toolbox. It is a very responsible jar. It has told me so."
+    },
+    {
+      "from": "Frost",
+      "subject": "The snow is squeaky",
+      "preview": "Excellent for snow angels. Excellent for hoofprints. Excellent for a short walk before lunch."
+    },
+    {
+      "from": "Holly",
+      "subject": "The sleigh mug is ready",
+      "preview": "It has been washed, dried and returned to the shelf. It is resting. It says hello. It is a hero mug."
+    },
+    {
+      "from": "Bramble",
+      "subject": "Warm, damp, full of nice smells",
+      "preview": "Best room in the workshop. Second best, anyway. Cocoa Desk is first. I do not make the rules."
+    },
+    {
+      "from": "Story Keeper",
+      "subject": "Tonight at eight",
+      "preview": "Lights low, voices softer than usual. Blankets welcome. Pillows permitted. Bring a cushion if you have one."
+    },
+    {
+      "from": "Bell Tower",
+      "subject": "Small bell apology",
+      "preview": "The small bell is humble now. It is being very quiet about it. Please do not mention the smugness."
+    },
+    {
+      "from": "Pip",
+      "subject": "Letter from a child in Brazil",
+      "preview": "She wants to know if the reindeer have hobbies. I have drafted a reply about standing still and eyebrows. Please approve."
+    },
+    {
+      "from": "Nutmeg",
+      "subject": "I am calm and slightly bouncy",
+      "preview": "Both are possible. I have switched to tea. The bounce is permanent now. I am at peace with it."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Thank you",
+      "preview": "For noticing a small thing and doing something kind about it. That is the whole job, done beautifully."
+    },
+    {
+      "from": "Tinsel",
+      "subject": "A bow so neat",
+      "preview": "It looks like it was born that way. The Ribbon Lead has warned me about smugness. I am being humble."
+    },
+    {
+      "from": "Widget",
+      "subject": "Night-sky paper",
+      "preview": "Glimmer painted stars on the whole roll. It took a while. She is proud. You should see it."
+    },
+    {
+      "from": "Sprocket",
+      "subject": "Wax is excited",
+      "preview": "The runner wax is on its way. It should be calm and slippery. It is also excited. Three things."
+    },
+    {
+      "from": "Vet Desk",
+      "subject": "Hoof check complete",
+      "preview": "All hooves excellent. One hoof is slightly dramatic. It belongs to Prancer. He says it is for emphasis."
+    },
+    {
+      "from": "Holly",
+      "subject": "A mug of good news",
+      "preview": "It is the cinnamon cocoa with the sprinkles arranged in a smile. Your mug is on the shelf."
+    },
+    {
+      "from": "Snowdrop",
+      "subject": "The aurora is smiling",
+      "preview": "It has curled edges. It looks like it is smiling. It is. Auroras smile. This is science."
+    },
+    {
+      "from": "Pip",
+      "subject": "A drawing of our chimneys",
+      "preview": "A child drew us with fourteen chimneys. It is on the wall. It is beautiful and wrong. We love it."
+    },
+    {
+      "from": "Reindeer Care",
+      "subject": "Rudolph's nose",
+      "preview": "It is doing the little glow-blink thing again. This is normal. It is called a happy flicker."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "The gentle reset",
+      "preview": "If today has been wobbly, take a pause. Name one thing that went well. The next kind choice is still ahead."
+    },
+    {
+      "from": "Label Desk",
+      "subject": "A sticker rebellion",
+      "preview": "Zero. I repeat, zero. The stickers are behaving. Enthusiasm levels remain very high."
+    },
+    {
+      "from": "Bramble",
+      "subject": "Mystery tray update",
+      "preview": "It is mint. Almost certainly mint. There is a small chance it is a surprise. Sprout is investigating."
+    },
+    {
+      "from": "Frost",
+      "subject": "A shooting star",
+      "preview": "Tonight. It has agreed to be modest. Please do not make a fuss. It is shy."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "One last thing",
+      "preview": "Whatever you are doing, you are doing it well. I mean that. Now go and sit down."
+    },
+    {
+      "from": "The Little Lighthouse Keeper",
+      "subject": "Can I ask a favour?",
+      "preview": "Could you send a very short story to my cousin? She is having a wobbly week and she loves lighthouses."
+    },
+    {
+      "from": "Mr Crumb",
+      "subject": "Biscuit delivery",
+      "preview": "A tin of biscuits has been left at the mail room door. It is addressed to 'whoever looks tired'. Please advise."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "A gentle reminder",
+      "preview": "You do not have to fix everything today. You only have to do the next kind thing."
+    },
+    {
+      "from": "Tinsel",
+      "subject": "The boot choir",
+      "preview": "We have a boot choir now. Of course we do. Practice is at four. Please bring your ears."
+    },
+    {
+      "from": "Widget",
+      "subject": "Comet and Sled",
+      "preview": "The tiny wooden reindeer has a tiny wooden sled. They are a set. He is delighted. He would like you to know."
+    },
+    {
+      "from": "Pip",
+      "subject": "A letter addressed to 'the reindeer with the eyebrows'",
+      "preview": "That is Comet. We are all agreed. The letter has been delivered to the stable. Comet is thrilled."
+    },
+    {
+      "from": "Bramble",
+      "subject": "Berries in a hat",
+      "preview": "The mystery berries are in a hat. The hat was available. The hat is doing a good job."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "I am proud of you",
+      "preview": "I do not say it often enough. You have been steady, kind and clever. I am proud of you."
+    },
+    {
+      "from": "The Gingerbread Twins",
+      "subject": "We are up!",
+      "preview": "We are the seedlings. We are small. We smell like a good idea. Please do not eat the trellis. Love, Us."
+    },
+    {
+      "from": "Pip",
+      "subject": "The stamp machine is humming",
+      "preview": "It is humming quietly and respectfully. It has been forgiven. It is wearing its hat again."
+    },
+    {
+      "from": "Reindeer Care",
+      "subject": "Cupid has been helpful",
+      "preview": "Cupid has been helpful with the candy canes. That is what Cupid told us. We are keeping an eye on Cupid."
+    },
+    {
+      "from": "Frost",
+      "subject": "Snow day",
+      "preview": "Not a storm. A proper snow day. Soft, thick and very good for snow angels. Wrap up warm."
+    },
+    {
+      "from": "Story Keeper",
+      "subject": "The mitten story",
+      "preview": "It has been approved for Thursday. It is mostly true. Mostly true is the best kind of true."
+    },
+    {
+      "from": "Nutmeg",
+      "subject": "I have made a cake",
+      "preview": "It is small and excellent. It has a tiny reindeer on it with tiny eyebrows. That was not on purpose, but I am pleased."
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "Cocoa in hatch two",
+      "preview": "There is a flask. It is not a secret flask. It is a normal flask. Please do not tell everyone."
+    },
+    {
+      "from": "Tinker",
+      "subject": "The tiny shelf is full",
+      "preview": "We may need a tinier shelf. For tiny things. Please advise. This is urgent and charming."
+    },
+    {
+      "from": "Pip",
+      "subject": "A letter from a small human in Peru",
+      "preview": "She wants to know if the reindeer like mangoes. I said yes, enthusiastically. Was I right?"
+    },
+    {
+      "from": "Mrs Claus",
+      "subject": "One more thing",
+      "preview": "The countdown board says twelve sleeps. Please stop licking it. I know it is exciting. Please stop."
+    },
+    {
+      "from": "Borealis IT — Change Advisory Board",
+      "subject": "ACTION REQUIRED: Borealis OS 8.0 'Festive Edition' upgrade — all elves",
+      "preview": "The workshop will be upgrading from Borealis OS 7.4 to 8.0 on Thursday between 01:00 and 05:00. Please save all open work, close your terminals and do not attempt to deliver parcels during the window. The upgrade cannot be postponed again. Yes, we know it has been postponed four times. This is the fifth, and it is final."
+    },
+    {
+      "from": "Borealis IT — Change Advisory Board",
+      "subject": "Borealis OS 8.0 — what is changing (a short list)",
+      "preview": "New navigation mesh. New cocoa-machine integration. The Sleigh CLI has been renamed (again). Two keyboard shortcuts have moved, for reasons nobody can explain. Full release notes are attached, and are 94 pages long. We suggest reading pages 1 and 94."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Borealis OS 8.0 — known issues (pre-emptive apology)",
+      "preview": "Following the upgrade, the cocoa machine integration may report marshmallow counts in a different unit. This is expected. It will report 'fluff' instead of 'count'. We are aware. We are unhappy about it too. A fix is scheduled for 8.0.1."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Reminder: your frost-token expires in 3 days",
+      "preview": "Your Polar Identity frost-token will expire on Sunday. Please rotate it before then. Your new password must contain at least one capital letter, one number, one symbol, and one seasonal flourish. The seasonal flourish is mandatory. We did not make this rule. We only enforce it."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Phishing awareness: that gingerbread email is not from us",
+      "preview": "Several elves have received an email offering 'free unlimited gingerbread' with a suspicious link. This is a phishing attempt. Please do not click it. Please do not forward it to your whole team. Please do not reply to it asking if the gingerbread is real. It is not real."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Please do not reply-all to the distribution list",
+      "preview": "Yesterday's memo about the lift was sent to all 4,200 elves. We have since received 812 replies, 340 of which simply said 'thanks'. Please do not reply-all. This email is not a reply-all. Please note the distinction."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Please stop unplugging the north-gateway server to charge your phone",
+      "preview": "We are not going to name anyone. We are simply going to say that the sleigh-mesh tunnel has dropped three times this week, and on each occasion a phone charger was found in server rack B. The charging point is in the break room. It has been there since June. Please use it."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Printer on floor three (the one called Gerald)",
+      "preview": "Gerald is jamming again. We have replaced the toner, cleaned the rollers and had a gentle word with him. If Gerald jams on you, please do not shout at Gerald. Gerald is doing his best. A ticket has been raised with the manufacturer, who have asked us to 'describe Gerald's personality'."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Wi-Fi in the greenhouse — password change",
+      "preview": "The greenhouse Wi-Fi password has been changed to something more secure. It is now the botanical name of a plant you all walk past every day. Bramble has agreed not to tell anyone. Bramble has already told three people. The password will be changed again on Friday."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Sleighbook laptop refresh — please return the old ones",
+      "preview": "If you are still using a Sleighbook with a sticker on the lid, it is now out of warranty, out of support, and slightly out of breath. Please return it to the IT desk on the second floor. We will transfer your files and your stickers. The stickers are the important part."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Your hardware MFA key: candy-cane edition",
+      "preview": "Replacement candy-cane hardware keys have arrived. Please collect yours from the IT desk. Please return your old key. Please do not eat the old key. This has happened twice this year and we would like it to stop happening."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Scheduled downtime: mail routing mesh, Saturday 02:00–04:00",
+      "preview": "The mail routing mesh will be offline for two hours on Saturday morning. During this time, letters will queue rather than deliver. This is expected. Please do not manually deliver the queued letters. Please do not put them in your pocket. Please do not take them home 'just to be helpful'."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "A short survey about the new ticketing system",
+      "preview": "You rated the new ticketing system 2 out of 5. We would like to understand why. Please complete this 14-question survey about a 3-question survey. Irony is not lost on us. Irony is, however, not a fix."
+    },
+    {
+      "from": "Borealis IT — Service Desk",
+      "subject": "Please name your new tools more carefully",
+      "preview": "We now have three internal tools called 'Sparkle', two called 'Tinsel' and one called 'Gary'. Support requests for these tools are being misrouted on a daily basis. Please name new tools with a prefix. Suggested prefixes: 'NP-' for North Pole, 'Sleigh-' for sleigh-related, and 'Not-Gary' for anything else."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Mandatory training: Inclusive Cheer for All Seasons",
+      "preview": "All elves must complete the 45-minute module 'Inclusive Cheer for All Seasons' by Friday. The module covers: greeting colleagues warmly, respecting the quiet corner, and not assuming everyone celebrates the same way. It is mandatory. It is also genuinely quite good. Module two is called 'Listening Without Interrupting' and is, we are told, much harder."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Hot-desking pilot: wrapping stations 12–18",
+      "preview": "From Monday, wrapping stations 12 to 18 will become shared desks. Please clear your station at the end of each shift and take your personal items with you. Personal items include: ribbon offcuts, biscuits, photographs of your cat, and the small ceramic mushroom that has been on station 14 since March. We do not know who owns the mushroom. We are asking nicely."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Meeting invite: Alignment on Wrap Alignment (30 mins, optional/mandatory)",
+      "preview": "There will be a 30-minute meeting to align on wrapping alignment standards. Attendance is optional but strongly encouraged. A pre-meeting to prepare for this meeting will be held at 10:30. A follow-up meeting to discuss what was agreed will be held on Thursday. Please bring your own biscuit."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Break room fridge: a gentle reminder",
+      "preview": "The fridge will be cleared on Friday at noon. Please label your lunch. Please do not label someone else's lunch. Please do not label a lunch you did not bring. Please especially do not label the small ceramic mushroom. It is not food and it has been through enough."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Expense policy update: reindeer snacks",
+      "preview": "Following a review, reindeer snacks are no longer reimbursable, with the exception of apples. Apples are reimbursable up to two per reindeer per shift. Candy canes are not reimbursable and, in the case of Cupid, are also not permitted. Cupid has been informed. Cupid has submitted an expense claim anyway."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Lift out of service (again)",
+      "preview": "The main lift is out of service until further notice. The stairs are working. The stairs have always been working. The stairs would like some recognition for this. Please use the stairs. Please do not use the lift shaft as a shortcut. We cannot believe we have to say this."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Fire drill: Thursday at 11:00",
+      "preview": "A fire drill will take place on Thursday at 11:00. Please leave by the nearest exit, proceed calmly to the assembly point, and do not take the cocoa with you. This has been an issue. The cocoa is not an evacuation priority. The cocoa is a comfort. The cocoa will still be here."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Town hall: Tuesday, 09:00, main hall",
+      "preview": "There will be a town hall on Tuesday. Agenda: a brief update on the year so far, a very brief update on the Borealis upgrade, a medium update on cocoa, and a long update on the new biscuits. Questions can be submitted in advance. Questions about the lift will be answered with 'it is being looked at'."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Lost property: 412 mittens",
+      "preview": "We now hold 412 mittens in lost property. That is 206 pairs. Some of these are clearly not pairs. Several elves have reported losing a single mitten and finding it again in the wrapping bay. We are not saying the mittens are moving on their own. We are simply saying we have counted them twice and the number went up."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Cake in the break room (please read)",
+      "preview": "There is cake in the break room. It was brought in by someone in Payroll whose name we did not catch. It is a very good cake. Please take one slice. Please do not take the slice that has been set aside. Someone set it aside for a reason. We are trusting you."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Please stop feeding the workshop cat",
+      "preview": "There is no workshop cat. Several elves have reported feeding a workshop cat. Several other elves have reported seeing the workshop cat. We would like to gently clarify: there is no workshop cat. There is a mitten. Please do not feed the mitten."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "New org chart (please do not print)",
+      "preview": "The new org chart has been published. It is a circle. Everyone is on the circle. Nobody is above anyone else on the circle. The circle is, we are told, the whole point. Please do not print the circle. It uses a great deal of ink."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Employee engagement survey — 200 questions, 8 minutes",
+      "preview": "The annual engagement survey is open. It contains 200 questions and takes approximately 8 minutes to complete. We understand these numbers do not add up. We have flagged this. The survey provider has responded with a further survey asking how we felt about the first survey."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Wellness webinar: Breathing Calmly Near Tinsel",
+      "preview": "A 20-minute wellness webinar will be held on Wednesday. Topics include: breathing exercises for busy days, how to take a proper break, and what to do when you are standing very near a great deal of tinsel. Attendance is voluntary and warmly encouraged. Biscuits provided."
+    },
+    {
+      "from": "Workshop Operations — All Elves",
+      "subject": "Office move: Wrapping Bay relocating two bays to the left",
+      "preview": "As part of the wider workshop refresh, the Wrapping Bay will relocate two bays to the left. This is a significant change. We appreciate it may take some getting used to. The Ribbon Lead has requested a period of adjustment. The period of adjustment will last until everyone stops walking into the old wall."
+    },
+    {
+      "from": "Compliance & Cheer",
+      "subject": "Glitter handling policy — reminder after recent incidents",
+      "preview": "Following several recent incidents, we would like to remind all elves that glitter must remain at approved craft tables, in approved trays, with an approved lid on standby. The incidents in question are well known to everyone. We are not naming the elf involved. The elf involved knows who they are. The elf involved is in the greenhouse."
+    },
+    {
+      "from": "Compliance & Cheer",
+      "subject": "Sustainability: reusable ribbon pilot",
+      "preview": "A small pilot will begin next month using reusable ribbon on selected gifts. The ribbon is beautiful, sturdy and can be re-tied up to seven times. We are aware that this changes the tradition. We are also aware that the tradition currently generates four tonnes of ribbon offcuts a year. Both things are true."
+    },
+    {
+      "from": "Compliance & Cheer",
+      "subject": "Please stop ordering glitter in bulk",
+      "preview": "Procurement has flagged that glitter orders have increased by 600% this quarter. This is not sustainable, financially or otherwise. We have enough glitter. We have, in fact, too much glitter. The glitter has begun to appear in rooms where no glitter has ever been used. Please do not order more glitter. Please do not reply to this email with a glitter order."
+    },
+    {
+      "from": "Compliance & Cheer",
+      "subject": "Data protection: please do not discuss child files in corridors",
+      "preview": "A reminder that anything written in a child's file is held in trust. It is not small talk, it is not a story to tell, and it is not for corridor conversation. If someone asks about a child's file, please redirect them to the List Keeper. Kindly. Without elaborating. The corridor has very good acoustics and very poor judgement."
+    },
+    {
+      "from": "Compliance & Cheer",
+      "subject": "Health and safety: wet floor signs are not decorative",
+      "preview": "Wet socks on wooden floors remain the leading cause of tumbles in the North Pole. The yellow signs are not ornaments. They are not for stacking. They are not for wearing as hats. They are for warning people. Please put them out. Please leave them out until the floor is dry. Please do not move them to see if anyone notices."
+    },
+    {
+      "from": "North Pole Facilities",
+      "subject": "Sleigh bay allocation — winter season",
+      "preview": "Sleigh bay allocation for the winter season has been published. Please check your assigned bay. Please do not park in bay 7. Bay 7 is reserved for Frost, who is very particular about bay 7. If you are unsure which bay is yours, it is the one that is not bay 7."
+    },
+    {
+      "from": "North Pole Facilities",
+      "subject": "Heating: the east corridor is cold on purpose",
+      "preview": "Several elves have reported that the east corridor is cold. The east corridor is cold because it is next to the freezer room. This is not a fault. This is architecture. Please wear a scarf. Scarves are provided at the east door and are, for once, not a fire hazard."
+    },
+    {
+      "from": "North Pole Facilities",
+      "subject": "The big bell needs a new rope (gentle request)",
+      "preview": "The big bell's rope is frayed and has been described by the Bell Tower as 'nervous'. A replacement has been ordered. Until it arrives, please ring the big bell gently. We know it is a big bell. We know the whole point is that it is big. Please ring it gently anyway."
+    },
+    {
+      "from": "People & Culture (Elves)",
+      "subject": "Annual leave: please book before November",
+      "preview": "Please book your remaining annual leave before November. December is, as ever, extremely busy and leave requests will be declined unless they are for a genuinely excellent reason. 'Resting' is a genuinely excellent reason. Please book the rest. Please book it before November."
+    },
+    {
+      "from": "People & Culture (Elves)",
+      "subject": "New starters this week — please say hello",
+      "preview": "We have four new starters this week: two in wrapping, one in mail and one in the toy lab. Please say hello. Please do not overwhelm them. Please do not tell them about the lift until they have settled in. We would like them to form their own opinions about the lift."
+    },
+    {
+      "from": "People & Culture (Elves)",
+      "subject": "The quiet room is for quiet",
+      "preview": "A reminder that the quiet room on the third floor is for quiet. It is not for phone calls. It is not for small meetings. It is not for a quick nap, although we understand the temptation, and we are not saying anyone in particular has done this, and the cushions have been cleaned anyway."
+    },
+    {
+      "from": "People & Culture (Elves)",
+      "subject": "Congratulations to the boot choir",
+      "preview": "Congratulations to the boot choir, who performed at the town hall last week to a standing ovation from an audience who had mostly come for the biscuits. The choir is now accepting new members. The choir is also accepting new boots. Please do not donate boots that still have feet in them."
+    },
+    {
+      "from": "Procurement",
+      "subject": "Purchase order approvals — please allow 5 working days",
+      "preview": "All purchase orders now require approval from two elves and one reindeer. We appreciate that the reindeer approval step is unusual. It was added after an incident. The reindeer in question is Comet. Comet takes the role very seriously and has declined three orders this month on the grounds of 'not enough apples'."
+    },
+    {
+      "from": "Procurement",
+      "subject": "Supplier update: the goose is late again",
+      "preview": "The goose that delivers parcels from the far mountains is running three days late. This is not unusual. The goose has been contacted. The goose has responded with a look. We have advised the recipient that the parcel is 'on its way, in the manner of the goose'."
+    }
+  ]
+}
