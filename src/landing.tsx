@@ -1,4 +1,4 @@
-import { ArrowRight, Check, Heart, LockKeyhole, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Check, Heart, ShieldCheck, Sparkles } from "lucide-react";
 import appIcon from "./img/AppIcon.webp";
 import wallpaper from "./img/borealisDesktop.webp";
 import settingsIcon from "./img/Settings Icon.png";
