@@ -1,5 +1,22 @@
 import { useEffect, useRef, useState, type ReactElement } from "react";
 import borealisDesktop from "./img/borealisDesktop.webp";
+import wrapperIcon from "./img/Wrapper Icon.png";
+import polarOpsIcon from "./img/Polar Ops Icon.png";
+import northMailIcon from "./img/North Mail Icon.png";
+import congreg8Icon from "./img/Congreg8 Icon.png";
+import settingsIcon from "./img/Settings Icon.png";
+import devHubIcon from "./img/DevHub Icon.png";
+import almanacIcon from "./img/Almanac Icon.png";
+import stableIcon from "./img/Stable Icon.png";
+import workshopIcon from "./img/Workshop Icon.png";
+import weatherIcon from "./img/Weather Icon.png";
+import supportIcon from "./img/Support Icon.png";
+import jetStreamIcon from "./img/JetStream Icon.png";
+import behaviourRegistryIcon from "./img/Behaviour Registry Icon.png";
+import fieldWireIcon from "./img/FieldWire Icon.png";
+import bulletinsIcon from "./img/Bulletins Icon.png";
+import eMarketIcon from "./img/E-Market Icon.png";
+import auroraVpnIcon from "./img/AuroraVPN Icon.png";
 import { PostOfficeApp } from "./extra-apps";
 import {
   AchievementCollection,
@@ -11,6 +28,8 @@ import {
   unlockAchievement,
 } from "./interactions";
 import { RadioApp } from "./radio-app";
+import { AuroraVpn } from "./aurora-vpn";
+import { useAuroraVpn } from "./network-state";
 import { FieldOfficeV2 } from "./field-office-v2";
 import { GlobalOpsPlus } from "./global-ops-plus";
 import { CodeV2, MailV2, ReindeerV2 } from "./app-upgrades";
@@ -73,7 +92,8 @@ type AppName =
   | "naughtynice"
   | "fieldoffice"
   | "news"
-  | "markets";
+  | "markets"
+  | "vpn";
 type WindowState = {
   app: AppName;
   minimized?: boolean;
@@ -84,82 +104,23 @@ type FamilySettings = { kids: string[]; activeKid: number };
 const defaultFamily: FamilySettings = { kids: ["Elf"], activeKid: 0 };
 
 const apps = [
-  {
-    id: "wrapping" as AppName,
-    label: "Wrapping Bay",
-    icon: Gift,
-    tone: "pink",
-  },
-  {
-    id: "operations" as AppName,
-    label: "Global Ops",
-    icon: Globe2,
-    tone: "cyan",
-  },
-  { id: "mail" as AppName, label: "North Mail", icon: Mail, tone: "violet" },
-  {
-    id: "team" as AppName,
-    label: "Elf Chat",
-    icon: MessageCircle,
-    tone: "lime",
-  },
-  {
-    id: "settings" as AppName,
-    label: "Settings",
-    icon: Settings,
-    tone: "blue",
-  },
-  { id: "code" as AppName, label: "Elf Code", icon: Code2, tone: "cyan" },
-  {
-    id: "knowledge" as AppName,
-    label: "Knowledge",
-    icon: BookOpen,
-    tone: "violet",
-  },
-  {
-    id: "reindeer" as AppName,
-    label: "Reindeer Care",
-    icon: PawPrint,
-    tone: "pink",
-  },
-  { id: "toylab" as AppName, label: "Toy Lab", icon: Compass, tone: "lime" },
-  {
-    id: "weather" as AppName,
-    label: "Aurora Weather",
-    icon: CloudSnow,
-    tone: "blue",
-  },
-  {
-    id: "post" as AppName,
-    label: "Service Desk",
-    icon: FileText,
-    tone: "pink",
-  },
-  { id: "music" as AppName, label: "Music Desk", icon: Music2, tone: "violet" },
-  {
-    id: "naughtynice" as AppName,
-    label: "Naughty & Nice",
-    icon: ListChecks,
-    tone: "pink",
-  },
-  {
-    id: "fieldoffice" as AppName,
-    label: "Field Elf Office",
-    icon: MessageSquareLock,
-    tone: "cyan",
-  },
-  {
-    id: "news" as AppName,
-    label: "North Pole News",
-    icon: Newspaper,
-    tone: "violet",
-  },
-  {
-    id: "markets" as AppName,
-    label: "Elf Exchange",
-    icon: TrendingUp,
-    tone: "lime",
-  },
+  {id:"wrapping" as AppName,label:"Wrapper",icon:Gift,image:wrapperIcon,tone:"pink"},
+  {id:"operations" as AppName,label:"Polar Ops",icon:Globe2,image:polarOpsIcon,tone:"cyan"},
+  {id:"mail" as AppName,label:"NorthMail",icon:Mail,image:northMailIcon,tone:"violet"},
+  {id:"team" as AppName,label:"Congreg8",icon:MessageCircle,image:congreg8Icon,tone:"lime"},
+  {id:"settings" as AppName,label:"Settings",icon:Settings,image:settingsIcon,tone:"blue"},
+  {id:"code" as AppName,label:"DevHub",icon:Code2,image:devHubIcon,tone:"cyan"},
+  {id:"knowledge" as AppName,label:"Almanac",icon:BookOpen,image:almanacIcon,tone:"violet"},
+  {id:"reindeer" as AppName,label:"Stable",icon:PawPrint,image:stableIcon,tone:"pink"},
+  {id:"toylab" as AppName,label:"Workshop",icon:Compass,image:workshopIcon,tone:"lime"},
+  {id:"weather" as AppName,label:"Weather",icon:CloudSnow,image:weatherIcon,tone:"blue"},
+  {id:"post" as AppName,label:"Support",icon:FileText,image:supportIcon,tone:"pink"},
+  {id:"music" as AppName,label:"JetStream",icon:Music2,image:jetStreamIcon,tone:"violet"},
+  {id:"naughtynice" as AppName,label:"Behaviour Registry",icon:ListChecks,image:behaviourRegistryIcon,tone:"pink"},
+  {id:"fieldoffice" as AppName,label:"FieldWire",icon:MessageSquareLock,image:fieldWireIcon,tone:"cyan"},
+  {id:"news" as AppName,label:"Bulletins",icon:Newspaper,image:bulletinsIcon,tone:"violet"},
+  {id:"markets" as AppName,label:"E-Market",icon:TrendingUp,image:eMarketIcon,tone:"lime"},
+  {id:"vpn" as AppName,label:"AuroraVPN",icon:Wifi,image:auroraVpnIcon,tone:"cyan"},
 ];
 
 function Panel({
@@ -177,7 +138,7 @@ function Panel({
   children: React.ReactNode;
   offset: number;
 }) {
-  const Icon = apps.find((a) => a.id === app)!.icon;
+  const appConfig = apps.find((item) => item.id === app)!;
   const drag = useRef<{ x: number; y: number } | null>(null);
   const [position, setPosition] = useState(() => ({
     x: window.innerWidth / 2 + offset,
@@ -221,7 +182,7 @@ function Panel({
         onPointerCancel={endDrag}
       >
         <span className="window-title">
-          <Icon size={16} /> {title}
+          <img className="window-app-image" src={appConfig.image} alt="" /> {title}
         </span>
         <span className="window-actions">
           <button
@@ -243,6 +204,11 @@ function Panel({
       <div className="windowbody">{children}</div>
     </section>
   );
+}
+
+const connectionRequiredApps = new Set<AppName>(["team", "post", "fieldoffice"]);
+function NetworkPaused({ label }: { label: string }) {
+  return <section className="network-paused"><Wifi size={28}/><b>{label} is disconnected</b><p>AuroraVPN is offline. Live messages and remote actions will resume once its frost tunnel reconnects.</p></section>;
 }
 
 export function Wrapping() {
@@ -663,13 +629,14 @@ export function SettingsApp({
 }
 
 export default function App() {
+  const { connected: vpnConnected } = useAuroraVpn();
   const [windows, setWindows] = useState<WindowState[]>([]);
   const [startOpen, setStartOpen] = useState(false);
   const [time, setTime] = useState("");
   const [greeting, setGreeting] = useState("Good morning");
   const [dockVisible, setDockVisible] = useState(false);
   const [mailUnread, setMailUnread] = useState(
-    () => inbox.filter((item) => item.unread).length,
+    () => inbox.filter((item) => item.unread && !item.archived).length,
   );
   const [locked, setLocked] = useState(false);
   const [achievementsOpen, setAchievementsOpen] = useState(false);
@@ -718,7 +685,7 @@ export default function App() {
   }, []);
   useEffect(() => {
     const update = () =>
-      setMailUnread(inbox.filter((item) => item.unread).length);
+      setMailUnread(inbox.filter((item) => item.unread && !item.archived).length);
     window.addEventListener("borealis-email", update);
     return () => window.removeEventListener("borealis-email", update);
   }, []);
@@ -750,10 +717,6 @@ export default function App() {
   const open = (app: AppName) => {
     unlockAchievement(`open-${app}`);
     trackUniqueAchievement("open-all-apps", app, apps.length);
-    if (app === "mail") {
-      inbox.forEach((item) => (item.unread = false));
-      setMailUnread(0);
-    }
     setWindows((ws) =>
       ws.some((w) => w.app === app)
         ? ws.map((w) =>
@@ -824,10 +787,11 @@ export default function App() {
     fieldoffice: <FieldOfficeV2 />,
     news: <NewsCarousel />,
     markets: <ExchangeV2 />,
+    vpn: <AuroraVpn />,
   };
   return (
     <main
-      className="desktop"
+      className={`desktop ${vpnConnected ? "" : "network-offline"}`}
       onMouseMove={(e) => setDockVisible(e.clientY > window.innerHeight - 34)}
     >
       <MailTicker />
@@ -851,7 +815,7 @@ export default function App() {
         </div>
         <div className="top-status">
           <span>
-            <Wifi size={15} /> Polar net
+            <Wifi size={15} /> {vpnConnected ? "AuroraVPN · protected" : "AuroraVPN · insecure"}
           </span>
           <span>{time}</span>
           <button onClick={() => setAchievementsOpen(true)} aria-label="Open achievements">
@@ -873,10 +837,10 @@ export default function App() {
         <div className="title-line" />
       </div>
       <nav className="app-grid" aria-label="Applications">
-        {apps.map(({ id, label, icon: Icon, tone }) => (
-          <button key={id} className="app-icon" onClick={() => open(id)}>
+        {apps.map(({ id, label, image, tone }) => (
+          <button key={id} className={`app-icon ${id}`} onClick={() => open(id)}>
             <span className={`app-orb ${tone}`}>
-              <Icon size={31} />
+              <img src={image} alt="" />
               {id === "mail" && mailUnread > 0 && (
                 <i className="app-badge">
                   {mailUnread > 99 ? "99+" : mailUnread}
@@ -905,7 +869,7 @@ export default function App() {
               onClose={() => close(w.app)}
               onMinimize={() => min(w.app)}
             >
-              {content[w.app]}
+              {!vpnConnected && connectionRequiredApps.has(w.app) ? <NetworkPaused label={apps.find((app) => app.id === w.app)!.label} /> : content[w.app]}
             </Panel>
           </div>
         ))}
@@ -914,11 +878,10 @@ export default function App() {
           <p>APPLICATIONS</p>
           <div className="start-apps">
             {apps.map((a) => {
-              const Icon = a.icon;
               return (
                 <button key={a.id} onClick={() => open(a.id)}>
                   <span className={`mini-orb ${a.tone}`}>
-                    <Icon size={16} />
+                    <img src={a.image} alt="" />
                     {a.id === "mail" && mailUnread > 0 && (
                       <i className="start-badge">{mailUnread}</i>
                     )}
@@ -951,7 +914,6 @@ export default function App() {
         </button>
         {windows.map((w) => {
           const a = apps.find((x) => x.id === w.app)!;
-          const Icon = a.icon;
           return (
             <button
               key={w.app}
@@ -959,7 +921,7 @@ export default function App() {
               onClick={() => open(w.app)}
               aria-label={`Open ${a.label}`}
             >
-              <Icon size={19} />
+              <img src={a.image} alt="" />
             </button>
           );
         })}

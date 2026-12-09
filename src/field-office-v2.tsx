@@ -4,6 +4,7 @@ import { useElfChildren, useElfProfile } from "./family-data";
 import santaPortrait from "./img/Santa.webp";
 import mrsClausPortrait from "./img/Mrs Claus.webp";
 import fieldElfContent from "./content/field-elf.json";
+import { useAuroraVpn } from "./network-state";
 
 type Fields = Record<string, string>;
 type Conversation = typeof fieldElfContent.conversations[number];
@@ -42,6 +43,7 @@ function assignConversations(children: ReturnType<typeof useElfChildren>["childr
 }
 
 export function FieldOfficeV2() {
+  const { connected } = useAuroraVpn();
   const { children } = useElfChildren();
   const { elf } = useElfProfile();
   const [index, setIndex] = useState(0);
@@ -55,11 +57,11 @@ export function FieldOfficeV2() {
   const lines = conversation.messages.map(message => [message.sender === "Field Elf" ? fields.elfName : message.sender, mergeMessage(message.message, fields)]);
 
   return <>
-    <div className="app-kicker"><span><ShieldCheck size={16}/> FIELD ELF OFFICE</span><span className="online">● SECURE CHAT</span></div>
+    <div className="app-kicker"><span><ShieldCheck size={16}/> FIELD ELF OFFICE</span><span className={connected ? "online" : "offline-status"}>● {connected ? "SECURE CHAT" : "UNSECURED CHAT"}</span></div>
     <div className="field-select"><button onClick={() => setIndex(Math.max(0, index - 1))}><ChevronLeft size={16}/></button><b>{child.name || `Child ${index + 1}`}</b><span>{index + 1}/{children.length} · {conversation.title}</span><button onClick={() => setIndex(Math.min(children.length - 1, index + 1))}><ChevronRight size={16}/></button></div>
     <div className="secure-chat">{lines.map(([from, text], messageIndex) => {
       const portrait = from === "Santa" ? santaPortrait : from === "Mrs Claus" ? mrsClausPortrait : null;
-      return <article key={messageIndex} className={from === "Santa" || from === "Mrs Claus" ? "santa-msg" : "field-msg"}>{portrait && <img className="secure-portrait" src={portrait} alt={`${from} portrait`}/>}<div><b>{from}<span>{from === "Santa" || from === "Mrs Claus" ? "verified" : "encrypted"}</span></b><p>{text}</p></div></article>;
+      return <article key={messageIndex} className={from === "Santa" || from === "Mrs Claus" ? "santa-msg" : "field-msg"}>{portrait && <img className="secure-portrait" src={portrait} alt={`${from} portrait`}/>}<div><b>{from}<span>{from === "Santa" || from === "Mrs Claus" ? "verified" : connected ? "encrypted" : "unprotected"}</span></b><p>{text}</p></div></article>;
     })}</div>
   </>;
 }

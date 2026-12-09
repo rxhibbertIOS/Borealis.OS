@@ -1,0 +1,5 @@
+/* Shared shadcn-style scroll surfaces for Borealis applications. */
+.shadcn-scroll-area{scrollbar-width:thin;scrollbar-color:#51e9e2aa transparent}
+.shadcn-scroll-area::-webkit-scrollbar{width:8px;height:8px}.shadcn-scroll-area::-webkit-scrollbar-track{background:transparent}.shadcn-scroll-area::-webkit-scrollbar-thumb{border:2px solid transparent;border-radius:999px;background:#51e9e2aa;background-clip:padding-box}.shadcn-scroll-area::-webkit-scrollbar-thumb:hover{background:#8cfff5;background-clip:padding-box}
+.ticket-list{overscroll-behavior:contain}
+.window.markets{width:min(920px,96vw);height:min(76vh,680px);max-height:none;overflow:hidden}.window.markets .windowbody{height:calc(100% - 43px);padding:0;overflow:hidden}.emarket-scroll{height:100%;overflow:auto;padding:20px 22px;overscroll-behavior:contain}

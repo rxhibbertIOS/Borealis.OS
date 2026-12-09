@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { Bell, ChevronLeft, ChevronRight, LockKeyhole, Medal, X } from "lucide-react";
 import mailContent from "./content/mail.json";
+import { getBorealisWorldState } from "./network-state";
 
-export type BorealisEmail = { from: string; subject: string; preview: string; time: string; unread?: boolean };
+export type BorealisEmail = { from: string; subject: string; preview: string; time: string; unread?: boolean; archived?: boolean };
 export type Achievement = { id: string; title: string; detail: string; category: string };
 
 const appAchievements: Achievement[] = [
-  ["wrapping","Wrapping Bay"],["operations","Global Ops"],["mail","North Mail"],["team","Elf Chat"],["settings","Settings"],["code","Elf Code"],["knowledge","Knowledge"],["reindeer","Reindeer Care"],["toylab","Toy Lab"],["weather","Aurora Weather"],["post","Service Desk"],["music","Music Desk"],["naughtynice","Naughty & Nice"],["fieldoffice","Field Elf Office"],["news","North Pole News"],["markets","Elf Exchange"],
+  ["wrapping","Wrapper"],["operations","Polar Ops"],["mail","NorthMail"],["team","Congreg8"],["settings","Settings"],["code","DevHub"],["knowledge","Almanac"],["reindeer","Stable"],["toylab","Workshop"],["weather","Weather"],["post","Support"],["music","JetStream"],["naughtynice","Behaviour Registry"],["fieldoffice","FieldWire"],["news","Bulletins"],["markets","E-Market"],
 ].map(([id,label])=>({id:`open-${id}`,title:`${label} Explorer`,detail:`Opened ${label} from the Borealis desktop.`,category:"Applications"}));
 
 const achievementRows:[string,string,string,string][] = [
@@ -23,11 +24,11 @@ const achievementRows:[string,string,string,string][] = [
   ["list-filter","List Locator","Filtered the Naughty & Nice List.","Naughty & Nice"],["field-read-all","Trusted Correspondent","Read every Field Elf Office conversation.","Field Elf Office"],
   ["news-open","News Hound","Opened a North Pole News article.","North Pole News"],["news-open-all","Press Pass","Opened every North Pole News article.","North Pole News"],["news-react","Headline Heart","Reacted to a North Pole News article.","North Pole News"],
   ["exchange-buy","First Frost Credit","Bought an Elf Exchange share.","Elf Exchange"],["exchange-sell","Profit Taker","Sold an Elf Exchange share.","Elf Exchange"],["exchange-double","Snowball Investor","Doubled the initial Elf Exchange portfolio.","Elf Exchange"],["exchange-empty","All In","Emptied the Elf Exchange wallet.","Elf Exchange"],
+  ["workshop-drag","Toy Mover","Moved a Workshop toy between production stages.","Workshop"],
   ["lock-screen","Snowy Security","Locked Borealis OS.","Borealis OS"],
 ];
 export const achievements: Achievement[] = [...appAchievements,...achievementRows.map(([id,title,detail,category])=>({id,title,detail,category}))];
 
-const achievementById = new Map(achievements.map(item=>[item.id,item]));
 const unlocked = new Set<string>();
 const uniqueProgress = new Map<string,Set<string>>();
 const listeners = new Set<()=>void>();
@@ -36,13 +37,13 @@ const emitAchievements=()=>listeners.forEach(listener=>listener());
 export const inbox: BorealisEmail[] = mailContent.starter.map(mail=>({...mail,unread:true}));
 export const sent: BorealisEmail[] = [{ from: "You", subject: "Aurora colour tests", preview: "That sounds perfect, thank you!", time: "08:19" }];
 export const notify = (title: string, detail: string) => window.dispatchEvent(new CustomEvent("borealis-toast", { detail: { title, detail } }));
-export const unlockAchievement=(id:string,title?:string,detail?:string)=>{if(unlocked.has(id))return;unlocked.add(id);const achievement=achievementById.get(id);emitAchievements();notify(`Achievement unlocked: ${achievement?.title||title||"Borealis achievement"}`,achievement?.detail||detail||"A new achievement is now visible in your collection.")};
+export const unlockAchievement=(id:string,title?:string,detail?:string)=>{if(unlocked.has(id))return;unlocked.add(id);void title;void detail;emitAchievements()};
 export const trackUniqueAchievement=(id:string,key:string,target:number)=>{const seen=uniqueProgress.get(id)||new Set<string>();seen.add(key);uniqueProgress.set(id,seen);if(seen.size>=target)unlockAchievement(id)};
 export const achievementProgress=(id:string)=>uniqueProgress.get(id)?.size||0;
-export const emitEmail = (email: BorealisEmail) => { inbox.unshift(email); window.dispatchEvent(new Event("borealis-email")); notify("New North Mail", `${email.from}: ${email.subject}`); };
+export const emitEmail = (email: BorealisEmail) => { if(!getBorealisWorldState().vpnConnected)return false; inbox.unshift(email); window.dispatchEvent(new Event("borealis-email")); notify("New North Mail", `${email.from}: ${email.subject}`); return true; };
 
 export function ToastHost(){ const [toasts,setToasts]=useState<{id:number;title:string;detail:string}[]>([]); useEffect(()=>{const onToast=(event:Event)=>{const {title,detail}=(event as CustomEvent<{title:string;detail:string}>).detail;const item={id:Date.now()+Math.random(),title,detail};setToasts(items=>[...items,item]);window.setTimeout(()=>setToasts(items=>items.filter(x=>x.id!==item.id)),4600)};window.addEventListener("borealis-toast",onToast);return()=>window.removeEventListener("borealis-toast",onToast)},[]);return <aside className="toast-stack" aria-live="polite">{toasts.map(toast=><div className="toast" key={toast.id}><span><Bell size={17}/></span><div><b>{toast.title}</b><p>{toast.detail}</p></div><button onClick={()=>setToasts(items=>items.filter(x=>x.id!==toast.id))} aria-label="Dismiss notification"><X size={14}/></button></div>)}</aside> }
-export function MailTicker(){ useEffect(()=>{let index=0;const timer=window.setInterval(()=>{const next=mailContent.incoming[index%mailContent.incoming.length];emitEmail({...next,time:"Now",unread:true});trackUniqueAchievement("mail-receive-all",String(index%mailContent.incoming.length),mailContent.incoming.length);index+=1},120000);return()=>window.clearInterval(timer)},[]);return null }
+export function MailTicker(){ useEffect(()=>{let index=0;const timer=window.setInterval(()=>{if(!getBorealisWorldState().vpnConnected)return;const next=mailContent.incoming[index%mailContent.incoming.length];if(emitEmail({...next,time:"Now",unread:true})){trackUniqueAchievement("mail-receive-all",String(index%mailContent.incoming.length),mailContent.incoming.length);index+=1}},120000);return()=>window.clearInterval(timer)},[]);return null }
 export function AchievementHost(){return null}
 
 export function AchievementCollection({onClose}:{onClose:()=>void}){const [,refresh]=useState(0);const [index,setIndex]=useState(0);useEffect(()=>{const listener=()=>refresh(value=>value+1);listeners.add(listener);return()=>{listeners.delete(listener)}},[]);const item=achievements[index];const complete=unlocked.has(item.id);const total=achievements.length;return <section className="achievement-collection" role="dialog" aria-modal="true" aria-label="Borealis achievements"><header><span><Medal size={18}/> BOREALIS ACHIEVEMENTS</span><button onClick={onClose} aria-label="Close achievements"><X size={18}/></button></header><div className="achievement-progress"><b>{unlocked.size}</b> of {total} unlocked <i><em style={{width:`${unlocked.size/total*100}%`}}/></i></div><article className={complete?"achievement-card unlocked":"achievement-card locked"}><div className="achievement-medal">{complete?<Medal size={48}/>:<LockKeyhole size={42}/>}</div><small>{item.category}</small><h2>{complete?item.title:"Locked achievement"}</h2><p>{complete?item.detail:"Keep exploring Borealis OS to reveal this achievement."}</p><span>{index+1} / {total}</span></article><footer><button onClick={()=>setIndex(value=>(value-1+total)%total)} aria-label="Previous achievement"><ChevronLeft size={18}/></button><div>{achievements.map((achievement,spot)=><button key={achievement.id} className={`${spot===index?"current":""} ${unlocked.has(achievement.id)?"earned":""}`} onClick={()=>setIndex(spot)} aria-label={`View ${unlocked.has(achievement.id)?achievement.title:"locked achievement"}`}/>)}</div><button onClick={()=>setIndex(value=>(value+1)%total)} aria-label="Next achievement"><ChevronRight size={18}/></button></footer></section>}

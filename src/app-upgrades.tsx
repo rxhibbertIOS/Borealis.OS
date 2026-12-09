@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   Archive,
   Code2,
@@ -12,7 +12,7 @@ import {
   Trash2,
 } from "lucide-react";
 import { inbox, notify, trackUniqueAchievement, unlockAchievement } from "./interactions";
-import mailContent from "./content/mail.json";
+import { useAuroraVpn } from "./network-state";
 import elfCodeContent from "./content/elf-code.json";
 import dasherPortrait from "./img/Dasher.webp";
 import dancerPortrait from "./img/Dancer.webp";
@@ -31,14 +31,8 @@ type MailItem = {
   body: string;
   time: string;
   archived?: boolean;
+  unread?: boolean;
 };
-const starter: MailItem[] = mailContent.starter.map((mail, index) => ({
-  id: index + 1,
-  from: mail.from,
-  subject: mail.subject,
-  time: mail.time || "Earlier",
-  body: mail.preview,
-}));
 const liveMail = () =>
   inbox.map((item, index) => ({
     id: 100000 + index,
@@ -46,15 +40,15 @@ const liveMail = () =>
     subject: item.subject,
     time: item.time,
     body: item.preview,
+    unread: item.unread,
+    archived: item.archived,
   }));
 export function MailV2() {
+  const { connected } = useAuroraVpn();
   const [folder, setFolder] = useState("Inbox");
-  const [items, setItems] = useState<MailItem[]>(() => [
-    ...liveMail(),
-    ...starter,
-  ]);
+  const [items, setItems] = useState<MailItem[]>(liveMail);
   const [sent, setSent] = useState<MailItem[]>([]);
-  const [open, setOpen] = useState<MailItem | null>(null);
+  const [open, setOpen] = useState<MailItem | null>(() => liveMail()[0] || null);
   const [compose, setCompose] = useState(false);
   const [text, setText] = useState("");
   useEffect(() => {
@@ -68,6 +62,10 @@ export function MailV2() {
   }, []);
   const send = () => {
     if (!text.trim()) return;
+    if (!connected) {
+      notify("NorthMail unavailable", "Reconnect AuroraVPN before sending mail.");
+      return;
+    }
     const item = {
       id: Date.now(),
       from: "You",
@@ -88,27 +86,28 @@ export function MailV2() {
       : folder === "Sent"
         ? sent
         : items.filter((x) => x.archived);
+  const unread = items.filter((item) => !item.archived && item.unread).length;
+  const openItem = (item: MailItem) => {
+    setOpen({ ...item, unread: false });
+    setItems(current => current.map(entry => entry.id === item.id ? { ...entry, unread: false } : entry));
+    if (item.id >= 100000) {
+      const source = inbox[item.id - 100000];
+      if (source) source.unread = false;
+      window.dispatchEvent(new Event("borealis-email"));
+    }
+    unlockAchievement("mail-read");
+    trackUniqueAchievement("mail-read-all", String(item.id), items.length);
+  };
   return (
-    <>
-      <div className="mail-top">
-        <div className="mail-tabs">
-          {["Inbox", "Sent", "Archive"].map((x) => (
-            <button
-              className={folder === x ? "selected" : ""}
-              onClick={() => setFolder(x)}
-              key={x}
-            >
-              {x}
-              {x === "Inbox" && (
-                <em>{items.filter((item) => !item.archived).length}</em>
-              )}
-            </button>
-          ))}
-        </div>
-        <button className="compose" onClick={() => setCompose(true)}>
-          <Send size={15} /> Compose
-        </button>
-      </div>
+    <div className="northmail">
+      <aside className="northmail-folders borealis-scroll">
+        <b>NORTHMAIL</b>
+        <button className="compose" onClick={() => setCompose(true)}><Send size={15} /> Compose</button>
+        {["Inbox", "Sent", "Archive"].map(name => <button key={name} className={folder===name?"selected":""} onClick={()=>setFolder(name)}><Folder size={15}/>{name}<span>{name==="Inbox"?unread:name==="Archive"?items.filter(item=>item.archived).length:sent.length}</span></button>)}
+        <small>POLAR NET · {connected ? "ENCRYPTED" : "UNPROTECTED"}</small>
+      </aside>
+      <section className="northmail-list borealis-scroll">
+        <header><div><b>{folder}</b><span>{folder==="Inbox"?`${unread} unread messages`: `${visible.length} messages`}</span></div><label><Search size={14}/><input placeholder="Search NorthMail"/></label></header>
       {compose && (
         <section className="compose-card">
           <textarea
@@ -124,7 +123,8 @@ export function MailV2() {
       )}
       <div className="mail-list">
         {visible.map((item) => (
-          <article key={item.id} onClick={() => {setOpen(item);unlockAchievement("mail-read");trackUniqueAchievement("mail-read-all",String(item.id),items.length)}}>
+          <article className={`${item.unread ? "unread" : ""} ${open?.id===item.id?"active":""}`} key={item.id} onClick={() => openItem(item)}>
+            <i>{item.from.slice(0,1)}</i>
             <div>
               <b>{item.from}</b>
               <strong>{item.subject}</strong>
@@ -134,13 +134,12 @@ export function MailV2() {
           </article>
         ))}
       </div>
-      {open && (
-        <section className="mail-reader">
-          <button onClick={() => setOpen(null)}>×</button>
-          <b>{open.from}</b>
-          <h2>{open.subject}</h2>
-          <p>{open.body}</p>
-          <div>
+      </section>
+      <section className="northmail-reader borealis-scroll">
+      {open ? <>
+          <header><i>{open.from.slice(0,1)}</i><div><b>{open.from}</b><span>to Field Elf · {open.time}</span></div></header>
+          <h2>{open.subject}</h2><p>{open.body}</p>
+          <footer>
             <button
               onClick={() => {
                 setItems((x) =>
@@ -148,6 +147,11 @@ export function MailV2() {
                     m.id === open.id ? { ...m, archived: true } : m,
                   ),
                 );
+                if (open.id >= 100000) {
+                  const source = inbox[open.id - 100000];
+                  if (source) source.archived = true;
+                  window.dispatchEvent(new Event("borealis-email"));
+                }
                 unlockAchievement("mail-archive");
                 trackUniqueAchievement("mail-archive-all",String(open.id),items.length);
                 setOpen(null);
@@ -159,16 +163,20 @@ export function MailV2() {
             <button
               onClick={() => {
                 setItems((x) => x.filter((m) => m.id !== open.id));
+                if (open.id >= 100000) {
+                  const sourceIndex = open.id - 100000;
+                  if (inbox[sourceIndex]) inbox.splice(sourceIndex, 1);
+                  window.dispatchEvent(new Event("borealis-email"));
+                }
                 setOpen(null);
                 notify("Deleted", "Message removed from North Mail.");
               }}
             >
               <Trash2 size={15} /> Delete
             </button>
-          </div>
-        </section>
-      )}
-    </>
+          </footer>
+        </> : <div className="northmail-empty">Select a message from your NorthMail queue.</div>}</section>
+    </div>
   );
 }
 
@@ -232,10 +240,12 @@ const activeDeploymentScript = elfCodeContent.deploymentScript.length
   ? elfCodeContent.deploymentScript
   : deploymentScript;
 export function CodeV2() {
+  const { connected } = useAuroraVpn();
   const [terminal, setTerminal] = useState(false);
   const [lines, setLines] = useState<string[]>([]);
+  const terminalOutputRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (!terminal) return;
+    if (!terminal || !connected) return;
     let i = 0;
     const id = setInterval(() => {
       setLines((x) => [...x, activeDeploymentScript[i++] || ""]);
@@ -251,8 +261,16 @@ export function CodeV2() {
       }
     }, 65);
     return () => clearInterval(id);
-  }, [terminal]);
+  }, [terminal, connected]);
+  useEffect(() => {
+    const output = terminalOutputRef.current;
+    if (output) output.scrollTop = output.scrollHeight;
+  }, [lines]);
   const deploy = () => {
+    if (!connected) {
+      notify("Deployment unavailable", "Reconnect AuroraVPN to reach the sleigh mesh.");
+      return;
+    }
     unlockAchievement("code-deploy");
     setLines([]);
     setTerminal(true);
@@ -265,7 +283,7 @@ export function CodeV2() {
         <Folder />
         <TerminalSquare />
       </aside>
-      <aside className="ide-explorer">
+      <aside className="ide-explorer borealis-scroll">
         <header>
           EXPLORER <span>•••</span>
         </header>
@@ -303,7 +321,7 @@ export function CodeV2() {
           src&nbsp; › &nbsp;navigation&nbsp; › &nbsp;
           <b>{elfCodeContent.activeFile}</b>
         </div>
-        <pre className="ide-code">
+        <pre className="ide-code borealis-scroll">
           <code>
             {elfCodeContent.sourceLines.map((line, index) => (
               <>
@@ -317,9 +335,9 @@ export function CodeV2() {
           <section className="ide-terminal">
             <header>
               <span>TERMINAL</span>
-              <b>BOREALIS SECURE SHELL</b>
+              <b>{connected ? "BOREALIS SECURE SHELL" : "BOREALIS OFFLINE SHELL"}</b>
             </header>
-            <div>
+            <div className="borealis-scroll" ref={terminalOutputRef}>
               {lines.map((line, i) => (
                 <p key={i}>{line || " "}</p>
               ))}
@@ -329,7 +347,7 @@ export function CodeV2() {
         <footer className="ide-status">
           <span>⑂ main*</span>
           <span>◉ North Pole TypeScript</span>
-          <span>✓ Sleigh mesh connected</span>
+          <span>{connected ? "✓ Sleigh mesh connected" : "! Sleigh mesh disconnected"}</span>
         </footer>
       </main>
     </div>
@@ -698,6 +716,7 @@ const herd: ReindeerProfile[] = [
 ];
 
 export function ReindeerV2() {
+  const { connected } = useAuroraVpn();
   const [selected, setSelected] = useState(0);
   const [pending, setPending] = useState("");
   const [lastCare, setLastCare] = useState("Stable link ready for requests.");
@@ -711,6 +730,11 @@ export function ReindeerV2() {
   }, [selected]);
   const act = (action: ReindeerAction) => {
     if (pending) return;
+    if (!connected) {
+      setLastCare("Stable link unavailable — reconnect AuroraVPN to send a care request.");
+      notify("Stable request paused", "AuroraVPN is disconnected.");
+      return;
+    }
     trackUniqueAchievement(
       "reindeer-all-care",
       `${deer.name}-${action.id}`,
@@ -753,7 +777,7 @@ export function ReindeerV2() {
         <span>
           <Heart size={16} /> REINDEER CARE
         </span>
-        <span className="online">● 9 STABLE LINKS</span>
+        <span className={connected ? "online" : "offline-status"}>● {connected ? "9 STABLE LINKS" : "STABLE LINK DISCONNECTED"}</span>
       </div>
       <div className="reindeer-picker">
         {herd.map((profile, index) => (
@@ -805,11 +829,11 @@ export function ReindeerV2() {
       <div className="care-actions">
         {deer.care.map((action) => (
           <button
-            disabled={!!pending}
+            disabled={!!pending || !connected}
             key={action.id}
             onClick={() => act(action)}
           >
-            {pending === action.id ? "Elf en route…" : action.label}
+            {pending === action.id ? "Elf en route…" : !connected ? "Awaiting AuroraVPN" : action.label}
           </button>
         ))}
       </div>
